@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:28:02.975108+00:00",
+  "generatedAt": "2026-11-28T18:25:43.307549+00:00",
   "disclaimer": "Editorial-only heuristics; no measured traffic, revenue or factual verification. Promotional topics are excluded from recommendations.",
   "candidates": [
     {
@@ -19,14 +19,20 @@
           "publisher": "뉴스핌",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmR2x5SGxjblV2OWt6cmp4RGRBOHZPLVpDajBvV1FndTZ6cHNfb05FWVFoX05ZRENtVktHTzM5dEFPZ1BrYU9ISnJJSTdiQk15YTh3M09MTko1UXZX?oc=5",
           "publishedAt": "2026-11-26T03:00:00+00:00"
+        },
+        {
+          "title": "역대 최대 118만 개… ‘2027년 노인일자리’ 참여자 27일부터 모집 - 복지타임즈",
+          "publisher": "복지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQVWhGVzlkLVBKOGZlbGNWSmhIOVFINFg4dEZ3REhtTElxWWRlaG1Ca2J1RXhmUXVvYlZDQUxaQlUweERjM2RtVVlXQVNfWGUyV0lhTHlWNDNoeFJQMzBnRHExQ1VVTjZzbXNrVw?oc=5",
+          "publishedAt": "2026-11-23T08:00:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 28,
+        "editorialPriority": 34,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
-        "coverageHeuristic": 45,
-        "independentPublisherCount": 2,
+        "coverageHeuristic": 60,
+        "independentPublisherCount": 3,
         "riskFlag": false,
         "promotionFlag": false,
         "measuredTraffic": null,
@@ -39,22 +45,22 @@
       ]
     },
     {
-      "id": "7bd115b93b8b11",
-      "title": "AI Tools for Clothing Brands: 7 Platforms Compared",
-      "category": "AI·생산성",
-      "region": "EN",
+      "id": "8507963412148b",
+      "title": "2026 문화누리카드 15만원 아직 신청 안 했다면?｜11월 30일 최종 마감·16만원 대상·가족 합산·잔액 소멸·사용처 완벽 가이드",
+      "category": "생활 정보",
+      "region": "KO",
       "headlines": [
         {
-          "title": "AI Tools for Clothing Brands: 7 Platforms Compared - Bitcoin Foundation",
-          "publisher": "Bitcoin Foundation",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPamw0aXF1ZWxZdVlGOTR3Y0xUOTg2aDIzamxlNHRkT3dxcjg0UDZNR3FsV05McFBkYnFpUDFaalRLNW5VTXlhemgwTmVoa3BnLVJkdnB2SnJBNXlRS3pxUlcyMGd2Y3hmbVc1dEgzNThqYi1rTmZ4Sk9aYldURTNkQkRNbnJwRjBTTlVyODlZWjlyVXlKQ19KUzF6ZjVMNUo0WmFnZTJEcjh3WjQ?oc=5",
-          "publishedAt": "2026-11-28T09:31:31+00:00"
+          "title": "2026 문화누리카드 15만원 아직 신청 안 했다면?｜11월 30일 최종 마감·16만원 대상·가족 합산·잔액 소멸·사용처 완벽 가이드 - 네이버 프리미엄콘텐츠",
+          "publisher": "네이버 프리미엄콘텐츠",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3dJRS1XanJrSWo0SkluWWVYanM2T0R5RDBiXzZTQk9wbkljWGluQTBWXzdEWmdQaVN4ejVqcWxGTURobXg3YVpBOGgxb1RMaTAyd2FjX0lXNGp0Z0h4bVZIUHZpaVlUVVdqVXZLZk1TMFV0NTZTaFJPZTFtOERMLWN6bzZiNDhteWJZ?oc=5",
+          "publishedAt": "2026-11-24T22:03:38+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 26,
+        "shortformFitHeuristic": 52,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -66,7 +72,38 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "a15e1634398881",
+      "title": "I’ve worn smart glasses for over 5 years — here’s the best AR and AI glasses in 2026",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "I’ve worn smart glasses for over 5 years — here’s the best AR and AI glasses in 2026 - Tom's Guide",
+          "publisher": "Tom's Guide",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xazdBUXhYWEsxNTdSNXBzNndZNkJkcHpiT2didXNZd0kzYjE3empJWVRZNktqMWlYMFBpMktSTERWUlBtR0F5STB3SkoxSnVHbkNEb3VXVWV1M2dlVjVRSVp0Z2xaUFd6RXl0cQ?oc=5",
+          "publishedAt": "2026-11-27T16:01:52+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 36,
+        "commercialFitHeuristic": 30,
+        "shortformFitHeuristic": 52,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
       ]
     },
     {
@@ -130,22 +167,22 @@
       ]
     },
     {
-      "id": "2342e9015f912a",
-      "title": "개인정보 유출 확인됐다면? 명의도용·대출·휴대폰 개통 차단 방법 확인하세요 > 뉴스",
-      "category": "생활 정보",
-      "region": "KO",
+      "id": "5e098ebef8244e",
+      "title": "BTS | Songs, Members, Meaning, Albums, K-Pop, Army, & Facts",
+      "category": "K-pop",
+      "region": "EN",
       "headlines": [
         {
-          "title": "개인정보 유출 확인됐다면? 명의도용·대출·휴대폰 개통 차단 방법 확인하세요 > 뉴스 - 진해신문",
-          "publisher": "진해신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90SHIwb25SdEM5QzQtU3RpbjZjQ0hKQTdSc2VJQjRfcEx2TXFwTFd6dHkzY2ljSTM3VlBTeW9UTXV2eXVPdWVIRE1pbDR5WExRc01PR0lUX0VMQ3hDbGJxdHFETVRuR1AxLXpkQ1h3Z0pfUWtnb0ZkTmdpeEM?oc=5",
-          "publishedAt": "2026-11-25T06:04:00+00:00"
+          "title": "BTS | Songs, Members, Meaning, Albums, K-Pop, Army, & Facts - Britannica",
+          "publisher": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82a0hoSTFZVFNVaXlsNjlXZjZVQ1dyTEZBeWtfZEVjeGoyLTIxcHJqTFF5eGwydTZERUtHUHd0SnM5MDBCZmUzVXRQbHk?oc=5",
+          "publishedAt": "2026-11-27T08:00:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 26,
-        "shortformFitHeuristic": 52,
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -156,8 +193,7 @@
       },
       "status": "needs_sources",
       "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
       ]
     },
     {
@@ -222,16 +258,16 @@
       ]
     },
     {
-      "id": "e669d61ab23e11",
-      "title": "‘The Remarried Empress’ for Free? Disney+ Drops a Surprise for K-Drama Fans",
-      "category": "K-드라마",
-      "region": "EN",
+      "id": "6ccd5dcec80ca4",
+      "title": "“엘리베이터 멈췄을까?” 또타지하철에서 가동 상태 확인",
+      "category": "생활 정보",
+      "region": "KO",
       "headlines": [
         {
-          "title": "‘The Remarried Empress’ for Free? Disney+ Drops a Surprise for K-Drama Fans - Dojeon Media",
-          "publisher": "Dojeon Media",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmpQT01mbTlXZm1pVUpaVWxHcF9pMEgyWnFjY1lob3hRRjlfWEx2V3EzdzNFeXI0YVpOejdXT0Q1azJ5TG8ydVdaWE1mNlBuYXhHM1Q0Q3k0TUtUcURMNlJySFR0VTVtRFBEVUlBSEVFNjJoUlFnbjZpSjhhM21zalU1WjZ4RXJuUXpWT19oSHNhRTB5alEyUmVjQlc2RkQ1NnNwRGpfQQ?oc=5",
-          "publishedAt": "2026-11-26T12:01:25+00:00"
+          "title": "“엘리베이터 멈췄을까?” 또타지하철에서 가동 상태 확인 - 비건뉴스",
+          "publisher": "비건뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GVTUtVWNTekpnT3lQLV9LZmpXMEFWMEozTmNmR2xneXJabVN1Um1NaTBmTTFkV2JfQWtNc3MtaDkzQ213YVRtc2Raa0NwczFnZElLWFVuM0syNlRDdFdJaWtWV0U3TGZp?oc=5",
+          "publishedAt": "2026-11-28T16:33:02+00:00"
         }
       ],
       "scores": {
@@ -252,46 +288,16 @@
       ]
     },
     {
-      "id": "512fbd61170dab",
-      "title": "[Official] Idol group formed through a joint venture between Korea's Starship and Japan's Amuse makes comeback… AEN to release first single on January 13 next year",
-      "category": "K-pop",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "[Official] Idol group formed through a joint venture between Korea's Starship and Japan's Amuse makes comeback… AEN to release first single on January 13 next year - 스타뉴스",
-          "publisher": "스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mT0ViTHUwWXFWTGlzRW10SF9hTzNJUkNYOUdCYlFYdWg5cVB6ck4zbWNjVGhBamhoYW1uTWNobHVRcHFHZ0lPcDhGMEYwSWs1c0E5bEVGbHN6VFR0LWt5dFBtSE1jc1Z2QTNhYWpWSWJhRk54NW01UQ?oc=5",
-          "publishedAt": "2026-11-26T05:34:45+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "2081c722537b2c",
-      "title": "Claude Artifacts Can Be Now Transformed Into Windows, Mac Applications",
+      "id": "210ef5fe1d21a6",
+      "title": "Best 7 AI Tools for Clothing Brands Bring Garment Concepts to Retail",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Claude Artifacts Can Be Now Transformed Into Windows, Mac Applications - Trak.in",
-          "publisher": "Trak.in",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2QwLWFOT1lxMUkxNFVBeVZJZW1QYVZHbnpTalNwUWJUMHZHUVJ3c1NlLTlTX3hMNGtMRG1fSExobGJ6ZFAtWWtCOEprZTFGRWN3UVptdGNKaG1fNHVRbGY0cnFYMnhDdHUwWU4zelh5bVM1VmdCT2NSUm1YVHZWRTZHSUtRb1hNZUlGbm1EeTJtQXVpaEI2bnBR?oc=5",
-          "publishedAt": "2026-11-28T09:00:00+00:00"
+          "title": "Best 7 AI Tools for Clothing Brands Bring Garment Concepts to Retail - Bitcoin Foundation",
+          "publisher": "Bitcoin Foundation",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPamw0aXF1ZWxZdVlGOTR3Y0xUOTg2aDIzamxlNHRkT3dxcjg0UDZNR3FsV05McFBkYnFpUDFaalRLNW5VTXlhemgwTmVoa3BnLVJkdnB2SnJBNXlRS3pxUlcyMGd2Y3hmbVc1dEgzNThqYi1rTmZ4Sk9aYldURTNkQkRNbnJwRjBTTlVyODlZWjlyVXlKQ19KUzF6ZjVMNUo0WmFnZTJEcjh3WjQ?oc=5",
+          "publishedAt": "2026-11-28T09:31:31+00:00"
         }
       ],
       "scores": {
@@ -373,22 +379,22 @@
       ]
     },
     {
-      "id": "42cb2ab26ef7d7",
-      "title": "고양시 일산서구, 생활밀착형 행정정보 공유를 위한 간부회의 개최",
-      "category": "생활 정보",
-      "region": "KO",
+      "id": "512fbd61170dab",
+      "title": "[Official] Idol group formed through a joint venture between Korea's Starship and Japan's Amuse makes comeback… AEN to release first single on January 13 next year",
+      "category": "K-pop",
+      "region": "EN",
       "headlines": [
         {
-          "title": "고양시 일산서구, 생활밀착형 행정정보 공유를 위한 간부회의 개최 - 타임뉴스",
-          "publisher": "타임뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TYnBlMmpfUHNaMktrejZ1dmFwSVNBSm9XVjI1Y0NLMHkxZWpiXzZLb2pjUnZVYUdFcXh5NTJuVU5fcDk1a3V0REYzQlBYQUtUU3BjTA?oc=5",
-          "publishedAt": "2026-11-27T06:32:01+00:00"
+          "title": "[Official] Idol group formed through a joint venture between Korea's Starship and Japan's Amuse makes comeback… AEN to release first single on January 13 next year - 스타뉴스",
+          "publisher": "스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mT0ViTHUwWXFWTGlzRW10SF9hTzNJUkNYOUdCYlFYdWg5cVB6ck4zbWNjVGhBamhoYW1uTWNobHVRcHFHZ0lPcDhGMEYwSWs1c0E5bEVGbHN6VFR0LWt5dFBtSE1jc1Z2QTNhYWpWSWJhRk54NW01UQ?oc=5",
+          "publishedAt": "2026-11-26T05:34:45+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 22,
+        "editorialPriority": 24,
         "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
+        "shortformFitHeuristic": 38,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -463,16 +469,46 @@
       ]
     },
     {
-      "id": "96d1b222e00cb8",
-      "title": "Tau Explains Its Workflow for Candidates Comparing the Best AI for Job Applications",
+      "id": "683a79713250c3",
+      "title": "【공식】교원, 학교 관계자 여러분께 | 무민 밸리 파크·metsä 빌리지 |",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "【공식】교원, 학교 관계자 여러분께 | 무민 밸리 파크·metsä 빌리지 | - ムーミンバレーパーク",
+          "publisher": "ムーミンバレーパーク",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wbGw2b3ZHcjRiZE5PR29yNUV0NHgySXRNUTRfckdRTXA4N2wyX0xTcnJ6YjV4STNZMjB3czdpT3Q0blVlYWR2WFRmOTVNSzNySWotVUdRVWpWZ1VjenQwZDJn?oc=5",
+          "publishedAt": "2026-11-28T03:09:20+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "2081c722537b2c",
+      "title": "Claude Artifacts Can Be Now Transformed Into Windows, Mac Applications",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Tau Explains Its Workflow for Candidates Comparing the Best AI for Job Applications - mykxlg.com",
-          "publisher": "mykxlg.com",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUHZPdVdjb2NtbTFjSXU2QTNmWHRHYUljQUJEWnpzeWdjZ0E5M05mZ1BvRlI4Yk93Z0FBZzVjVWx1anJ4STRKaUw3bTNzT0dBRTRuS0pvT09SSEtJcF9PVTdLeUtEQVdYdlcyRko5bnhSY0F1eVFjSkhXUTZkZ2NLMG1nOVFLMWVKNTNROWd3cngtdUtURC11dE1Kb212dDhJVm5rM3llLTREeC1KLXR4eFdmcjg3OTV4UXA4QUx6cDM0ZUkza1hUbUVoWlhmMW5GUHhXLTZDX2duRkFkYVBUYTZ3TndNMkRvemhfVE0tTVI0aDgzd2t4enBZUEswQTlRV2dSVXVmeEFFcE04VGRIOVl4MVF5UQ?oc=5",
-          "publishedAt": "2026-11-27T13:05:02+00:00"
+          "title": "Claude Artifacts Can Be Now Transformed Into Windows, Mac Applications - Trak.in",
+          "publisher": "Trak.in",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2QwLWFOT1lxMUkxNFVBeVZJZW1QYVZHbnpTalNwUWJUMHZHUVJ3c1NlLTlTX3hMNGtMRG1fSExobGJ6ZFAtWWtCOEprZTFGRWN3UVptdGNKaG1fNHVRbGY0cnFYMnhDdHUwWU4zelh5bVM1VmdCT2NSUm1YVHZWRTZHSUtRb1hNZUlGbm1EeTJtQXVpaEI2bnBR?oc=5",
+          "publishedAt": "2026-11-28T09:09:09+00:00"
         }
       ],
       "scores": {
@@ -494,16 +530,16 @@
       ]
     },
     {
-      "id": "8d2761d83ab1a9",
-      "title": "제주시, 2027년 노인일자리 참여자 모집...1만 1997명 선발",
+      "id": "e17b4a2930f58b",
+      "title": "원격의료·반려로봇·피지컬 AI와 복지기술의 현재",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "제주시, 2027년 노인일자리 참여자 모집...1만 1997명 선발 - 헤드라인제주",
-          "publisher": "헤드라인제주",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hNjhRSnFlTC1oV3BGWEFXNjhWMjR1YnhjU1QzR3B2RUpoOHZIOG9BbVFBUXhwc2wybXpBT05TX19oUUtQOUMzQnkzSzE2OWdJUURuaTJ6OHBTR3U2bEtPNkc0czJhXzI5U0w3TVBqcHFrb1E?oc=5",
-          "publishedAt": "2026-11-28T00:00:00+00:00"
+          "title": "원격의료·반려로봇·피지컬 AI와 복지기술의 현재 - 에이블뉴스",
+          "publisher": "에이블뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYN3hHMlRCVGU4cnlTTFlpZk1pLVZLY0lrdDRqdFpERTBCUU5FZXRUenpaVmFUZHpEQWhIU2RBSmxkY1dxUDFhQlZ5Z1A2d2R1RUMyYWtRQTJybHY5Q0pNNUFlTXFRWGx2MjB3cVBB0gFyQVVfeXFMTXRsbm9pczRfZXBEUnN4VUx1WDdlbmIwYXYwclF1Ymx5NmhWSmFmVUl6bDhnVnhIZWhjbVNrdTRvVk1nZVluLTRzcVp0VGVkZnVRYWtiMGhpN1huYkZLNUJWM2RHMVNDZ2p5a2VaOERhaEZn?oc=5",
+          "publishedAt": "2026-11-27T09:20:00+00:00"
         }
       ],
       "scores": {
@@ -540,36 +576,6 @@
         "editorialPriority": 24,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "e69ef3350197b2",
-      "title": "한국능률교육평가원, 생활지원사 자격증 무료수강 지원… 치매·노인돌봄 교육과정 운영",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "한국능률교육평가원, 생활지원사 자격증 무료수강 지원… 치매·노인돌봄 교육과정 운영 - 피앤피뉴스",
-          "publisher": "피앤피뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0d3k0a3JPeVZvb2pYOXcyNTh2ZDYyN0djN2V5aDVVNkl3cGdIZFZzZXNaeHdKakFmNzF5QVZDeWlMSHRnQ0RwVzh2eVpqT2FvRWF0Sm130gFWQVVfeXFMUDR3eTRrck95Vm9valg5dzI1OHZkNjI3R2M3ZXloNVU2SXdwZ0hkVnNlc1p4d0pqQWY3MXlBVkN5aUxIdGdDRHBXOHZ5WmpPYW9FYXRKbXc?oc=5",
-          "publishedAt": "2026-11-27T01:00:54+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -644,16 +650,46 @@
       ]
     },
     {
-      "id": "65410e799c8f8b",
-      "title": "Apple’s foldable iPhone faces potential delays amid early production issues",
+      "id": "b355f27abde171",
+      "title": "일반현황",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "일반현황 - 강남구청",
+          "publisher": "강남구청",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MeFZWWHJ3QUJIRTVyRHpGZUdvZU1YUm9LVzBEQmxEXzUzOFFMbURBb2FmX1MxelA5aG5tNHVueW04NnRpcnJNMFl2N0M5THNoUU5uOEhXLTZfcjlMY0p6WDdhT3pMWU1RTU1DTmQxNmxxbUs4?oc=5",
+          "publishedAt": "2026-11-26T08:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "96d1b222e00cb8",
+      "title": "Tau Explains Its Workflow for Candidates Comparing the Best AI for Job Applications",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Apple’s foldable iPhone faces potential delays amid early production issues - Tech Edition",
-          "publisher": "Tech Edition",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMldZMDVUcU9Vckd1Y0JhOGhlbW5wTVpQOExKbm0zRFNfODl0c0xRTGU5cGNzR1FHUUtUVllpZktvNEtUTFBXSlkyRUlsSTNpa1lzZTlLakIteFBJT1gwbE15STZVclBfX2FRbVBZYzJCQU1WZEYwTWJvSWgxNGNMc1RkUThMQnpCaTkxVFo0N1BwYW5ubG5YdGRIVlhiZHc?oc=5",
-          "publishedAt": "2026-11-27T12:53:49+00:00"
+          "title": "Tau Explains Its Workflow for Candidates Comparing the Best AI for Job Applications - mykxlg.com",
+          "publisher": "mykxlg.com",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUHZPdVdjb2NtbTFjSXU2QTNmWHRHYUljQUJEWnpzeWdjZ0E5M05mZ1BvRlI4Yk93Z0FBZzVjVWx1anJ4STRKaUw3bTNzT0dBRTRuS0pvT09SSEtJcF9PVTdLeUtEQVdYdlcyRko5bnhSY0F1eVFjSkhXUTZkZ2NLMG1nOVFLMWVKNTNROWd3cngtdUtURC11dE1Kb212dDhJVm5rM3llLTREeC1KLXR4eFdmcjg3OTV4UXA4QUx6cDM0ZUkza1hUbUVoWlhmMW5GUHhXLTZDX2duRkFkYVBUYTZ3TndNMkRvemhfVE0tTVI0aDgzd2t4enBZUEswQTlRV2dSVXVmeEFFcE04VGRIOVl4MVF5UQ?oc=5",
+          "publishedAt": "2026-11-27T13:05:02+00:00"
         }
       ],
       "scores": {
@@ -705,52 +741,22 @@
       ]
     },
     {
-      "id": "23f4f09d9c4737",
-      "title": "0.1초 듣고 라이즈 쇼타로 목소리 맞춘 롱샷 멤버",
+      "id": "9f927f7638de0b",
+      "title": "[공식] 세상이 변했다…Mnet \"버추얼 아이돌 서바이벌 제작\"",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "0.1초 듣고 라이즈 쇼타로 목소리 맞춘 롱샷 멤버 - 네이트 판",
-          "publisher": "네이트 판",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83dXlpdEZHUzFfN0VxQ1pnSDRLSG0wWERzemdmemhwWXBaOHF0ZnRGdU9udUdJRXI3MWlYODBna3FXN1hhcXdIcGJMVUFkZzZuaVM0Z2ZB?oc=5",
-          "publishedAt": "2026-11-26T09:19:29+00:00"
+          "title": "[공식] 세상이 변했다…Mnet \"버추얼 아이돌 서바이벌 제작\" - 마이데일리",
+          "publisher": "마이데일리",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PYjE1dXBGVGU5bkxqbUl4UkRwNHcwOVJ6bGd5TFJ3SEd6MWVyVFpYSTJqd0dFTHB3aHJQbkh4THZzLXNSdERIZ2NMOUptZHppdlJjaTlEdGVZX09ialluMA?oc=5",
+          "publishedAt": "2026-11-26T23:18:22+00:00"
         }
       ],
       "scores": {
         "editorialPriority": 24,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "ae4f576ae1be0a",
-      "title": "\"공사장 소음부터 밭 옆 가로등까지\"…'생활 속 환경분쟁 이야기' 발간",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "\"공사장 소음부터 밭 옆 가로등까지\"…'생활 속 환경분쟁 이야기' 발간 - kjtimes",
-          "publisher": "kjtimes",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSkMtTFphNklpNEU2OU9lb0wxbllfZXhhQjFFS3RSV2ozUV9DRkN1eXNQUGxwWE53cEMybXF4QkI4ZUZYM0NMSmQ4MlFQMHF0aWVsTkh5dGZOUWJD?oc=5",
-          "publishedAt": "2026-11-25T07:53:04+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -780,6 +786,36 @@
       "scores": {
         "editorialPriority": 24,
         "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "30e093e466184e",
+      "title": "연지동, 맞춤형 복지교육 ‘연·보·라’ 4분기 운영",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "연지동, 맞춤형 복지교육 ‘연·보·라’ 4분기 운영 - 국제신문",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGJ5V3NjRXNoZFplZll0OEFNQ1lyOTdCWjRvMjA1aGVkcXk3SElEZi1SMDY1bmJrbWtjZ2Q3Q2pPLVI1bjlsM1kxNHB1ZjRBRGxEeDlueGNKNkc1bUdRdUQ5bmtZZmpINWtRdjJ2RUJJUDV1VTRfV3ZaMTltaG9xcnlaOU9iNGhLR1p3OEVB?oc=5",
+          "publishedAt": "2026-11-23T04:48:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
@@ -856,16 +892,16 @@
       ]
     },
     {
-      "id": "838a12ed5dcd7d",
-      "title": "최예나 올해 스케줄표 공개해 줬는데...",
+      "id": "23f4f09d9c4737",
+      "title": "0.1초 듣고 라이즈 쇼타로 목소리 맞춘 롱샷 멤버",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "최예나 올해 스케줄표 공개해 줬는데... - 네이트 판",
+          "title": "0.1초 듣고 라이즈 쇼타로 목소리 맞춘 롱샷 멤버 - 네이트 판",
           "publisher": "네이트 판",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGxiNDViZGRvajdkNjhoajQxbjJFUnJzTWl1WDlHUUgzRHZGLTlWRGZtMG0wY3lhaHRVV3RoVy1PS0dubnJaWXFJWERoUEdVMW9YVEh2d1J6YXdjcTRmem1peTl5dnNmUWhmRmZqSk5qdWJhRHBRb3VTa2wyUGg3QWVfbm5PVU5VVjVUdkV4bG5ZR00?oc=5",
-          "publishedAt": "2026-11-26T04:27:11+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83dXlpdEZHUzFfN0VxQ1pnSDRLSG0wWERzemdmemhwWXBaOHF0ZnRGdU9udUdJRXI3MWlYODBna3FXN1hhcXdIcGJMVUFkZzZuaVM0Z2ZB?oc=5",
+          "publishedAt": "2026-11-26T09:19:29+00:00"
         }
       ],
       "scores": {
@@ -947,16 +983,46 @@
       ]
     },
     {
-      "id": "2a1f17b76b6c95",
-      "title": "Best AI Document Assistant for Business Teams (2027): Adobe Acrobat Recognised for PDF Editing, Summarization and Document Productivity by Expert Consumers",
+      "id": "838a12ed5dcd7d",
+      "title": "최예나 올해 스케줄표 공개해 줬는데...",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "최예나 올해 스케줄표 공개해 줬는데... - 네이트 판",
+          "publisher": "네이트 판",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGxiNDViZGRvajdkNjhoajQxbjJFUnJzTWl1WDlHUUgzRHZGLTlWRGZtMG0wY3lhaHRVV3RoVy1PS0dubnJaWXFJWERoUEdVMW9YVEh2d1J6YXdjcTRmem1peTl5dnNmUWhmRmZqSk5qdWJhRHBRb3VTa2wyUGg3QWVfbm5PVU5VVjVUdkV4bG5ZR00?oc=5",
+          "publishedAt": "2026-11-26T04:27:11+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "d9091eaf2db237",
+      "title": "AI features in phones: How on-device AI is changing photos, calls, translation, and productivity",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Best AI Document Assistant for Business Teams (2027): Adobe Acrobat Recognised for PDF Editing, Summarization and Document Productivity by Expert Consumers - TMCnet",
-          "publisher": "TMCnet",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1dLNVV0TDVsU0NOUEtubDdNLTFFVVZVeHZiSTJfUXg5V1BpQXRuUTQzT0xXTHZqTVlDcFJiZTZ0Tm5OX3JxZ0pKcC1lSHowQTFQcE9zOU0tTFpnZkZtWl81WkxYSno5YWNhTjJ1a0diZV90YkRZLVZwUGRDVWdwUVVLTzF5TzFIdEhTamNpR3FFczFNdlNSeXdpWTBVNnpOSGRfTThSS3EyOFlud1E?oc=5",
-          "publishedAt": "2026-11-26T15:54:38+00:00"
+          "title": "AI features in phones: How on-device AI is changing photos, calls, translation, and productivity - Android Headlines",
+          "publisher": "Android Headlines",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlZzVGtXdWdvc2RVaG0zbVpLTXl5aGZNZmYwT1hnNG9wSGllaEt6THNITnVIdThtZTdsenlPbkt4SkU3S1o2amJvOExEMXJFaWZsT1hVZ1FOSWd3NnNvSjdtMGJoMFNkWjdnV0ZwOXdIaFM1RWdXU3kzakU0RDZ0cEJLUWxrUm9hNDI0R0hVdmdESEJpV0hZSVBWakFoN1ZhWTdTYWtzN3BXemhfeUFFeFRyNkVWWWtUeGo1VDJtR1M0NTBYWHlBeVFJaERLbUEzMVNHMQ?oc=5",
+          "publishedAt": "2026-11-26T07:33:20+00:00"
         }
       ],
       "scores": {
@@ -1008,16 +1074,16 @@
       ]
     },
     {
-      "id": "d9091eaf2db237",
-      "title": "AI features in phones: How on-device AI is changing photos, calls, translation, and productivity",
+      "id": "315a2955eff92e",
+      "title": "Beyond AI: Why the future of geoscience software is trusted subsurface intelligence",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "AI features in phones: How on-device AI is changing photos, calls, translation, and productivity - Android Headlines",
-          "publisher": "Android Headlines",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlZzVGtXdWdvc2RVaG0zbVpLTXl5aGZNZmYwT1hnNG9wSGllaEt6THNITnVIdThtZTdsenlPbkt4SkU3S1o2amJvOExEMXJFaWZsT1hVZ1FOSWd3NnNvSjdtMGJoMFNkWjdnV0ZwOXdIaFM1RWdXU3kzakU0RDZ0cEJLUWxrUm9hNDI0R0hVdmdESEJpV0hZSVBWakFoN1ZhWTdTYWtzN3BXemhfeUFFeFRyNkVWWWtUeGo1VDJtR1M0NTBYWHlBeVFJaERLbUEzMVNHMQ?oc=5",
-          "publishedAt": "2026-11-26T07:33:20+00:00"
+          "title": "Beyond AI: Why the future of geoscience software is trusted subsurface intelligence - GeoExpro",
+          "publisher": "GeoExpro",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekM5eTR6SXlwWlhrMzktbUpCUGlXT1ZWNFpoazhEcUhXOWFSek4tUzg4ZWI0Z3d3ZklCWHZvOEZjT2JVTGlMTUVYbktVbjlkaGpBV3JXWTlCRHB2UTNESGdLQ2oxQjZaU3Vhekw4cTE0UzBxc2J5V0xNcVFvRzhLNjJxaWJmREdCbmg5MjhJdWR3QzBncV9uU3VYU1F5R0xlUlRYWFplNA?oc=5",
+          "publishedAt": "2026-11-26T05:50:57+00:00"
         }
       ],
       "scores": {
@@ -1069,77 +1135,16 @@
       ]
     },
     {
-      "id": "315a2955eff92e",
-      "title": "Beyond AI: Why the future of geoscience software is trusted subsurface intelligence",
+      "id": "2885ab6d9deba3",
+      "title": "Notes app in iOS 27 gets notable upgrades: Here is everything new",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Beyond AI: Why the future of geoscience software is trusted subsurface intelligence - GeoExpro",
-          "publisher": "GeoExpro",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekM5eTR6SXlwWlhrMzktbUpCUGlXT1ZWNFpoazhEcUhXOWFSek4tUzg4ZWI0Z3d3ZklCWHZvOEZjT2JVTGlMTUVYbktVbjlkaGpBV3JXWTlCRHB2UTNESGdLQ2oxQjZaU3Vhekw4cTE0UzBxc2J5V0xNcVFvRzhLNjJxaWJmREdCbmg5MjhJdWR3QzBncV9uU3VYU1F5R0xlUlRYWFplNA?oc=5",
-          "publishedAt": "2026-11-26T05:50:57+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "b9a5251f7d2e9b",
-      "title": "배움이 나눔으로! 어르신 찾아가는 '방문인지활동가' 교육·봉사 현장",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "배움이 나눔으로! 어르신 찾아가는 '방문인지활동가' 교육·봉사 현장 - 서울시청",
-          "publisher": "서울시청",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00V1lKNXZCYXRzb3JrbENDejc2NnlvSTI5dnBhTW1uMF9zSjVjald4ZGxUR1JtOE5FNEk2ZzM2MFJKbEdpS24tVmh5RkYxSFBEV0pxQlgteFY?oc=5",
-          "publishedAt": "2026-11-27T00:49:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "67789b89b4e7af",
-      "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams - Memeburn",
-          "publisher": "Memeburn",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TLUh6RWZEcjlhNERmTk9WaTB5VzlUa3dhSmYxbjY3clltTmtZOTJIak1uOU1wNTRUZTZEOTJ5cXFBSGtzUEtPN19aZjZUVFd5UXBZenliTUw3VldoOWc?oc=5",
-          "publishedAt": "2026-11-25T19:45:38+00:00"
+          "title": "Notes app in iOS 27 gets notable upgrades: Here is everything new - آي-فون إسلام",
+          "publisher": "آي-فون إسلام",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXY3U25jcVpxcGYzdXVzLUlKdWY2TTdNNVlfNC02NkJlVmVXOWVkaHZvOUt1NEtUWTdfYmpFZHhBRmI2TDZzMElxUmhNcjRPejFjQU9PR05LWGY5Z0M2S3hua0VManJ1YVowbWs0V19HdnlQYlNuSC1uX1JBcE5VX2RjVlRZMk1YZ01kbGdWd2RVOTlpYVRPUTVVTG1KQ1VEU2NPTUZ2c3F4SngwNFZkZkUtcXdyUQ?oc=5",
+          "publishedAt": "2026-11-26T00:49:41+00:00"
         }
       ],
       "scores": {
@@ -1191,16 +1196,16 @@
       ]
     },
     {
-      "id": "a2b485fccc78ff",
-      "title": "4 GRC Tools: Vanta vs Drata vs Secureframe vs Sprinto",
+      "id": "67789b89b4e7af",
+      "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "4 GRC Tools: Vanta vs Drata vs Secureframe vs Sprinto - shattered.io",
-          "publisher": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamVrN0tPbzBvaGx6R1NfcHFkcnM1ZTZjVkx4V01tUkxQUGlLYTdpZXlKNkVuRHlVMmhRVnVvSV8xcTRGRHQtUFItOUNRNVgyUlpERnNIczVWai1Ddm1rQlBORTlGMjNxQUhBVl94MTJjMW9feXk1MnU1dFJaYm1BODhjcw?oc=5",
-          "publishedAt": "2026-11-25T16:31:28+00:00"
+          "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams - Memeburn",
+          "publisher": "Memeburn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TLUh6RWZEcjlhNERmTk9WaTB5VzlUa3dhSmYxbjY3clltTmtZOTJIak1uOU1wNTRUZTZEOTJ5cXFBSGtzUEtPN19aZjZUVFd5UXBZenliTUw3VldoOWc?oc=5",
+          "publishedAt": "2026-11-25T19:45:38+00:00"
         }
       ],
       "scores": {
@@ -1252,16 +1257,16 @@
       ]
     },
     {
-      "id": "569e5bff6ac166",
-      "title": "iOS 27 Shortcuts App: All the Best New AI Tools and Automations",
+      "id": "a2b485fccc78ff",
+      "title": "4 GRC Tools: Vanta vs Drata vs Secureframe vs Sprinto",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "iOS 27 Shortcuts App: All the Best New AI Tools and Automations - The Mac Observer",
-          "publisher": "The Mac Observer",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWkFqdENkU2Itc3A0N0l1RjA2bnJhV3lfcWc1SnktYlNnLUhLNXpicEJwRzdTWEhvUUN4cTR1OC0tTUFVVnlhWHhaVEQ3QVVOWW8wWFNHWUFkRnJ6UElSNGFsZmd3RWd6Nk5VYURGSms0QTdZZi1OX0otdXlLaE11c1ZqRzJTV3VITFZRU21Ccnc4b2ZPRk4yU1czWnRtZ2xEbmx0cDNwMXlMQQ?oc=5",
-          "publishedAt": "2026-11-25T15:01:58+00:00"
+          "title": "4 GRC Tools: Vanta vs Drata vs Secureframe vs Sprinto - shattered.io",
+          "publisher": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamVrN0tPbzBvaGx6R1NfcHFkcnM1ZTZjVkx4V01tUkxQUGlLYTdpZXlKNkVuRHlVMmhRVnVvSV8xcTRGRHQtUFItOUNRNVgyUlpERnNIczVWai1Ddm1rQlBORTlGMjNxQUhBVl94MTJjMW9feXk1MnU1dFJaYm1BODhjcw?oc=5",
+          "publishedAt": "2026-11-25T16:31:28+00:00"
         }
       ],
       "scores": {
@@ -1374,67 +1379,6 @@
       ]
     },
     {
-      "id": "ffcc51cd419866",
-      "title": "Does AI Trading Tools Change The Bull Case For Schwab (SCHW)?",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Does AI Trading Tools Change The Bull Case For Schwab (SCHW)? - Simply Wall St",
-          "publisher": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3VXVUtaNm15WjlnTTI5b2VfbWE4UlB1dlRmYWhobzdCVGZIV2M2SjU5MkpXUDVNdTdtU1N3V3ZpSWtqUVN6aW1YLUo1ZjNaQ0EyRUpYVnN1aGI0MGFrSlprelhZQnFvRGpyZ25aZkpuMlp2WlJuOFNKN2pKOHdkQXJBenFaMGRCOXppNExBRWNQRlNqcmx4NXYzWW1ReWNoTjhmNHBJLXNYeVA1T21iZVNfYUVyUFlJeGhUYW9venRnbjFENnpPamQ1eHRabFVUYlNQd1VUajNqX1HSAeABQVVfeXFMT0lVUWVqNExXM1lEVHZEd1NIenoxX2tYc0l4SGxSYWR2QnVyVmxHMnRMcDMtakpJQlQyU3h0MEtqZWRZOTRZZnBfNkpTWHhmOURCT19YX3N3bGF1dkNaVkJGMHNWSGZoTFhYUm9TYTRqdEJ2ZzFDVm5mWG5FN1R5OVBZbFEwZ3ZTdzFBeURZdDBxS2tzVWFCcERJUDU0dk9mNndSd1RQa3VSLVhlLUNoWktpNEowNlk2ZkFhTGdSUWY2SzY0cXVONXAzSXhIWTFzRDhtamNEUjViZVlwVVpEZlg?oc=5",
-          "publishedAt": "2026-11-25T13:15:08+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "a05a36135306c5",
-      "title": "일하는 즐거움으로 여는 당당한 내일, 역대 최대 118만 개 노인일자리 사업에 참여하세요",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "일하는 즐거움으로 여는 당당한 내일, 역대 최대 118만 개 노인일자리 사업에 참여하세요 - 실버아이뉴스",
-          "publisher": "실버아이뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQdXR2d2JnWWhxeUliNTJGUWZFNnJYa01nNXpCMlRRQUl0ZkF3QzBoWVlvZF9yZ1ZfclRTbG1zY28tbVc3Q2w2WkhLajRTN1VrQ3plZWJFYmhCeHJxWUtfTWFfV0JWWDVwUGtQbQ?oc=5",
-          "publishedAt": "2026-11-26T04:20:15+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
       "id": "c9bee595f7d837",
       "title": "10 Best AI Tools for Business (November 2026)",
       "category": "AI·생산성",
@@ -1466,16 +1410,16 @@
       ]
     },
     {
-      "id": "d466c3bc67af46",
-      "title": "‘동물복지진흥원이 나아갈 길’ 국회토론회 27일 개최",
+      "id": "50840a29003b17",
+      "title": "원주시 노인일자리·사회활동 지원사업 참여자 모집",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "‘동물복지진흥원이 나아갈 길’ 국회토론회 27일 개최 - 데일리벳",
-          "publisher": "데일리벳",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51S2RNTHJhUXZ0cGhQR3YxWkFrRUpOcVFMemhBV3pReUJ1ZUVmM0UxWmVsbTFiR185X2RWaUMyVVJRSEV6V1dNazF3emU2ZEEtT0xDUFU3V3I?oc=5",
-          "publishedAt": "2026-11-26T01:08:21+00:00"
+          "title": "원주시 노인일자리·사회활동 지원사업 참여자 모집 - 강원일보",
+          "publisher": "강원일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ENDYwZkRGdndBTElvbXFDd21ZSzhsd0pHUVQ0VzZpMi1oT09GQU1aeDl4UVFUQl9TbWt4NThGY1Yydk1DZ1NUX1o0TmV0UUIxZndhZndXWlozb0k?oc=5",
+          "publishedAt": "2026-11-26T01:44:24+00:00"
         }
       ],
       "scores": {
@@ -1527,16 +1471,16 @@
       ]
     },
     {
-      "id": "762d0e9fce0ad1",
-      "title": "복지 만난 에이지테크, ‘지속 사용 구조’가 핵심",
+      "id": "d466c3bc67af46",
+      "title": "‘동물복지진흥원이 나아갈 길’ 국회토론회 27일 개최",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "복지 만난 에이지테크, ‘지속 사용 구조’가 핵심 - 이투데이",
-          "publisher": "이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WWVk3V25kZTNrSUlTX2w5SjBGNms0YXZRS0ZQU2xMNlQyb203NF9IVTZiQUpaMjJHLThEd0VDdVZnSlF6QW5vNFE2TVVfOXppSEVFZE5IUjVxdw?oc=5",
-          "publishedAt": "2026-11-25T23:44:00+00:00"
+          "title": "‘동물복지진흥원이 나아갈 길’ 국회토론회 27일 개최 - 데일리벳",
+          "publisher": "데일리벳",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51S2RNTHJhUXZ0cGhQR3YxWkFrRUpOcVFMemhBV3pReUJ1ZUVmM0UxWmVsbTFiR185X2RWaUMyVVJRSEV6V1dNazF3emU2ZEEtT0xDUFU3V3I?oc=5",
+          "publishedAt": "2026-11-26T01:08:21+00:00"
         }
       ],
       "scores": {
@@ -1557,16 +1501,16 @@
       ]
     },
     {
-      "id": "8d8bc46bd173ca",
-      "title": "[PRNewswire] SDLG Group Holds Mining Equipment New Product Launch",
+      "id": "eedcc9d135ca8b",
+      "title": "vivo X500 Series, X Fold6 now available online with exclusive freebies",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "[PRNewswire] SDLG Group Holds Mining Equipment New Product Launch - Yonhap News Agency",
-          "publisher": "Yonhap News Agency",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkQ0lHVWhYQ1hta1J5bFQxZXdHSkNIcmlmWVRjY1BFN2F3YU5TNU5ic2wzMXN6cElVRDVpcHhtWWlBckxMZWZoNVd0Yk53dTdIZVNfZE1rclEzSHAyc05iNmJXUW1PNzdBQ0lQc09aSVpleEJzdldSLXAzSUx4aWs?oc=5",
-          "publishedAt": "2026-11-28T11:12:23+00:00"
+          "title": "vivo X500 Series, X Fold6 now available online with exclusive freebies - LionhearTV",
+          "publisher": "LionhearTV",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd1lkM3VtbWtpVUVNdGpGVDFTdFZLNng1SjdjbEYtTVUtcGE1UlNWOWNib1VUQndsSVE2TGFDMDRYNHpHR0d5Zm9tT2RwdWZtX3BSTk1FVk50VG52QXVtOHdXWU4yQ243ZGZCbEUtSnRTNjNuc0Z4WWZPRTltdkp0eElkN1V4a0JLYVJ2MUxxaDU3U0p2dzlWMXh3ZERrUGY0SVA3Qi1lb00?oc=5",
+          "publishedAt": "2026-11-28T15:22:30+00:00"
         }
       ],
       "scores": {
@@ -1617,16 +1561,16 @@
       ]
     },
     {
-      "id": "7bb7bc0967533c",
-      "title": "OPPO K13x 5G and F29 5G Get Stable ColorOS 17 Update in India: Check What’s New",
+      "id": "beabc5dd24a3f2",
+      "title": "Samsung Galaxy S27 Ultra: Everything We Know So Far About Launch Timeline, Price, Design and Specs",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "OPPO K13x 5G and F29 5G Get Stable ColorOS 17 Update in India: Check What’s New - My Mobile India",
+          "title": "Samsung Galaxy S27 Ultra: Everything We Know So Far About Launch Timeline, Price, Design and Specs - My Mobile India",
           "publisher": "My Mobile India",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkJJbUcyMDZpc0xKakpLa2ZSY19UdUxzdkNzYzVoX0dQd21SSjlXV2ltaFRvRVhFYnVNVUJ3b09SaEVCNmdSZFVnTjVUemwwNml5LU1Bekp6UFFVSnh1UVJtUkNGT2h3enlPMkFmLVhTS21pRFQ4OU0ySDc3OGVyQ09ndTg0Mk9sbzIyRll4TWUzeV84bmFkOU5oa0pKTzcxRWdwVEwyVkwzUGNS?oc=5",
-          "publishedAt": "2026-11-27T12:01:03+00:00"
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzd3cVBLNVF0WkFVMkVPdG5HeVhlTHlMUE9QYk5FYnhvTEs4aF9HN0t0M1FvYUNVc2NUaktJcDdnLVN6T3dhTnBNZGdFdzByei1QenBQYVNweWh5VEdmSGxHX2lNNS1XTFptYWpmWEZlcWhleTU4NlJ3aW90RHMtS1BFcWllQ0MtS1NxM3RSZVcwWndiZ3F3Q253TzRVN29FdlBzaFZnaWp5TlItQmx3ck8wcVJPcnpyVXdzTHdCZXE1ZXZh?oc=5",
+          "publishedAt": "2026-11-28T12:41:23+00:00"
         }
       ],
       "scores": {
@@ -1677,16 +1621,16 @@
       ]
     },
     {
-      "id": "fee8413d68d056",
-      "title": "Notion Moves Users to New AI Pricing Plan",
+      "id": "8d8bc46bd173ca",
+      "title": "[PRNewswire] SDLG Group Holds Mining Equipment New Product Launch",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Notion Moves Users to New AI Pricing Plan - Wisevoter",
-          "publisher": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SMkxCOEE3dmZQSFdMUkFUWjgzQVV4MEpGbWFxQnBnc0VzZmhfSkE1Yk9wQjlvZFN5ZFFuT0Y0WDJyY3JrcnNTbEVWT1N3VVZzYXFrV2lwZ2F2MHAwVGJnUWdybUExYlY5amlmMUIyV2VodFlNUGhDMnM5NA?oc=5",
-          "publishedAt": "2026-11-27T06:43:48+00:00"
+          "title": "[PRNewswire] SDLG Group Holds Mining Equipment New Product Launch - Yonhap News Agency",
+          "publisher": "Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkQ0lHVWhYQ1hta1J5bFQxZXdHSkNIcmlmWVRjY1BFN2F3YU5TNU5ic2wzMXN6cElVRDVpcHhtWWlBckxMZWZoNVd0Yk53dTdIZVNfZE1rclEzSHAyc05iNmJXUW1PNzdBQ0lQc09aSVpleEJzdldSLXAzSUx4aWs?oc=5",
+          "publishedAt": "2026-11-28T11:12:23+00:00"
         }
       ],
       "scores": {
@@ -1737,16 +1681,16 @@
       ]
     },
     {
-      "id": "b50261ef6d6e57",
-      "title": "Xiaomi 18 Pro Series debuts in Philippines with dual 200MP cameras",
+      "id": "0f0b584125f9f0",
+      "title": "OpenAI Expands ChatGPT Features and Changes Usage Limits",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Xiaomi 18 Pro Series debuts in Philippines with dual 200MP cameras - Daily Tribune",
-          "publisher": "Daily Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDR5MjJiZkQwQkNLRVJLQ2dxS1lnY19kVEd4RGsxelhRWEpsLXFlVmppTHptbFh6R2xVQUNkeEEtSXBJakR3TWl6SkprZ1ZKUTdUSzN3RDhUMHZkVzFBTF82Q2xITHVQRy1JWVlMTHE3NE1uS1p0VVROTTFYcEozLXd4dkFVYnFGNmZpY2FnTEZ5bEhhMWJuYkI4N1RrSlVBTWc?oc=5",
-          "publishedAt": "2026-11-27T03:13:36+00:00"
+          "title": "OpenAI Expands ChatGPT Features and Changes Usage Limits - Peradaban.id",
+          "publisher": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsa0ZSVktLVXUyTFY5OTZlb2oyajQ1V0lmSWxmUVhKUmtRSGlLU2JJWHZKZ0FUTTN6SGJaZEdtUm1JWTFmMm9feS1mNjhDaV9MMmVwYktDN3o1WEpjSnJCQjh3Q0J6TVpYOHUxOQ?oc=5",
+          "publishedAt": "2026-11-28T10:13:36+00:00"
         }
       ],
       "scores": {
@@ -1797,16 +1741,16 @@
       ]
     },
     {
-      "id": "9ce1c05b1a73e2",
-      "title": "News - UK economy could be better placed than other economies to benefit from AI",
+      "id": "7bb7bc0967533c",
+      "title": "OPPO K13x 5G and F29 5G Get Stable ColorOS 17 Update in India: Check What’s New",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "News - UK economy could be better placed than other economies to benefit from AI - University of Nottingham",
-          "publisher": "University of Nottingham",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBISXExQWw1bTdSU0E1MmNEMW81SkdEaTZUdFZPSUJ0WnBFRk9TMXpGb0VYaVZDTWIxQ3NRSS11M0tVRTVRbXFQeS1xaGFMa1N3R3dCNDdobmF5a3k1R2VjQk1DVng1ZklfUk1Qeg?oc=5",
-          "publishedAt": "2026-11-26T16:05:50+00:00"
+          "title": "OPPO K13x 5G and F29 5G Get Stable ColorOS 17 Update in India: Check What’s New - My Mobile India",
+          "publisher": "My Mobile India",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkJJbUcyMDZpc0xKakpLa2ZSY19UdUxzdkNzYzVoX0dQd21SSjlXV2ltaFRvRVhFYnVNVUJ3b09SaEVCNmdSZFVnTjVUemwwNml5LU1Bekp6UFFVSnh1UVJtUkNGT2h3enlPMkFmLVhTS21pRFQ4OU0ySDc3OGVyQ09ndTg0Mk9sbzIyRll4TWUzeV84bmFkOU5oa0pKTzcxRWdwVEwyVkwzUGNS?oc=5",
+          "publishedAt": "2026-11-27T12:01:03+00:00"
         }
       ],
       "scores": {
@@ -1857,16 +1801,16 @@
       ]
     },
     {
-      "id": "d42924dffd145e",
-      "title": "Hugging Face adds public dashboard for comparing local AI speed on AMD hardware",
+      "id": "64838c12f207e7",
+      "title": "iOS 27.3 vs One UI 9.5 Betas Bring Major AI and Privacy Features",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Hugging Face adds public dashboard for comparing local AI speed on AMD hardware - Superpower Daily",
-          "publisher": "Superpower Daily",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVNXdE9IUFA5VnFSRzRaWl85RWY3d3dXUlhpaEVEUmNjVFlhbVVqYTJqNUVXOGpXZ2xOenFmclVxQTNLc1hjcWZBLVNRc2tQTjUzZGhKN294U3I3dUNsUklFRnJpZ1pRc3hYMlMwUlNXajNKUUl1bklreUljd0lBZzZUMzZYVk5wQjFOLV9Hb1U5SkJyLUhaNE1qalJOV3pzZkNGX2l2dzhQVE5YSks1NWRaNA?oc=5",
-          "publishedAt": "2026-11-26T12:24:30+00:00"
+          "title": "iOS 27.3 vs One UI 9.5 Betas Bring Major AI and Privacy Features - NewsBricks",
+          "publisher": "NewsBricks",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEgyUmNJZEE1dmx3RXFob2FicXNlS0pCdTZ4dlpNMDlTUVFxaVdUalY1U1hzMGJrVDVuQUdtaDI5WGxjTWtYREl3bXhxQVhLMUw3RE1KMWoySTFfLUJIY2ktdzBWUDhXdmdDMlQyU0l2ZExHY084bmxuYkhaaXVZdm55bnJVeVlrQlNYdFNjd25jdw?oc=5",
+          "publishedAt": "2026-11-27T10:18:36+00:00"
         }
       ],
       "scores": {
@@ -1895,7 +1839,7 @@
         {
           "title": "\"분유 사야 하는데\"···남구 '부모급여' 지급 지연 우려 - 무등일보",
           "publisher": "무등일보",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCLWV5TmdtdnQyRjR3S1RYU2ZxZEZ5eVhrTlZYRm5YYkZlYURwOC15LV9qNjNKWnQ0eGwzN01yZURCZmRUUGZvM3NRYkI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15TnNkZ0lNN1E4T2h0ODdRS0Vwd3hNQXBBWkNGSFFJQUh6WkkzUGZBYXBHbkRaYmxoby15dExuNkp5OG1XYVlF?oc=5",
           "publishedAt": "2026-11-25T07:44:00+00:00"
         }
       ],
@@ -1917,16 +1861,16 @@
       ]
     },
     {
-      "id": "6c3caf1188b80e",
-      "title": "TECNO CAMON 50 Launches in Pakistan with Underwater Photography and Advanced TECNO AI",
+      "id": "b50261ef6d6e57",
+      "title": "Xiaomi 18 Pro Series debuts in Philippines with dual 200MP cameras",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "TECNO CAMON 50 Launches in Pakistan with Underwater Photography and Advanced TECNO AI - TechJuice",
-          "publisher": "TechJuice",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSC1oOXlibGx2enhGWEQtN0lSRzdMZ0VnNlloOGxUN3hOTzFOSDhNbmN2N0ZmM2g3ZWFhUEpaSWFycVNJYXliQ3FkUnZLSElwb2l3T1RjUVZvM0Rnb1hlT3gzS21OcjVXSkVzeC1jUHlNWVhDZHNYdHJ0dVQ4LTNTV1RMVnhPV1VIdmVmaXdOMkJBYW5Rd2l6MHRnU2NmX25pRF9HTjBZdXFyVDlrNkd0UQ?oc=5",
-          "publishedAt": "2026-11-26T02:23:42+00:00"
+          "title": "Xiaomi 18 Pro Series debuts in Philippines with dual 200MP cameras - Daily Tribune",
+          "publisher": "Daily Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDR5MjJiZkQwQkNLRVJLQ2dxS1lnY19kVEd4RGsxelhRWEpsLXFlVmppTHptbFh6R2xVQUNkeEEtSXBJakR3TWl6SkprZ1ZKUTdUSzN3RDhUMHZkVzFBTF82Q2xITHVQRy1JWVlMTHE3NE1uS1p0VVROTTFYcEozLXd4dkFVYnFGNmZpY2FnTEZ5bEhhMWJuYkI4N1RrSlVBTWc?oc=5",
+          "publishedAt": "2026-11-27T03:13:36+00:00"
         }
       ],
       "scores": {
@@ -1977,16 +1921,16 @@
       ]
     },
     {
-      "id": "216ad8f0bd3e5d",
-      "title": "TECNO Camon Slim 5G brings ultra-slim design, powerful imaging and practical AI to Filipino consumers",
+      "id": "9ce1c05b1a73e2",
+      "title": "News - UK economy could be better placed than other economies to benefit from AI",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "TECNO Camon Slim 5G brings ultra-slim design, powerful imaging and practical AI to Filipino consumers - Philstar.com",
-          "publisher": "Philstar.com",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaEJmVlhnbDBSTzVCSjY3OUJySUNRdFJGOHJpYi1KTHFmMGdjTUlGa251Mm9MZXc5QnZ0cTlCOTZKM3FhcGUxY3ZZcGZDTldSaDZ3dnQ1cG1KUkZOSXpGcUlPaHNOOUU5VEF4VjFXdzc3Z1UwUjlkZDFMbGRXRzFVMTZWVDJHZ2pjQmY4eFZEeXNRajFhUkhGYU90OGRsQTJaTFZ3VWFiZVBQalZKdTdNdThtcmZ3NFM3enUxQjFuWWpTMXFXVmJ2cFdhbmIzUURQTC1ZZWg4S2Q3RVZhWXRsNHNSR2lVeThsR1BuSWt5TjIwdFZ1XzlN0gH3AUFVX3lxTFBoQmZWWGdsMFJPNUJKNjc5QnJJQ1F0UkY4cmliLUpMcWYwZ2NNSUZrbnUyb0xldzlCdnRxOUI5NkozcWFwZTFjdllwZkNOV1JoNnd2dDVwbUpSRk5JekZxSU9oc045RTlUQXhWMVd3NzdnVTBSOWRkMUxsZFdHMVUxNlZUMkdnamNCZjh4VkR5c1FqMWFSSEZhT3Q4ZGxBMlpMVndVYWJlUFBqVkp1N011OG1yZnc0Uzd6dTFCMW5ZalMxcVdWYnZwV2FuYjNRRFBMLVllaDhLZDdFVmFZdGw0c1JHaVV5OGxHUG5Ja3lOMjB0VnVfOU0?oc=5",
-          "publishedAt": "2026-11-26T01:35:00+00:00"
+          "title": "News - UK economy could be better placed than other economies to benefit from AI - University of Nottingham",
+          "publisher": "University of Nottingham",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBISXExQWw1bTdSU0E1MmNEMW81SkdEaTZUdFZPSUJ0WnBFRk9TMXpGb0VYaVZDTWIxQ3NRSS11M0tVRTVRbXFQeS1xaGFMa1N3R3dCNDdobmF5a3k1R2VjQk1DVng1ZklfUk1Qeg?oc=5",
+          "publishedAt": "2026-11-26T16:05:50+00:00"
         }
       ],
       "scores": {
@@ -2037,16 +1981,16 @@
       ]
     },
     {
-      "id": "323cbe2609008e",
-      "title": "Bing",
+      "id": "2867f77eeacc6e",
+      "title": "Is the UK built to win from AI? The adoption evidence says not yet",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Bing - Britannica",
-          "publisher": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0cmJzdExkNWhleXZRbUQtSzNLQ0pwaDFCck8zQzR3Vk1USHUzb1BrdV9jUHZaQU9USVAzalVQLXczdG0xbzRPckdaTzJEak1YMUhDMU5kdlJpeEFwM3Q3NA?oc=5",
-          "publishedAt": "2026-11-25T18:13:00+00:00"
+          "title": "Is the UK built to win from AI? The adoption evidence says not yet - Resultsense",
+          "publisher": "Resultsense",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0lkOVhhVTJZRnE0bVN6MzJtcmNJZjg1dVRsb3JWT3lSSEx2V1Y1Rm5GZUloX0NOQ2xSMkNlbjk4UFpWRExrUTNlNlJFVFRCUmdzY1RnbDdYaVd0QkdmVGhUV25uZFN0Z3k1R19OYTZlbm1JMzVBcHQyMzRsejZNdVk3N0I0eWx0eHlZLQ?oc=5",
+          "publishedAt": "2026-11-26T09:16:08+00:00"
         }
       ],
       "scores": {
@@ -2097,16 +2041,16 @@
       ]
     },
     {
-      "id": "126a1f15cead18",
-      "title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms",
+      "id": "83071288167140",
+      "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms - The Courier-Journal",
-          "publisher": "The Courier-Journal",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYWFrRFpvVGhvMnRIaTg3RGNESEc2YlJEUFlzYUxNeEw4d0s3NVIyQ0tXSnB5Q1Z2Q3hwYXR2SmdQOVF5UWd1N1JoOURMUkNQRkh4alNDSlRSdmtDelZER2hCSEx6M3BsSEV0b1FLSUJ2aGFFdGUyRU5KQ2ZwT21tVzVMeWRBaWU1dWNpUW9iUlRpNWNTLXlvei0tVU81emNiNnBNMmxhMVF5cmdrTjRMeGhsVEx2YVplbmNTekxCeHdKU25jMFE1QVFpN2lmXy1ucnpPaXFOWQ?oc=5",
-          "publishedAt": "2026-11-25T12:56:44+00:00"
+          "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money - CNET",
+          "publisher": "CNET",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5",
+          "publishedAt": "2026-11-25T16:37:00+00:00"
         }
       ],
       "scores": {
@@ -2167,6 +2111,96 @@
           "publisher": "AI Magazine",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUxqSVJZVkk1SThDU1dXek9JNGR3dVJLYTQxNmpRNDNmMzBGY1lxeUk1T3gxWDR0NUU4MVBIVlAzV3NLSGhKck9FRW52VkREdGtyY1k3WHRTa08wUTluQlZlMzluOEd0cDZacjZaZHJ3UW5mUXVzVEJqWWVqQlBjd1hwcDd6NUh6Mmc?oc=5",
           "publishedAt": "2026-11-25T10:27:27+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "f43baee57c37fc",
+      "title": "[2026 강원 시니어산업박람회]“어르신의 일상이 지역산업과 연결될 수 있도록 고민”",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "[2026 강원 시니어산업박람회]“어르신의 일상이 지역산업과 연결될 수 있도록 고민” - 강원일보",
+          "publisher": "강원일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vNjRubmVNc19vdmozS1lTdUhib0gyaTVUNHc3VkNnTVRRSl91TERsT3RsS1VRb0twMzBlVlZKMFVOV1doZ0FINFdBcDkxV2NVeDViYlNNMENUaUk?oc=5",
+          "publishedAt": "2026-11-22T15:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "ae8a74a4e1a3ab",
+      "title": "What clinical AI changes about the skills healthcare staff need",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "What clinical AI changes about the skills healthcare staff need - Innovation News Network",
+          "publisher": "Innovation News Network",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1VUMlJGT1ZEZUNlb1lGN1pUUDVvczhPQUhKT3dRUll2SG9RRkVWVTBTdFEyLVhneDRZY0pRajBJb1I0VEpYRjRCbXhDZDFzZTF1SFAyUl9WVFYyTXgtNGhKZXRGTFNvX3k0OTJLbTVILXFxUDVkUjFzY19SSnRoWGlpTzZ6dU5pejY1VnJNeE1NQmdvSFNKQzZ5b0tuT0ZvdkN3aHlwdHQ1YUtE?oc=5",
+          "publishedAt": "2026-11-24T09:20:30+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "5c8bcfe45e8670",
+      "title": "ZINFI Technologies Introduces AI Studio, Adding 50 AI Use Cases to Its Partner Management Platform",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "ZINFI Technologies Introduces AI Studio, Adding 50 AI Use Cases to Its Partner Management Platform - The Des Moines Register",
+          "publisher": "The Des Moines Register",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdUVCUmNKR2tselVGLU9qeVBrLU1qbEYwQ011dFJiWHNqOFF4d3ctbmZwMmxVTXd5UDBFMm9udWZEdGVsdHY4THZmUmhDdzQ2SmZEaFI1UmpnR0tBSU5nT0h3VFcwajZiOEw2ZGxIRVE5OHVTd0hxQ2NhMGc2UU9Gd2NQd2lIV0RKMkNfck5OMmNYOUg1Q3AyTVhxcG9naGhXU3ZldFhxY0FZTGRsUWZtNF9pbDFNVFpFSlZxaHc0U05WZXZyUFJYYk1FMDBkTEp6LXFRMVc1bXlvVS1BYzNsVEc0SnBJNGlWWmlsaWsySEw?oc=5",
+          "publishedAt": "2026-11-23T17:55:23+00:00"
         }
       ],
       "scores": {
