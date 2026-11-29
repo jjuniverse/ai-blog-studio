@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-11-29T06:33:44.589488+00:00",
+  "generatedAt": "2026-11-29T12:28:16.025484+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-11-29T06:33:44.589488+00:00"
+      "lastSuccessAt": "2026-11-29T12:28:16.025484+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
-      "status": "error",
+      "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-11-29T00:46:26.218707+00:00",
-      "error": "HTTPError (RSS 조회 실패, 이전 기록 유지)"
+      "lastSuccessAt": "2026-11-29T12:28:16.025484+00:00"
     }
   ],
   "posts": [
@@ -320,6 +319,18 @@
     },
     {
       "channel": "tistory",
+      "title": "쿠팡 블랙프라이데이 막차 — 오늘(11/29) 담아야 할 전자기기 5종 실속 비교",
+      "url": "https://blog83848.tistory.com/71",
+      "publishedAt": "2026-11-29T04:53:05+00:00"
+    },
+    {
+      "channel": "tistory",
+      "title": "2026 연말정산 미리보기 12월 18일 마감 — 예상세액 결과별 12월 막차 절세 시나리오",
+      "url": "https://blog83848.tistory.com/70",
+      "publishedAt": "2026-11-29T04:38:32+00:00"
+    },
+    {
+      "channel": "tistory",
       "title": "Taeyeon's 'Unspecial,' BESTie's 13-Year-Old Hit, and ILLIT's Moka: K-Pop's Last Week of November",
       "url": "https://blog83848.tistory.com/69",
       "publishedAt": "2026-11-28T03:53:03+00:00"
@@ -365,18 +376,6 @@
       "title": "✨ 2026 서울 백화점 크리스마스 트리·팝업·마켓 예약 꿀팁 총정리 — 12/3·12/7 오픈 시각까지",
       "url": "https://blog83848.tistory.com/62",
       "publishedAt": "2026-11-27T08:25:27+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "1주택자 종부세 8만 명 급증 — 고지서 확인·감면·분납 총정리",
-      "url": "https://blog83848.tistory.com/61",
-      "publishedAt": "2026-11-27T06:41:51+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "Bank of Korea Hikes Rates to 3.25%: What It Means for Mortgages, Savings and the Won",
-      "url": "https://blog83848.tistory.com/60",
-      "publishedAt": "2026-11-26T12:22:51+00:00"
     }
   ]
 }
