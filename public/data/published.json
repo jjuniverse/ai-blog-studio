@@ -1,22 +1,35 @@
 {
-  "generatedAt": "2026-11-29T00:46:26.218707+00:00",
+  "generatedAt": "2026-11-29T06:33:44.589488+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-11-29T00:46:26.218707+00:00"
+      "lastSuccessAt": "2026-11-29T06:33:44.589488+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
-      "status": "ok",
+      "status": "error",
       "count": 10,
-      "lastSuccessAt": "2026-11-29T00:46:26.218707+00:00"
+      "lastSuccessAt": "2026-11-29T00:46:26.218707+00:00",
+      "error": "HTTPError (RSS 조회 실패, 이전 기록 유지)"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "쿠팡 블랙프라이데이 오늘 마감 | 전자기기 5종 1.7만~10.9만원 실속 비교 (11/29 기준)",
+      "url": "https://blog.naver.com/todaypickkr/224496870642?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-11-29T04:45:20+00:00"
+    },
+    {
+      "channel": "naver",
+      "title": "연말정산 미리보기 12월 18일 마감 — 예상세액별 12월 절세 시나리오",
+      "url": "https://blog.naver.com/todaypickkr/224496850104?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-11-29T04:22:37+00:00"
+    },
     {
       "channel": "naver",
       "title": "태연 정규 4집 컴백·베스티 역주행·아일릿 모카 복귀 총정리 (11월 K팝)",
@@ -304,18 +317,6 @@
       "title": "겨울 방한·건조 대비 꿀템 4종 비교 — 3만 원대 전기요부터 가열식 가습기까지",
       "url": "https://blog.naver.com/todaypickkr/224483723372?fromRss=true&trackingCode=rss",
       "publishedAt": "2026-11-19T09:26:52+00:00"
-    },
-    {
-      "channel": "naver",
-      "title": "데블스 플랜3 '데드 어게인', 첫 주부터 화제성 1위…전 시즌보다 98.9% 올랐다",
-      "url": "https://blog.naver.com/todaypickkr/224483373623?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-19T05:00:14+00:00"
-    },
-    {
-      "channel": "naver",
-      "title": "태연, 정규 4집 발매 후 1년 10개월 만에 단독 콘서트 개최…아시아 투어 ‘F.L.Y.’ 시작",
-      "url": "https://blog.naver.com/todaypickkr/224483300581?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-19T04:02:06+00:00"
     },
     {
       "channel": "tistory",
