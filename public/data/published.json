@@ -1,22 +1,28 @@
 {
-  "generatedAt": "2026-11-29T12:28:16.025484+00:00",
+  "generatedAt": "2026-11-29T18:26:34.495036+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-11-29T12:28:16.025484+00:00"
+      "lastSuccessAt": "2026-11-29T18:26:34.495036+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-11-29T12:28:16.025484+00:00"
+      "lastSuccessAt": "2026-11-29T18:26:34.495036+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "맥북 외장하드 읽기 전용 해결 — 포맷 없이 NTFS 쓰기 방법",
+      "url": "https://blog.naver.com/todaypickkr/224497328471?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-11-29T12:32:58+00:00"
+    },
     {
       "channel": "naver",
       "title": "쿠팡 블랙프라이데이 오늘 마감 | 전자기기 5종 1.7만~10.9만원 실속 비교 (11/29 기준)",
@@ -312,10 +318,10 @@
       "publishedAt": "2026-11-19T09:51:35+00:00"
     },
     {
-      "channel": "naver",
-      "title": "겨울 방한·건조 대비 꿀템 4종 비교 — 3만 원대 전기요부터 가열식 가습기까지",
-      "url": "https://blog.naver.com/todaypickkr/224483723372?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-19T09:26:52+00:00"
+      "channel": "tistory",
+      "title": "맥북 외장하드 읽기 전용 해제 3가지 (NTFS 포맷 없이 쓰기)",
+      "url": "https://blog83848.tistory.com/72",
+      "publishedAt": "2026-11-29T12:39:39+00:00"
     },
     {
       "channel": "tistory",
@@ -370,12 +376,6 @@
       "title": "크리스마스·연말 선물용 가성비 전자기기 TOP 5 — 4만~6만 원대 실속 비교",
       "url": "https://blog83848.tistory.com/63",
       "publishedAt": "2026-11-27T08:39:41+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "✨ 2026 서울 백화점 크리스마스 트리·팝업·마켓 예약 꿀팁 총정리 — 12/3·12/7 오픈 시각까지",
-      "url": "https://blog83848.tistory.com/62",
-      "publishedAt": "2026-11-27T08:25:27+00:00"
     }
   ]
 }
