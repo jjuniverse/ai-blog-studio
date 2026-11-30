@@ -1,22 +1,28 @@
 {
-  "generatedAt": "2026-11-30T12:31:55.278090+00:00",
+  "generatedAt": "2026-11-30T18:29:46.291807+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-11-30T12:31:55.278090+00:00"
+      "lastSuccessAt": "2026-11-30T18:29:46.291807+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-11-30T12:31:55.278090+00:00"
+      "lastSuccessAt": "2026-11-30T18:29:46.291807+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "디지몬 어드벤처 전시회 예매 얼리버드 17,600원 — 홍대 스테이지 비밀 12월 11일 개막",
+      "url": "https://blog.naver.com/todaypickkr/224498966497?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-11-30T14:51:06+00:00"
+    },
     {
       "channel": "naver",
       "title": "피클 AI vs 챗GPT dots 비교·사용법 — 내 일엔 뭐가 맞나",
@@ -312,10 +318,10 @@
       "publishedAt": "2026-11-19T12:02:33+00:00"
     },
     {
-      "channel": "naver",
-      "title": "직장인 가성비 냉동도시락 비교 — 한 끼 3,315원부터 5,280원까지 4종",
-      "url": "https://blog.naver.com/todaypickkr/224483801833?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-19T10:45:39+00:00"
+      "channel": "tistory",
+      "title": "디지몬 어드벤처 전시회 예매 얼리버드 17,600원 — 12월 7일 한정 특전 티켓까지",
+      "url": "https://blog83848.tistory.com/74",
+      "publishedAt": "2026-11-30T14:58:16+00:00"
     },
     {
       "channel": "tistory",
@@ -370,12 +376,6 @@
       "title": "AI Glasses vs Display Glasses vs VR Headsets: Late 2026 Buying Guide",
       "url": "https://blog83848.tistory.com/65",
       "publishedAt": "2026-11-27T09:53:31+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "AI 안경 vs AR 글라스 vs VR 헤드셋 — 2026년 11월 삼축 비교",
-      "url": "https://blog83848.tistory.com/64",
-      "publishedAt": "2026-11-27T09:36:50+00:00"
     }
   ]
 }
