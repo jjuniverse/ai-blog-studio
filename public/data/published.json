@@ -1,22 +1,28 @@
 {
-  "generatedAt": "2026-11-30T18:29:46.291807+00:00",
+  "generatedAt": "2026-12-01T01:01:24.917088+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-11-30T18:29:46.291807+00:00"
+      "lastSuccessAt": "2026-12-01T01:01:24.917088+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-11-30T18:29:46.291807+00:00"
+      "lastSuccessAt": "2026-12-01T01:01:24.917088+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "아이폰 통화녹음 상대방 알림 끄기 — 설정에 없는 이유",
+      "url": "https://blog.naver.com/todaypickkr/224499288981?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-01T00:00:37+00:00"
+    },
     {
       "channel": "naver",
       "title": "디지몬 어드벤처 전시회 예매 얼리버드 17,600원 — 홍대 스테이지 비밀 12월 11일 개막",
@@ -312,10 +318,10 @@
       "publishedAt": "2026-11-19T12:45:14+00:00"
     },
     {
-      "channel": "naver",
-      "title": "건강보험 환급금 조회·신청 방법 — 3년 지나기 전에 챙기는 '숨은 돈' 정리 (2026년 11월 기준)",
-      "url": "https://blog.naver.com/todaypickkr/224483877338?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-19T12:02:33+00:00"
+      "channel": "tistory",
+      "title": "아이폰 통화녹음 상대방 알림 끄기, 통신사별 대안 비교",
+      "url": "https://blog83848.tistory.com/75",
+      "publishedAt": "2026-12-01T00:11:46+00:00"
     },
     {
       "channel": "tistory",
@@ -370,12 +376,6 @@
       "title": "6080 시니어 전용 어플 총정리 — 부모님 폰에 깔아드릴 앱 15개와 큰 글씨 설정",
       "url": "https://blog83848.tistory.com/66",
       "publishedAt": "2026-11-28T03:18:13+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "AI Glasses vs Display Glasses vs VR Headsets: Late 2026 Buying Guide",
-      "url": "https://blog83848.tistory.com/65",
-      "publishedAt": "2026-11-27T09:53:31+00:00"
     }
   ]
 }
