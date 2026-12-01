@@ -1,22 +1,28 @@
 {
-  "generatedAt": "2026-12-01T12:40:53.384858+00:00",
+  "generatedAt": "2026-12-01T18:36:12.887529+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-01T12:40:53.384858+00:00"
+      "lastSuccessAt": "2026-12-01T18:36:12.887529+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-01T12:40:53.384858+00:00"
+      "lastSuccessAt": "2026-12-01T18:36:12.887529+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "아이폰 윈도우 연결 DCIM 비어있을 때 해결 6단계",
+      "url": "https://blog.naver.com/todaypickkr/224500383332?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-01T13:50:44+00:00"
+    },
     {
       "channel": "naver",
       "title": "아이폰 통화녹음 상대방 알림 끄기 — 설정에 없는 이유",
@@ -312,10 +318,10 @@
       "publishedAt": "2026-11-19T13:16:21+00:00"
     },
     {
-      "channel": "naver",
-      "title": "숨은 카드포인트·통신비 미환급금 한 번에 현금화하는 법 (2026년 11월 최신 기준)",
-      "url": "https://blog.naver.com/todaypickkr/224483921729?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-19T12:45:14+00:00"
+      "channel": "tistory",
+      "title": "아이폰 윈도우 연결 DCIM 비어있을 때 — 사진 안 보이는 6가지 원인과 해결",
+      "url": "https://blog83848.tistory.com/76",
+      "publishedAt": "2026-12-01T14:00:09+00:00"
     },
     {
       "channel": "tistory",
@@ -370,12 +376,6 @@
       "title": "난방비 줄이는 방법 8가지 — 보일러 외출모드의 진실 & 도시가스 캐시백",
       "url": "https://blog83848.tistory.com/67",
       "publishedAt": "2026-11-28T03:29:00+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "6080 시니어 전용 어플 총정리 — 부모님 폰에 깔아드릴 앱 15개와 큰 글씨 설정",
-      "url": "https://blog83848.tistory.com/66",
-      "publishedAt": "2026-11-28T03:18:13+00:00"
     }
   ]
 }
