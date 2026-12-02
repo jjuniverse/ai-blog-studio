@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-02T12:41:00.349059+00:00",
+  "generatedAt": "2026-12-02T18:37:44.634403+00:00",
   "disclaimer": "Editorial-only heuristics; no measured traffic, revenue or factual verification. Promotional topics are excluded from recommendations.",
   "candidates": [
+    {
+      "id": "eb769cef2ae0a2",
+      "title": "AWS adds AI productivity tools to Quick workplace assistant",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "AWS adds AI productivity tools to Quick workplace assistant - IT Brief Asia",
+          "publisher": "IT Brief Asia",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSjEzV3N3UWFGZ1VMQW1CTnoxVFVxLXcyQUM0UHFlTGRrTW1tSUpXQVlqNjRGTlM2SU5hNkllNGYtemFvM08tU3hwUmlZR1BfRUFwN0cyMXBLOGdwdWpQOGQ4YjV2VnVwdjQ2RmtkTTd0SG5qUU1VZXhWLTdrUWI3bTkxaks2UEp1eW10NFd5NA?oc=5",
+          "publishedAt": "2026-12-01T10:04:03+00:00"
+        },
+        {
+          "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft - Reuters",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTEwUlNhMzc5cXBFWnVXMGROaFE2WFhrUHhreDNuR0hfSnotY05ZUnVjNjh1LU9aWXUycDg1WmpDLS1ZanRHbHFUbDc3T1oyT0ZaeFk5cVdycU5nN281Y09aUkVtdklqMkpXWlBjMjhvZXJrLTJfdWxpaG5ra2RaRW84X0lGODdrTEpoLVg1U3pmT2pBN1cwM0Z6QVA0VEp1dXc4YzFHblRMWnFrR1FJaW0wOXNuN2Q4a0M2YXRnYXNxYXRXUGRYU1BvRENQYlk?oc=5",
+          "publishedAt": "2026-11-30T08:05:32+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 45,
+        "independentPublisherCount": 2,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "research_required",
+      "reasons": [
+        "복수 매체 헤드라인 확인: 원문 및 공식 발표 추가 검증 필요",
+        "도구·생산성 관련 키워드"
+      ]
+    },
     {
       "id": "ed6d934f59fa3b",
       "title": "한샘, 웨이브 예능 ‘연애남매2’ 공식 협업사 참여…출연진 숙소 인테리어 연출",
@@ -36,122 +73,6 @@
       "status": "research_required",
       "reasons": [
         "복수 매체 헤드라인 확인: 원문 및 공식 발표 추가 검증 필요"
-      ]
-    },
-    {
-      "id": "eb769cef2ae0a2",
-      "title": "AWS adds AI productivity tools to Quick workplace assistant",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "AWS adds AI productivity tools to Quick workplace assistant - IT Brief Australia",
-          "publisher": "IT Brief Australia",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGdTd0JVNmI1c1U3TEZLU19yOGY1UFpVdmNYN1pHeTV6aXlwRG9UdXo2REdhLUZPVzJEMUtULXhyamYzekstbWVTM09JWHZwWjNxNklzWXRiQTNXbUZaNXFPcllfUFE1UGRaaVdSOWNoQnd2M3BORWFUQkgxVnljQWNHZ0RNTFdwdzdXTjlOM29aZw?oc=5",
-          "publishedAt": "2026-11-30T22:15:00+00:00"
-        },
-        {
-          "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTEwUlNhMzc5cXBFWnVXMGROaFE2WFhrUHhreDNuR0hfSnotY05ZUnVjNjh1LU9aWXUycDg1WmpDLS1ZanRHbHFUbDc3T1oyT0ZaeFk5cVdycU5nN281Y09aUkVtdklqMkpXWlBjMjhvZXJrLTJfdWxpaG5ra2RaRW84X0lGODdrTEpoLVg1U3pmT2pBN1cwM0Z6QVA0VEp1dXc4YzFHblRMWnFrR1FJaW0wOXNuN2Q4a0M2YXRnYXNxYXRXUGRYU1BvRENQYlk?oc=5",
-          "publishedAt": "2026-11-30T08:05:32+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 45,
-        "independentPublisherCount": 2,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "research_required",
-      "reasons": [
-        "복수 매체 헤드라인 확인: 원문 및 공식 발표 추가 검증 필요",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "470fdfe2b7d25a",
-      "title": "역대 최대 118만 개… ‘2027년 노인일자리’ 참여자 27일부터 모집",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "역대 최대 118만 개… ‘2027년 노인일자리’ 참여자 27일부터 모집 - 복지타임즈",
-          "publisher": "복지타임즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQVWhGVzlkLVBKOGZlbGNWSmhIOVFINFg4dEZ3REhtTElxWWRlaG1Ca2J1RXhmUXVvYlZDQUxaQlUweERjM2RtVVlXQVNfWGUyV0lhTHlWNDNoeFJQMzBnRHExQ1VVTjZzbXNrVw?oc=5",
-          "publishedAt": "2026-11-26T08:00:00+00:00"
-        },
-        {
-          "title": "내년 노인일자리 역대 최대 118만개…내일부터 참여자 모집 - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Vk5ocjhiZlFEWEFVRVY0V2hweUUwZVg1cV9XMDhXQjVqLWlIUU1KRklnNjVaTFFDT0JCM0g0WnIzSnQ3cTVnZnlCRURUSW1XTWJycHR5SnNBVHPSAWBBVV95cUxQdDE2ZGQ2UHVNNjFoT0UtZUlzMk5mcDU3MzdrSXVjY3BDVXJhTTdQUENGNThlS2VNSzloRHdvRnRXaDgzTTdBaDZnS2wxb1R0UElIeEJOd0xVZFh3NGkwNVU?oc=5",
-          "publishedAt": "2026-11-26T03:00:11+00:00"
-        },
-        {
-          "title": "복지부, 내년 노인일자리 118만개 푼다…27일부터 참여자 모집 - 뉴스핌",
-          "publisher": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmR2x5SGxjblV2OWt6cmp4RGRBOHZPLVpDajBvV1FndTZ6cHNfb05FWVFoX05ZRENtVktHTzM5dEFPZ1BrYU9ISnJJSTdiQk15YTh3M09MTko1UXZX?oc=5",
-          "publishedAt": "2026-11-26T03:00:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 60,
-        "independentPublisherCount": 3,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "research_required",
-      "reasons": [
-        "복수 매체 헤드라인 확인: 원문 및 공식 발표 추가 검증 필요"
-      ]
-    },
-    {
-      "id": "0e648bfe7375df",
-      "title": "Amazon Expands AWS Quick with AI-Powered Productivity Tools to Compete with Microsoft and Google",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Amazon Expands AWS Quick with AI-Powered Productivity Tools to Compete with Microsoft and Google - Yahoo Finance",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0MzQ3ZGNDg4ZE1vdHFpb1d2VGZITUlyUEdaVlhJWlg0N1JUbVZ0WTJqN0NNZkoyX1F1QzY5WkZUeWtQRzEyOEdxdmdRME4yOEpJdW9VZ3NOcGdlNmo2X3ZjeGJFWDdUcndCaGlBLXdBcXFQd2ZOcDR1U1IxdnN0aUpMOEpQclp1b1ZFcFUxZm1wWmxTVFE?oc=5",
-          "publishedAt": "2026-11-30T11:17:24+00:00"
-        },
-        {
-          "title": "Amazon adds AI-powered tools to Quick software to take on Google, Microsoft - Business Standard",
-          "publisher": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZlVKczZ2c2dGOFJoajhiY3g4cjc3VWQyVWdJMTI2RFVNcEh5WGFNSzJWenpvSHZDOE9uS25WNmltUWI3RTZuN0czclJaLUE1Tm9ma2tqdnEwUmJkTHVUSElKaUNaaTNCU0hRRjhLWDJGc01PNmhuOGpZbGlXRF82MWdKZ2Q3SVVRQ0ZtWjF5QnhTbzN1b3RfeXF6b1c0RlZOX2JLUEQzb3dCcHI0TC1aVlVWLURzbGtxWkp4THdJU3pCcFhnNFFyZUV3bjlTN0d0bENDUkxNQmpkb3pHeWtMVkFZNTV5UnpF0gHoAUFVX3lxTE9mVUpzNnZzZ0Y4UmhqOGJjeDhyNzdVZDJVZ0kxMjZEVU1wSHlYYU1LMlZ6em9IdkM4T25LblY2aW1RYjdFNm43RzNyUlotQTVOb2Zra2p2cTBSYmRMdVRISUppQ1ppM0JTSFFGOEtYMkZzTU82aG44allsaVdEXzYxZ0pnZDdJVVFDRm1aMXlCeFNvM3VvdF95cXpvVzRGVk5fYktQRDNvd0JwcjRMLVpWVVYtRHNsa3FaSnhMd0lTekJwWGc0UXJlRXduOVM3R3RsQ0NSTE1CamRvekd5a0xWQVk1NXlSekU?oc=5",
-          "publishedAt": "2026-11-30T08:36:56+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 45,
-        "independentPublisherCount": 2,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "research_required",
-      "reasons": [
-        "복수 매체 헤드라인 확인: 원문 및 공식 발표 추가 검증 필요",
-        "도구·생산성 관련 키워드"
       ]
     },
     {
@@ -200,7 +121,7 @@
           "title": "서영교 법사위원장 “아동수당 18세까지 월 20만 원 목표… 임신수당도 만들고 싶다” - 베이비뉴스",
           "publisher": "베이비뉴스",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRDBDWkc1ZXBqd0g2aVhJdV9YaE5nV0pIOVcwUENJajliV0VjMDU5NzZrMzVTdEE4aEN6V1Vfb3JvbWl2UVR5dmJZb2dzNXFfWk9oMW1MSFN5bXVhejdPUU1GN3AxaXE1eVAzWA?oc=5",
-          "publishedAt": "2026-12-02T12:20:39+00:00"
+          "publishedAt": "2026-12-02T18:17:42+00:00"
         }
       ],
       "scores": {
@@ -218,37 +139,6 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "4752a043f465c0",
-      "title": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요 > 뉴스",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요 > 뉴스 - 진해신문",
-          "publisher": "진해신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DSWNxWFB0RFozOWUxNDdkcTRtUFRoQ2RoZFhsRVB5RFhtWnNsOGthNGVVU2xxWDJvZmpTYndPeVhzaEdWbnRWQXAyUjFRUTlVcmc3aVJVMlp2aGdqTXRNNFBBRExSTFZoV1QyYXRhQ1RYQUhocW9RWVR5dkc?oc=5",
-          "publishedAt": "2026-12-01T17:49:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 26,
-        "shortformFitHeuristic": 52,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
       ]
     },
     {
@@ -284,6 +174,37 @@
       ]
     },
     {
+      "id": "4752a043f465c0",
+      "title": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요 > 뉴스",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요 > 뉴스 - 진해신문",
+          "publisher": "진해신문",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DSWNxWFB0RFozOWUxNDdkcTRtUFRoQ2RoZFhsRVB5RFhtWnNsOGthNGVVU2xxWDJvZmpTYndPeVhzaEdWbnRWQXAyUjFRUTlVcmc3aVJVMlp2aGdqTXRNNFBBRExSTFZoV1QyYXRhQ1RYQUhocW9RWVR5dkc?oc=5",
+          "publishedAt": "2026-12-01T17:49:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 26,
+        "shortformFitHeuristic": 52,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
       "id": "b2fd4e9c9fbfb4",
       "title": "한샘, ‘연애남매2’ 출연진 일상 담은 맞춤형 가구 스타일링 공개",
       "category": "연예",
@@ -314,22 +235,22 @@
       ]
     },
     {
-      "id": "9b5522d01cc8cf",
-      "title": "[공식] “곧 알게 될 거야”라더니… 핑클, KBS서 완전체 과정 공개",
+      "id": "159607d99b1255",
+      "title": "임영웅 콘서트 예매 꿀팁 및 일정 총정리 팬카페 활용법 : 연예",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "[공식] “곧 알게 될 거야”라더니… 핑클, KBS서 완전체 과정 공개 - 일간스포츠",
-          "publisher": "일간스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aaDhkckc0MFRSZm1Wb3MxMllTaUlGVmVhdGJ2VVBkQkxZLU13LVptay1RRzMzbGxDSU9GbGxHWjlUaURacGlaUkJRTjN4bFMtMDFvYmpaUTlDZXc?oc=5",
-          "publishedAt": "2026-12-02T00:31:00+00:00"
+          "title": "임영웅 콘서트 예매 꿀팁 및 일정 총정리 팬카페 활용법 : 연예 - 재경일보",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zNHJUQ2FyY3Rua2ZQcGlDQ2tYcERUcVloU1pvX1F3UmlUU3VGTEJCUmpoZk5ZQ0UyWnliVEJnWHFQQXRfX19hMHVzWQ?oc=5",
+          "publishedAt": "2026-12-01T22:24:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
+        "editorialPriority": 36,
+        "commercialFitHeuristic": 26,
+        "shortformFitHeuristic": 60,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -340,7 +261,8 @@
       },
       "status": "needs_sources",
       "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
       ]
     },
     {
@@ -444,7 +366,7 @@
           "title": "내년 1월1일 출생아부터…아동수당 월 20만원 받는다 - 한겨레",
           "publisher": "한겨레",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JVmYwTFZCWmVweVFUckNoWURkSTBrU3FkZW1iR3ZERHBrbDRLTFh4M0lKRG1zaDJmcU9PU3ZRckNoRDZLU05ESUF0M2ZndEZoWGZiRjlNbldZSE5FN3BNOFBjNGNUdw?oc=5",
-          "publishedAt": "2026-12-02T11:47:00+00:00"
+          "publishedAt": "2026-12-02T10:22:00+00:00"
         }
       ],
       "scores": {
@@ -465,52 +387,54 @@
       ]
     },
     {
-      "id": "be1c862f123823",
-      "title": "연말정산 간소화 자료 한 번에 받는다…회사, 내년 1월 14일까지 명단 등록",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "연말정산 간소화 자료 한 번에 받는다…회사, 내년 1월 14일까지 명단 등록 - 베이비뉴스",
-          "publisher": "베이비뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xYmRPYWJtb3hVMEZ3cGtFSEhFTnNWVmxLSWVQN0htOURBT0c4S1NicUd2WVQ0XzVuNDMwUWhaZUVhbV9JREc2NUoySnpCY3ZyTGFaM0lDVTBCZ1UtWWxzWjdMMm5KaW1rYWNKMw?oc=5",
-          "publishedAt": "2026-12-02T11:57:42+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "109c8e1fcfd90f",
-      "title": "Phemex vs Bitget: Futures Comparison for 2026",
+      "id": "0fa9f73840b76f",
+      "title": "Opcon Automation: Pros, cons, features & 4 alternatives",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Phemex vs Bitget: Futures Comparison for 2026 - Phemex",
-          "publisher": "Phemex",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9reGV6ZVp1LTh1X2toUmZWdDNhcmZacTdkdXBXRVBueG0zVmdmNDR3RVpROEhMSGpTUzhONzRXNzNlOXk5YTFfRG1EYW5FNk1XLWQ5SUtXdVM0RlZNN2RKdEpQNTJrNGxCR0FUbA?oc=5",
-          "publishedAt": "2026-12-02T04:13:29+00:00"
+          "title": "Opcon Automation: Pros, cons, features & 4 alternatives - AIMultiple",
+          "publisher": "AIMultiple",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fX2laN1N5SVBsRnplZW42dXJJOWJ3MEVYMWtJcGpiRU9JZGNTd1JNX000T21TU3JsamFLeFotT2tENVlsYnNGbmtESXR3TWhP?oc=5",
+          "publishedAt": "2026-11-30T08:00:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 30,
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 42,
         "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "bd897108d90c62",
+      "title": "OTT처럼 금연 방법도 ‘구독’…정부, 맞춤형 금연지원 캠페인",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "OTT처럼 금연 방법도 ‘구독’…정부, 맞춤형 금연지원 캠페인 - 헤럴드경제",
+          "publisher": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3dEdKVmhzS2RVcnhRVm5ZLUNic3NrRFo1QzJEeWhuOUd5ZUNnWHpqUUNKMzlYY1B1OWY4UEhJNUZUc3Y1dkltT1duMDU5TXN4Sk1nNWln?oc=5",
+          "publishedAt": "2026-11-30T03:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 26,
+        "shortformFitHeuristic": 52,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -536,6 +460,36 @@
           "publisher": "한국일보",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55OWtuSlpLb09pNGtkZEJ6MWpWYmQ5QjFQTXpPS2xsN0pKQm1oNk5wNmQtckhPRlJHc2duOUNWYlNfcDU2RXI4aXVTQUlFUnFxNVZWei1GZ1NtcjkxVG4yLW5QX3lTS05FNTlnYk530gFzQVVfeXFMUE1DUTVCU1VuR2p1SUxSb0lGNUpYZXp0WGtrcVBNZ3J2Z29kWEthR0R5WmhMeXhSSGxIOUtiZnIySnl5V1R4TmFsUGJJcVhtSVpOZzRldUZ4TmNWRzNObHFXUDRBTV9nb0h6YURqRFpXUFBpVQ?oc=5",
           "publishedAt": "2026-12-02T03:51:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "9b5522d01cc8cf",
+      "title": "[공식] “곧 알게 될 거야”라더니… 핑클, KBS서 완전체 과정 공개",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "[공식] “곧 알게 될 거야”라더니… 핑클, KBS서 완전체 과정 공개 - 일간스포츠",
+          "publisher": "일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aaDhkckc0MFRSZm1Wb3MxMllTaUlGVmVhdGJ2VVBkQkxZLU13LVptay1RRzMzbGxDSU9GbGxHWjlUaURacGlaUkJRTjN4bFMtMDFvYmpaUTlDZXc?oc=5",
+          "publishedAt": "2026-12-02T00:31:00+00:00"
         }
       ],
       "scores": {
@@ -647,6 +601,38 @@
       ]
     },
     {
+      "id": "201578fb7f0eb5",
+      "title": "Clio vs iManage Work - 2026 Comparison",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Clio vs iManage Work - 2026 Comparison - Software Advice",
+          "publisher": "Software Advice",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51OEVtM3E5bHhKc0NsYnp4a092Q0pnaVpPU3hHLWhSZDBSTkY1Q0k1dmxJVTF3LWQxcVlKcXFJQ3p2d01wb2xNbU1wbG1TQ1pIdUowcWphUWV3Ym5ObzI5NTRGN2kwS2RaLWtwNU0wM3dMYjh5Sl9XRVdueGU?oc=5",
+          "publishedAt": "2026-11-27T08:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 42,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
       "id": "6487a106906901",
       "title": "식품 회수·학교납부금 안내도 앱으로 받는다··· 국민비서 알림서비스 19종 추가 : 네이버 블로그",
       "category": "생활 정보",
@@ -656,7 +642,7 @@
           "title": "식품 회수·학교납부금 안내도 앱으로 받는다··· 국민비서 알림서비스 19종 추가 : 네이버 블로그 - Naver Blog",
           "publisher": "Naver Blog",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXZwdDV0VVB3LWE1TjdVY1hPV3c4MV9iQWdKTzN5QUJ1bmRmckFMR21qdUN3UGt3TUcySGFkQlF2YWllREY3LWRISmtYZ1JzTHBXc0JPbUtOZ3FOSEh0amdCMG9vN2VHNzU2UVdwYzdpVFNVNnd4VEpBeG5NUkMwdzEzb0xDQ2ZhbHFVakFR?oc=5",
-          "publishedAt": "2026-12-02T08:19:40+00:00"
+          "publishedAt": "2026-12-02T14:19:40+00:00"
         }
       ],
       "scores": {
@@ -674,37 +660,6 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "8190747fdcc26d",
-      "title": "Salesforce and AWS Unveil New AI Tools to Streamline Workflows and Boost Productivity",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Salesforce and AWS Unveil New AI Tools to Streamline Workflows and Boost Productivity - Small Business Trends",
-          "publisher": "Small Business Trends",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTERmdGlQRnBXSzZpQmlyenBuM0RweUZ3MkRNcFgzUmNuUkdhTExmSFprUUI2RWo1dXYtNWxGbVVIRXRmcnpQcU5fekRjM0Q4Qk5tb0dITzZzTG44dVdGZFJsYmVuVnRiNGU4MUhuOGxMdEFWUlJPdmpxWWxwT3BSWmxmckZMcGZlY0RDTVZULUxNTVFCTE5qQk9pX2g0VTVDQlRkMjJMMGpycDNVY24ySHlONA?oc=5",
-          "publishedAt": "2026-11-30T19:17:58+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
       ]
     },
     {
@@ -738,16 +693,16 @@
       ]
     },
     {
-      "id": "53acccf8285a3c",
-      "title": "[경기인력개발원 AI컨설팅 우수사례] ㈜사세, AI 활용 배차 업무시간 98.6% 단축…\"전사 확산 나서\"",
+      "id": "54da4a101acc74",
+      "title": "뿌리 차원의 입체적 AI 혁신 교육이 필요하시다면?",
       "category": "IT·AI",
       "region": "KO",
       "headlines": [
         {
-          "title": "[경기인력개발원 AI컨설팅 우수사례] ㈜사세, AI 활용 배차 업무시간 98.6% 단축…\"전사 확산 나서\" - 한국경제TV",
-          "publisher": "한국경제TV",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9idDV4VnpobGN1dzZ1bUhTSGR1bWhpdmQ2bmU2dkRRUmVTVUI4X2c0NlY1XzM4cWtRYy1KVE9jQTdtNm5VaWlnVXFSV2xZRGZfdDNlRGlnYWNlX0p4OF9RU2w0bUlnR1lNckZSN3piVlVwdGZhS2xv?oc=5",
-          "publishedAt": "2026-12-01T23:52:00+00:00"
+          "title": "뿌리 차원의 입체적 AI 혁신 교육이 필요하시다면? - 브런치",
+          "publisher": "브런치",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YeXJsLXI3MVNBRUtnX3Nxckl6dTdMaXdSZEN2X0loa1gwYzAxVURJRHdsMnhzUGdWRk00cDctYnppcnJGcGZULXpnWWVmZ3ZjUDkw?oc=5",
+          "publishedAt": "2026-12-01T23:58:43+00:00"
         }
       ],
       "scores": {
@@ -828,16 +783,47 @@
       ]
     },
     {
-      "id": "a803a47a099d91",
-      "title": "[달라지는 것] 정부 혜택, 이제 신청도 자동으로… 임산부 교통비·출산축하금 등 19개 혜택 대상",
+      "id": "83c06c5d705756",
+      "title": "Phemex vs MEXC: Exchange Comparison for 2026",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Phemex vs MEXC: Exchange Comparison for 2026 - Phemex",
+          "publisher": "Phemex",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TNWtrYzNiRU5NRHJjdHptMzVFeGRmSWJPMEpabkZJRmdRUmcwNTFHb1FVZ3BENGVwUUJ1TXhxaHFuQmk4REE4RXUtSUxpNGJxbHp0d1hpYi11T09tQjFJ?oc=5",
+          "publishedAt": "2026-12-02T04:11:27+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 30,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "be1c862f123823",
+      "title": "연말정산 간소화 자료 한 번에 받는다…회사, 내년 1월 14일까지 명단 등록",
       "category": "생활 정보",
       "region": "KO",
       "headlines": [
         {
-          "title": "[달라지는 것] 정부 혜택, 이제 신청도 자동으로… 임산부 교통비·출산축하금 등 19개 혜택 대상 - 베이비뉴스",
+          "title": "연말정산 간소화 자료 한 번에 받는다…회사, 내년 1월 14일까지 명단 등록 - 베이비뉴스",
           "publisher": "베이비뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tek1IdmRLeF9pd3Z6MndZdlkwVHpVVjM0VEpDbTZ0RWJHWmhjX1R1UEhKWjQ2TGFzeWJySkoySkZwYjFTclRFMXdGbmVwemhmQzM2b0hqQ29lWDZaa3RZUmhiZkJGN2NqTmRNSw?oc=5",
-          "publishedAt": "2026-12-01T18:46:19+00:00"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xYmRPYWJtb3hVMEZ3cGtFSEhFTnNWVmxLSWVQN0htOURBT0c4S1NicUd2WVQ0XzVuNDMwUWhaZUVhbV9JREc2NUoySnpCY3ZyTGFaM0lDVTBCZ1UtWWxzWjdMMm5KaW1rYWNKMw?oc=5",
+          "publishedAt": "2026-12-02T06:10:26+00:00"
         }
       ],
       "scores": {
@@ -855,37 +841,6 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "bc97275cd20955",
-      "title": "Amazon Launches New Legal-Specific AI Tools",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Amazon Launches New Legal-Specific AI Tools - Law.com",
-          "publisher": "Law.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1AyWS1xcm82MWtRRnNBN2FrTUlVS21QRGZyZ2lHbnFWVHpTTGtNNTd3akNKYVJ4cTlmY2tIVU5aaFdKaG9vM24yMzJwaHMzajl4b2ZEY1U5cTJLQnEwNWVJRFFqcmphdUFDcWFNNU5PMWhrSFh6Y05KZXNFcFVWblVpbjByUnFsRTVQLTRDaVFJSUZ2?oc=5",
-          "publishedAt": "2026-11-30T18:28:24+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
       ]
     },
     {
@@ -919,16 +874,16 @@
       ]
     },
     {
-      "id": "685ace7c31836b",
-      "title": "기업 인사관리 효율 높이는 AI 기반 직무체계 구축 3단계",
+      "id": "53acccf8285a3c",
+      "title": "[경기인력개발원 AI컨설팅 우수사례] ㈜사세, AI 활용 배차 업무시간 98.6% 단축…\"전사 확산 나서\"",
       "category": "IT·AI",
       "region": "KO",
       "headlines": [
         {
-          "title": "기업 인사관리 효율 높이는 AI 기반 직무체계 구축 3단계 - 지티티코리아",
-          "publisher": "지티티코리아",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nUE1HTWlINTBUeVBtTHlGaXhuV3dySnFzcnUwYVJ5YkJ0MklWdmVwZTMyOXpLLWt4YlN2ZVZ3M1l0NVRVMUVLckxkYUNuY1Q4TjhwUGdobU1HekN0RzRJdDE2LUtTUXNyNWc?oc=5",
-          "publishedAt": "2026-11-29T22:30:00+00:00"
+          "title": "[경기인력개발원 AI컨설팅 우수사례] ㈜사세, AI 활용 배차 업무시간 98.6% 단축…\"전사 확산 나서\" - 한국경제TV",
+          "publisher": "한국경제TV",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9idDV4VnpobGN1dzZ1bUhTSGR1bWhpdmQ2bmU2dkRRUmVTVUI4X2c0NlY1XzM4cWtRYy1KVE9jQTdtNm5VaWlnVXFSV2xZRGZfdDNlRGlnYWNlX0p4OF9RU2w0bUlnR1lNckZSN3piVlVwdGZhS2xv?oc=5",
+          "publishedAt": "2026-12-01T23:52:00+00:00"
         }
       ],
       "scores": {
@@ -1009,46 +964,16 @@
       ]
     },
     {
-      "id": "73cd99102876d9",
-      "title": "[심층분석] 하나은행, 지드래곤 참여 ‘나라사랑카드’ 출시…군 장병 금융시장, 브랜드 경쟁에서 생활금융 플랫폼 경쟁으로",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "[심층분석] 하나은행, 지드래곤 참여 ‘나라사랑카드’ 출시…군 장병 금융시장, 브랜드 경쟁에서 생활금융 플랫폼 경쟁으로 - 뉴스밸류",
-          "publisher": "뉴스밸류",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOZ1ZMajhFVVp5N1BDVjVnOWhYeVhZT0xJTjJZZWc4OWUtSERiN1YzWHV5ZHdEV3ZnU2dTVzdPcUhnSU11ZFUtWjYzR1RJZVlQams3NlRFdjFtXzQwVV9kbEdmajdPWW5UNkE?oc=5",
-          "publishedAt": "2026-12-01T02:10:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "d6041644b54755",
-      "title": "Keeping Agentic Legal Workflows Compliant at Scale – with David Wong of Thomson Reuters",
+      "id": "e895262157963f",
+      "title": "10 AI Coding Workflows Compared: Editors, Coding Agents, and Workspaces",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Keeping Agentic Legal Workflows Compliant at Scale – with David Wong of Thomson Reuters - Emerj Artificial Intelligence Research",
-          "publisher": "Emerj Artificial Intelligence Research",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ER2hYNUhOdXo1YkE0VlVEeUM0WVdBUjlzLWR0RGFyamJOYmttOW1nbTFkQW5TM0xoLXJxMGhiR1BnRUx6RVVRT2xPeVVESEZCT29tckYyMklpcDBRUXliUkVGYkpUNjhjOFdobFJMUUZkWUJ1WmtmaA?oc=5",
-          "publishedAt": "2026-11-30T11:12:46+00:00"
+          "title": "10 AI Coding Workflows Compared: Editors, Coding Agents, and Workspaces - remio",
+          "publisher": "remio",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PNEdWSFNpRFY5Zi1SMWZpYXNKbDZVZXJxSnVoUzhLdTRKdTl4Y1E4TExuUFUxYkxpSmJXa0JrMmxlQ0NJaDB2cW40aE5JYWVBb2xtN2lYdlhrTng5REhCTDVibkE?oc=5",
+          "publishedAt": "2026-12-02T12:43:50+00:00"
         }
       ],
       "scores": {
@@ -1067,6 +992,36 @@
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
         "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "a803a47a099d91",
+      "title": "[달라지는 것] 정부 혜택, 이제 신청도 자동으로… 임산부 교통비·출산축하금 등 19개 혜택 대상",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "[달라지는 것] 정부 혜택, 이제 신청도 자동으로… 임산부 교통비·출산축하금 등 19개 혜택 대상 - 베이비뉴스",
+          "publisher": "베이비뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tek1IdmRLeF9pd3Z6MndZdlkwVHpVVjM0VEpDbTZ0RWJHWmhjX1R1UEhKWjQ2TGFzeWJySkoySkZwYjFTclRFMXdGbmVwemhmQzM2b0hqQ29lWDZaa3RZUmhiZkJGN2NqTmRNSw?oc=5",
+          "publishedAt": "2026-12-01T18:46:19+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
       ]
     },
     {
@@ -1100,16 +1055,46 @@
       ]
     },
     {
-      "id": "75f43137405b3d",
-      "title": "남부순환로에 갇혀버린 어르신 - 영상 | 멀티미디어",
+      "id": "685ace7c31836b",
+      "title": "기업 인사관리 효율 높이는 AI 기반 직무체계 구축 3단계",
+      "category": "IT·AI",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "기업 인사관리 효율 높이는 AI 기반 직무체계 구축 3단계 - 지티티코리아",
+          "publisher": "지티티코리아",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nUE1HTWlINTBUeVBtTHlGaXhuV3dySnFzcnUwYVJ5YkJ0MklWdmVwZTMyOXpLLWt4YlN2ZVZ3M1l0NVRVMUVLckxkYUNuY1Q4TjhwUGdobU1HekN0RzRJdDE2LUtTUXNyNWc?oc=5",
+          "publishedAt": "2026-11-29T22:30:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "ab9ce724000cfb",
+      "title": "상주시 사회복지행정연구회, 희망2027 나눔캠페인 첫 기부로 따뜻한 나눔 실천",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "남부순환로에 갇혀버린 어르신 - 영상 | 멀티미디어 - 대한민국 정책브리핑",
-          "publisher": "대한민국 정책브리핑",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWtkSDBrZ3JQMWRaV25pbnBSNE4zdk5qWTJVM1F0dUpMMzVUbVBQajFhRHExdE5Cbnh3ejZHQ1dXRlpNNnh6NmtIMGd3WmhMN2lmU3ZhcGprQ1pIenZ5cjNxcTFZekNMeHM3LTVfOEcyNmxTT2FMUTRSa1NJa2tfU0FETjNsSWNNZFE?oc=5",
-          "publishedAt": "2026-12-02T07:58:35+00:00"
+          "title": "상주시 사회복지행정연구회, 희망2027 나눔캠페인 첫 기부로 따뜻한 나눔 실천 - 데일리대구경북뉴스",
+          "publisher": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40VFZKeXRRT3g1ajRYNFJUSUY2dXo0MHdDblFtc0lwM0dsS3ZGY0RwaHkzeUJpRWlfcWxhdGhSY2ZJdXUyUWNMblhkdnd6N1llWUd5LVVObTN3X3RuSno1VWR4N2ZEdw?oc=5",
+          "publishedAt": "2026-12-02T08:08:08+00:00"
         }
       ],
       "scores": {
@@ -1130,46 +1115,16 @@
       ]
     },
     {
-      "id": "683a79713250c3",
-      "title": "【공식】교원, 학교 관계자 여러분께 | 무민 밸리 파크·metsä 빌리지 |",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "【공식】교원, 학교 관계자 여러분께 | 무민 밸리 파크·metsä 빌리지 | - ムーミンバレーパーク",
-          "publisher": "ムーミンバレーパーク",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wbGw2b3ZHcjRiZE5PR29yNUV0NHgySXRNUTRfckdRTXA4N2wyX0xTcnJ6YjV4STNZMjB3czdpT3Q0blVlYWR2WFRmOTVNSzNySWotVUdRVWpWZ1VjenQwZDJn?oc=5",
-          "publishedAt": "2026-11-28T03:09:20+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "ce2acc19e972d1",
-      "title": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+      "id": "41c3abd94dc5ed",
+      "title": "What Do GE HealthCare Technologies (GEHC) New AI Imaging Tools Mean For Investors?",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "AWS Quick’s new AI-native productivity tools transform how work gets done - About Amazon",
-          "publisher": "About Amazon",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iQXJBNnRUak5DazkxVFBKX0R5Mk0xU3lQWTdZdGhmVG9mNGpkUlFEYVdOUUNzMzhsN2FXd0c0X3YwYjIzZWNGOV9WUDRZeGUxZy1sQVdmMFFhNU1DSDNkTTJpRVYtUXJsSUE?oc=5",
-          "publishedAt": "2026-11-30T08:01:16+00:00"
+          "title": "What Do GE HealthCare Technologies (GEHC) New AI Imaging Tools Mean For Investors? - Yahoo Finance",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGdFbF84SUQ5S2xkcWxmd1hNTHM3c3BDb3RFbEg3OU13eFRNTW5jTEtVOEhUMzBOU3o4bUNPZWlyZmtnRmIta19PbWl4QlIyVEVKWXR6X0dEbFVBLWk4YUVxOGtkN1RRYXlkV3Vmc2oza2JBMnA0aGg5OUdJSExXUVhvd3F3a2VQWkdYUlVHU05Yd19tNXhWYXg0MA?oc=5",
+          "publishedAt": "2026-12-02T03:15:00+00:00"
         }
       ],
       "scores": {
@@ -1191,6 +1146,36 @@
       ]
     },
     {
+      "id": "73cd99102876d9",
+      "title": "[심층분석] 하나은행, 지드래곤 참여 ‘나라사랑카드’ 출시…군 장병 금융시장, 브랜드 경쟁에서 생활금융 플랫폼 경쟁으로",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "[심층분석] 하나은행, 지드래곤 참여 ‘나라사랑카드’ 출시…군 장병 금융시장, 브랜드 경쟁에서 생활금융 플랫폼 경쟁으로 - 뉴스밸류",
+          "publisher": "뉴스밸류",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOZ1ZMajhFVVp5N1BDVjVnOWhYeVhZT0xJTjJZZWc4OWUtSERiN1YzWHV5ZHdEV3ZnU2dTVzdPcUhnSU11ZFUtWjYzR1RJZVlQams3NlRFdjFtXzQwVV9kbEdmajdPWW5UNkE?oc=5",
+          "publishedAt": "2026-12-01T02:10:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
       "id": "43f7019a729edf",
       "title": "한샘, 웨이브 ‘연애남매2’와 손잡았다…방송 속 공간을 인테리어 쇼룸으로",
       "category": "연예",
@@ -1207,6 +1192,97 @@
         "editorialPriority": 24,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "d637c759fa7762",
+      "title": "안성시, '2027년 노인일자리 및 사회활동 지원사업' 3550명 모집",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "안성시, '2027년 노인일자리 및 사회활동 지원사업' 3550명 모집 - 매일일보",
+          "publisher": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12cWJRWHQxSnFuOHNuNFlHYUdTaDJVM3EtMEJCckw4ZnVKOHBkbEJKZ2pfQ2k5dThoVDk2ckg2Q1M5MmltN3ZoQm9VaS1VeXRDTVl0cTdrR1V6aFdQeVFoNU1ORE8?oc=5",
+          "publishedAt": "2026-12-02T06:53:17+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "9608121ac70fb1",
+      "title": "50 Top Software Companies",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "50 Top Software Companies - Built In",
+          "publisher": "Built In",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BazhiWWR5QzJDV2pQZzZ1SlpURW16ZVh0QVE1UUFEZ0NYQkpWcnV0TkNlbG54VW9LU3lfYkJ2cWs1YUdOVllCQVpkQ2RBb1NqRUYwdk5nYnFob0M0UUlRMA?oc=5",
+          "publishedAt": "2026-12-01T18:45:25+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "683a79713250c3",
+      "title": "【공식】교원, 학교 관계자 여러분께 | 무민 밸리 파크·metsä 빌리지 |",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "【공식】교원, 학교 관계자 여러분께 | 무민 밸리 파크·metsä 빌리지 | - ムーミンバレーパーク",
+          "publisher": "ムーミンバレーパーク",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wbGw2b3ZHcjRiZE5PR29yNUV0NHgySXRNUTRfckdRTXA4N2wyX0xTcnJ6YjV4STNZMjB3czdpT3Q0blVlYWR2WFRmOTVNSzNySWotVUdRVWpWZ1VjenQwZDJn?oc=5",
+          "publishedAt": "2026-11-28T03:09:20+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -1251,138 +1327,16 @@
       ]
     },
     {
-      "id": "52bb82314e8b36",
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "id": "8190747fdcc26d",
+      "title": "Salesforce and AWS Unveil New AI Tools to Streamline Workflows and Boost Productivity",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft - CNBC",
-          "publisher": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5",
-          "publishedAt": "2026-11-30T08:01:01+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "de115ee1717fb4",
-      "title": "복지행정의 변화 이끌 지역사회 핵심 리더 70명 양성",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "복지행정의 변화 이끌 지역사회 핵심 리더 70명 양성 - 복지타임즈",
-          "publisher": "복지타임즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QU1d2QWVUSU9LR3ViOXo5ZEpSZENVdjF3RS1kTnZoSzl5RVNHQUMwV2JhUXh1UGZWb2FIY3ZLZ1pmaTQ3QVRNMVJtM0hvb2FEOHVod3diTWxiTDBfNEg2Wm5ubkF3M1o1c2Y0RA?oc=5",
-          "publishedAt": "2026-12-02T05:09:26+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "63ce1d7c52c87e",
-      "title": "The Best Photo Editing Software We've Tested for 2026",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "The Best Photo Editing Software We've Tested for 2026 - PCMag",
-          "publisher": "PCMag",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtaXZOaEJHaVpWd0twM2IwNHJSZGR0bDZ4X2Qwa1l2MW5qczdSS05lT1NBN292RzhyTjk1elN2OTU1YzhvU3gzbmZ0b3prLVJ3cmlBeS1jYVhfUUVRQ1BaRjVyekNnSVhGR2dJ?oc=5",
-          "publishedAt": "2026-11-28T08:00:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "51aeb359e3113b",
-      "title": "불교복지대상 첫 주인공에 법등 대종사…30여 년 이웃사랑 빛났다",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "불교복지대상 첫 주인공에 법등 대종사…30여 년 이웃사랑 빛났다 - 데일리대구경북뉴스",
-          "publisher": "데일리대구경북뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5val9uLVdFZHJ0Zi1rUkJJRmVHdTRJQjV4RWN4d2VwQUVuRWxlSV9CYmFaWS1hTGN4blVMLWMzRDBmVFhhNkVCLVlPLXFkRGtTRTdmUUZISC1FTzhqTGs0VUs5N01kZw?oc=5",
-          "publishedAt": "2026-12-02T04:51:38+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "18f633e9c41428",
-      "title": "ServiceNow (NOW) Stock May Be Fully Priced As AI Risks Hit Software",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "ServiceNow (NOW) Stock May Be Fully Priced As AI Risks Hit Software - Yahoo Finance",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRDV5UlNMQmx1LXpBU19mbGd4RS1TVG40WVBJUUt4cm5zeVJnVmFWUkIxblBkQTJ0eXJzV3EySkVqb2xWaEdSSFY1aGZGSk5mVmo5dEdwODkzOGpuTkFJdm9ZeWQtZ2ZMMVBIaDZ1OGcxYzF0X2VHNks3T3haSEo3UFN2RURUdk9mZTJ6MzNSZ0VaaVJ6WWkxQlV3?oc=5",
-          "publishedAt": "2026-11-27T09:09:02+00:00"
+          "title": "Salesforce and AWS Unveil New AI Tools to Streamline Workflows and Boost Productivity - Small Business Trends",
+          "publisher": "Small Business Trends",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTERmdGlQRnBXSzZpQmlyenBuM0RweUZ3MkRNcFgzUmNuUkdhTExmSFprUUI2RWo1dXYtNWxGbVVIRXRmcnpQcU5fekRjM0Q4Qk5tb0dITzZzTG44dVdGZFJsYmVuVnRiNGU4MUhuOGxMdEFWUlJPdmpxWWxwT3BSWmxmckZMcGZlY0RDTVZULUxNTVFCTE5qQk9pX2g0VTVDQlRkMjJMMGpycDNVY24ySHlONA?oc=5",
+          "publishedAt": "2026-11-30T19:17:58+00:00"
         }
       ],
       "scores": {
@@ -1434,16 +1388,77 @@
       ]
     },
     {
-      "id": "e7a59ddf51452a",
-      "title": "Best agentic compliance software in 2026: 6 platforms compared",
+      "id": "0e648bfe7375df",
+      "title": "Amazon Expands AWS Quick with AI-Powered Productivity Tools to Compete with Microsoft and Google",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Best agentic compliance software in 2026: 6 platforms compared - AZ Big Media",
-          "publisher": "AZ Big Media",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtUGZPSGJMNW90bnJKc3RaLVdlcG53QjZuTnU2M1R1ekl2anJWT2lzNVh0U0RIZmFGTzhSOE9UM1JzV3dfUXlnVkx2bXdJRl9XdzBaTm9zTGtKdmh5VlAzT2NqYlkxVmpqdTdLakhUWVZiRVE?oc=5",
-          "publishedAt": "2026-11-26T08:00:00+00:00"
+          "title": "Amazon Expands AWS Quick with AI-Powered Productivity Tools to Compete with Microsoft and Google - Yahoo Finance",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0MzQ3ZGNDg4ZE1vdHFpb1d2VGZITUlyUEdaVlhJWlg0N1JUbVZ0WTJqN0NNZkoyX1F1QzY5WkZUeWtQRzEyOEdxdmdRME4yOEpJdW9VZ3NOcGdlNmo2X3ZjeGJFWDdUcndCaGlBLXdBcXFQd2ZOcDR1U1IxdnN0aUpMOEpQclp1b1ZFcFUxZm1wWmxTVFE?oc=5",
+          "publishedAt": "2026-11-30T11:17:24+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "2a069f55b06d6c",
+      "title": "\"최근 3년간 동물복지 민원, 3만 건 넘어\"… 동물의 생명도 '존중'하는 사회로 발전해",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "\"최근 3년간 동물복지 민원, 3만 건 넘어\"… 동물의 생명도 '존중'하는 사회로 발전해 - 대한민국 정책브리핑",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xamlBUzBEQUJqVm9MRnNvV3o1TEFHZTNrTmlxU1gxRlB5VUJZeEhYMkdWRk9YWGdHM0MzZFltMnBycEN4dkwxc204N3k2ODFXS3hWN0RmWGtCOHJiWUVjRFExb1NVcmszbDd2aXM4QmJLTDYx?oc=5",
+          "publishedAt": "2026-12-02T01:07:09+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "d6041644b54755",
+      "title": "Keeping Agentic Legal Workflows Compliant at Scale – with David Wong of Thomson Reuters",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Keeping Agentic Legal Workflows Compliant at Scale – with David Wong of Thomson Reuters - Emerj Artificial Intelligence Research",
+          "publisher": "Emerj Artificial Intelligence Research",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ER2hYNUhOdXo1YkE0VlVEeUM0WVdBUjlzLWR0RGFyamJOYmttOW1nbTFkQW5TM0xoLXJxMGhiR1BnRUx6RVVRT2xPeVVESEZCT29tckYyMklpcDBRUXliUkVGYkpUNjhjOFdobFJMUUZkWUJ1WmtmaA?oc=5",
+          "publishedAt": "2026-11-30T11:12:46+00:00"
         }
       ],
       "scores": {
@@ -1495,16 +1510,16 @@
       ]
     },
     {
-      "id": "67789b89b4e7af",
-      "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams",
+      "id": "ce2acc19e972d1",
+      "title": "AWS Quick’s new AI-native productivity tools transform how work gets done",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams - Memeburn",
-          "publisher": "Memeburn",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TLUh6RWZEcjlhNERmTk9WaTB5VzlUa3dhSmYxbjY3clltTmtZOTJIak1uOU1wNTRUZTZEOTJ5cXFBSGtzUEtPN19aZjZUVFd5UXBZenliTUw3VldoOWc?oc=5",
-          "publishedAt": "2026-11-25T19:45:38+00:00"
+          "title": "AWS Quick’s new AI-native productivity tools transform how work gets done - About Amazon",
+          "publisher": "About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iQXJBNnRUak5DazkxVFBKX0R5Mk0xU3lQWTdZdGhmVG9mNGpkUlFEYVdOUUNzMzhsN2FXd0c0X3YwYjIzZWNGOV9WUDRZeGUxZy1sQVdmMFFhNU1DSDNkTTJpRVYtUXJsSUE?oc=5",
+          "publishedAt": "2026-11-30T08:01:16+00:00"
         }
       ],
       "scores": {
@@ -1556,21 +1571,52 @@
       ]
     },
     {
-      "id": "531e8e37184742",
-      "title": "ServiceNow, Amazon Expand AI Agent Monitoring Partnership",
+      "id": "63ce1d7c52c87e",
+      "title": "The Best Photo Editing Software We've Tested for 2026",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "ServiceNow, Amazon Expand AI Agent Monitoring Partnership - TradingView",
-          "publisher": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaU93X25BblZHNWNzdnZYUUFkbHNVdW1LMTAzcTFGOVFFRVJ0dFpTOC00V2NxT0I3cUFteC1jSjhxb1NrNTMxclJwbjNlbXZtTEZoVC1kTFpvT2taeDlhWXR2aXl3eUVPdUVQTXVYU1pHdG1ERHdKWEdjRG1FZUEwU3J5emRqcEkzUXZaQnFOdGR6SE9tZFBkcmVteEJHYk5CR01fSzktOHJxRmhOQjFuMTY0MDM5Ums?oc=5",
-          "publishedAt": "2026-12-01T18:37:12+00:00"
+          "title": "The Best Photo Editing Software We've Tested for 2026 - PCMag",
+          "publisher": "PCMag",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtaXZOaEJHaVpWd0twM2IwNHJSZGR0bDZ4X2Qwa1l2MW5qczdSS05lT1NBN292RzhyTjk1elN2OTU1YzhvU3gzbmZ0b3prLVJ3cmlBeS1jYVhfUUVRQ1BaRjVyekNnSVhGR2dJ?oc=5",
+          "publishedAt": "2026-11-28T08:00:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 12,
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "6df5ad4079bb33",
+      "title": "인제 노인일자리 공동체사업 ‘대박’",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "인제 노인일자리 공동체사업 ‘대박’ - 강원일보",
+          "publisher": "강원일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wNjdJaXlDMkQ1Uld2WjdKa181bzBURW9vY1ZZSkstaFA2Z3JkajFSZDhBeEpCREVDXzY2ZjdoMGRaSm9KNFhTUXR1aFJObTM3QnZLVEJwQlBaVlU?oc=5",
+          "publishedAt": "2026-12-01T15:04:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
@@ -1583,6 +1629,98 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "e7a59ddf51452a",
+      "title": "Best agentic compliance software in 2026: 6 platforms compared",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Best agentic compliance software in 2026: 6 platforms compared - AZ Big Media",
+          "publisher": "AZ Big Media",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtUGZPSGJMNW90bnJKc3RaLVdlcG53QjZuTnU2M1R1ekl2anJWT2lzNVh0U0RIZmFGTzhSOE9UM1JzV3dfUXlnVkx2bXdJRl9XdzBaTm9zTGtKdmh5VlAzT2NqYlkxVmpqdTdLakhUWVZiRVE?oc=5",
+          "publishedAt": "2026-11-26T08:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "cccc92c9d25955",
+      "title": "2027년 노인일자리 6,188명 모집…",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "2027년 노인일자리 6,188명 모집… - 서귀포방송",
+          "publisher": "서귀포방송",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKc3EwbXVnSHhzWjA0MnlSMWpxODU0OWJxb2dzRFE3MTVsTVFEbC1Dd1EzMHlQNUxMWVdlX08tT2JBdGhEOURDSFpmdmtIaGYxWDRTZkJfVXBLTHNEUDRPd3RIdEJsdms?oc=5",
+          "publishedAt": "2026-12-01T12:33:38+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "67789b89b4e7af",
+      "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Best Data Labeling Platform in 2026: 7 Tools Compared for AI Teams - Memeburn",
+          "publisher": "Memeburn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TLUh6RWZEcjlhNERmTk9WaTB5VzlUa3dhSmYxbjY3clltTmtZOTJIak1uOU1wNTRUZTZEOTJ5cXFBSGtzUEtPN19aZjZUVFd5UXBZenliTUw3VldoOWc?oc=5",
+          "publishedAt": "2026-11-25T19:45:38+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
       ]
     },
     {
@@ -1616,66 +1754,6 @@
       ]
     },
     {
-      "id": "79de17ef8e794a",
-      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model - About Amazon",
-          "publisher": "About Amazon",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5",
-          "publishedAt": "2026-12-01T17:45:05+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 12,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "981750b9a988dd",
-      "title": "'한국동물복지진흥원' 설립 추진…동물보호법 개정안 발의",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "'한국동물복지진흥원' 설립 추진…동물보호법 개정안 발의 - 돼지와사람",
-          "publisher": "돼지와사람",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wSXpIWFhxMkJIUjRNVXhVY25hVEl5RExoSWNpblM3T3diY25yTFpIZlpqeGZzWTJhNjlsWHViMS1hQzFPcm5Fc3FZQTF2SGllbFlMVHJYblhHb1UwNHQ3allR?oc=5",
-          "publishedAt": "2026-12-01T10:46:33+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
       "id": "74a6ab1aabff1f",
       "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches",
       "category": "AI·생산성",
@@ -1685,7 +1763,7 @@
           "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches - About Amazon",
           "publisher": "About Amazon",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5",
-          "publishedAt": "2026-12-01T16:34:54+00:00"
+          "publishedAt": "2026-12-02T15:13:17+00:00"
         }
       ],
       "scores": {
@@ -1736,16 +1814,16 @@
       ]
     },
     {
-      "id": "93d9f6ddd7c299",
-      "title": "8 Best VoIP Services Of 2026: Real-World Audio Tested",
+      "id": "8e0afcdfc0ceb5",
+      "title": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "8 Best VoIP Services Of 2026: Real-World Audio Tested - Forbes",
-          "publisher": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NVEdKN0pDdzVGS1NyV0JCSmR0S0o0MFRFb0ExZF9NMVZWOTJ5WWtZWDFhWVVCWXUxeGEzLV84dFNaS2dNUGVmNTNhN3Z3NVJKWnowdzhlS2EwUmRYYTVhcUE5ZnJuTnJFR1FQY1UyRF9OdWlMZnc?oc=5",
-          "publishedAt": "2026-12-01T15:52:00+00:00"
+          "title": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades - About Amazon",
+          "publisher": "About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ea2l3UmJRaWhGWWlvRFMtdVNYUTNFRGJYNmNxblI5TTRaR3lkVElITVlsdG41em9HZEVsLTJacy03VU03TXBiSlBCeFNZZ1paY1VGNE81THdEamRzeFotbVo5WWhKNFRVR003T3hreVZuSVI0MUlVWXRvOW1IVnM?oc=5",
+          "publishedAt": "2026-12-02T14:00:23+00:00"
         }
       ],
       "scores": {
@@ -1766,76 +1844,16 @@
       ]
     },
     {
-      "id": "60e66f85002a78",
-      "title": "시니어세상-대한노인회 업무협약…‘K시니어 앱’으로 어르신 복지 지원",
+      "id": "f2fcb3fd30a7b4",
+      "title": "서귀포시, 내년도 노인일자리 사업 참여자 모집",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "시니어세상-대한노인회 업무협약…‘K시니어 앱’으로 어르신 복지 지원 - 지디넷코리아",
-          "publisher": "지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fRU50Y2l1cHI1cUxmeE1HbXhOUllOU3hCQUlTV2F1c3FDQ3pOSV9fREhyazZxNTl2dlVQNG81cVNLNnJ5c3hWdmpEaDZpaEM0MWVIS05n?oc=5",
-          "publishedAt": "2026-12-01T06:54:18+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "bae3250c82bf54",
-      "title": "Your Hotel Has AI. Is It Making a Difference?",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Your Hotel Has AI. Is It Making a Difference? - Hospitality Net",
-          "publisher": "Hospitality Net",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDdncloxV0xFYlN1dEp0OEJrSWtiajlhU3IwdnVleUJiSF9kMDVublFBOWhSTm9WUjQ2UWFrMEZnNndrSEFuWkprYUh2VXotWHRURTFaRGVsc0ZKc21PUHc2a05uQ3NCMG5kek1Rb19GTjhBOEpKWkFxRF9FVV8yUk9POEVlZUFJZEx0dU81dDFGa3Nw?oc=5",
-          "publishedAt": "2026-12-01T14:30:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 12,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "cc542f426c8c9e",
-      "title": "[테크스냅] 대한노인회·시니어세상, 노인 복지제공 등 협력",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "[테크스냅] 대한노인회·시니어세상, 노인 복지제공 등 협력 - 연합뉴스",
+          "title": "서귀포시, 내년도 노인일자리 사업 참여자 모집 - 연합뉴스",
           "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SWkZpaW5lbUpSWjI1RDhmVF9JYVFoV0JqZEFQN2RQM1pFck5xZ0k0aDJsUHhBVy0zRng4YldkSjNNNUVfaDRCVDRXN2RidzJQUXd4OXNFT256OXREWkJoUtIBYEFVX3lxTE5SWkZpaW5lbUpSWjI1RDhmVF9JYVFoV0JqZEFQN2RQM1pFck5xZ0k0aDJsUHhBVy0zRng4YldkSjNNNUVfaDRCVDRXN2RidzJQUXd4OXNFT256OXREWkJoUg?oc=5",
-          "publishedAt": "2026-12-01T06:49:53+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TOEhJRG9KVGZ1U1BRV2FoVWtDdlZpd3FvMnllVzZobUx5V3JyMkxoczE4Q1ktdXFTc0EzdDZqU3VHSnV5YkYtMXNmMkpiRmNTUGRJakttVkVJY2vSAWBBVV95cUxOYXJLMV95aW5Cb3JGRHBYU2JKSGlWSzc1eHJQZ29iOVlPSnVRSXE3SUZSam1CMElnNHVnNG9QcHlmX09aSk5zV3U1TVNzbElmek9zLUlBRDZmY1lURDNzODk?oc=5",
+          "publishedAt": "2026-12-01T05:17:22+00:00"
         }
       ],
       "scores": {
@@ -1856,16 +1874,16 @@
       ]
     },
     {
-      "id": "2eb765e7c52aa0",
-      "title": "What Is Google AI Pro Plan? Features, Benefits and Pricing Explained",
+      "id": "d12c952d7cfbff",
+      "title": "symmetRE Turns Real Estate's System of Record Into an Active AI Layer",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "What Is Google AI Pro Plan? Features, Benefits and Pricing Explained - Blockchain Council",
-          "publisher": "Blockchain Council",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VeUZXOWpPSDVJN3hJajFnanJXd0FUWmUxaVdTUTRFaXZLSXJ4bndRcE5KN0dmMUZLTHVFd2U2MFVia1pvWHhZcEpmeUU5emVaUFEtQ2owdnBHQkVRMkp2WG51UXlXNmhp?oc=5",
-          "publishedAt": "2026-12-01T09:10:36+00:00"
+          "title": "symmetRE Turns Real Estate's System of Record Into an Active AI Layer - Fortune",
+          "publisher": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQnRrSUxEa2tISmRRUi1HMmw5V3RhSUdocXZqeVNWTm5FRFc1a0xsSS11VzZlZURmbmhLVWlBR2ZBSkR6b3RKYkQzYzlUcE5ua1h6MXNOLUFBZGpBZllFeWpTbkJoZ2ZteXBaU1lic2RmVHhDNWI0MkpQd2k4SUZIXzczOVgzc2tLdS15ZUpkT1Nyb1pYVFlRem9mTUZ6cjYzeXhXVDNzRy1DQQ?oc=5",
+          "publishedAt": "2026-12-02T13:15:00+00:00"
         }
       ],
       "scores": {
@@ -1886,16 +1904,16 @@
       ]
     },
     {
-      "id": "c1e529973108ac",
-      "title": "춘천시 내년 노인일자리 참여자 8,016명 모집",
+      "id": "216b01be3146fd",
+      "title": "고령층, 살림살이 나아졌지만…6.5년은 아픈 채 산다",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "춘천시 내년 노인일자리 참여자 8,016명 모집 - 강원일보",
-          "publisher": "강원일보",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RalhrVzRvNll0UkUwMkozZmlhWmdCX0NYa01IUlFGbGpDYjRqX2szbGpxa2YwcXh4OGdQczZRcDZpT3AtVVgwYXhDZnZpNGVGT29RRWpWU051aFk?oc=5",
-          "publishedAt": "2026-12-01T06:18:02+00:00"
+          "title": "고령층, 살림살이 나아졌지만…6.5년은 아픈 채 산다 - 연합뉴스",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jem1EREhUNEFTQ2U4TVkyc085Q3VzVHZheDFra2VUUmJyc0FlODlqdmxxdWlXX1dMNHJJeTRrS3k2VF9zU0RDM1NHX1BvcVBwTk82NGhtZnZvVjjSAWBBVV95cUxPMFk2YkZpOUNhc1E3QmlkaFNmSi11U3AwWTg4ZmVsaGhLX21ieEFfRlY4djRPN3N1SW5DUFVvY01zSXFtemlpZDZfYXRSN0w3WDRjVUw4aWJ3NTF0VmdvZG4?oc=5",
+          "publishedAt": "2026-12-01T03:00:53+00:00"
         }
       ],
       "scores": {
@@ -1916,16 +1934,76 @@
       ]
     },
     {
-      "id": "6e5318757a19c8",
-      "title": "AWS Unveils 'Quick' Office Suite Built for AI Agents, Challenging Microsoft and Google",
+      "id": "6982d883f312e9",
+      "title": "Prioritizing Nurse Outreach and Comparing Infusion Sites Safely",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "AWS Unveils 'Quick' Office Suite Built for AI Agents, Challenging Microsoft and Google - BigGo Finance",
-          "publisher": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UYkxyWm5aTnR4RDY1Z1NMcWFqVUlwUUR3Rm5QX0tYSXY4b2U4bnZ5ZERRTnAxeDRMTy1FZU5aT082T3huZ1NjcDU5c3FhZURWbEtzejNGMkNqNzBmal9Uc0RkUm9kNUtSNlZmdE5BTnc2NVlzWXc?oc=5",
-          "publishedAt": "2026-12-01T04:35:00+00:00"
+          "title": "Prioritizing Nurse Outreach and Comparing Infusion Sites Safely - Medium",
+          "publisher": "Medium",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3dMLXh5eVFKOEZ3Y29mSV9tcE9hVTdBYThCTG9yMU94NkRFNDB6RFRJWGg5LVd6TGZobHBIUXJkdzZralhDX3FyVnJBcVd5bF9pZkJhS3ZTbW5Nc2dtWWFsRXJ1bXdxQXlKVndYQjZwemRodERSMHVxemd6Yk5zeE9LR3B4TFQwbHc2YVdBdXdMY3NhUnE0TWJtb25LSEdfZ0M2TE5BVm9Qb0F4?oc=5",
+          "publishedAt": "2026-12-02T07:23:02+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "271e29ce97f446",
+      "title": "고령자 삶 만족도 개선…지인 왕래 줄어도, 사회단체 참여가 외로움 덜어내",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "고령자 삶 만족도 개선…지인 왕래 줄어도, 사회단체 참여가 외로움 덜어내 - 한겨레",
+          "publisher": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBbU5Mak54Wi1WRTBGcERSLW1SSmc0RHVvTlFPWVVPWW10LURpYnZxVzdoblloa0w4cUNaX09sMUdlSHN2TmViZFhDV20zWlgzTzVaS0ZGWkNON1dBVlEycThmRzlkaWFteUw1bTZrN2l3Zw?oc=5",
+          "publishedAt": "2026-12-01T03:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "79de17ef8e794a",
+      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model - About Amazon",
+          "publisher": "About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5",
+          "publishedAt": "2026-12-01T17:45:05+00:00"
         }
       ],
       "scores": {
@@ -1976,16 +2054,16 @@
       ]
     },
     {
-      "id": "1f9190653337ba",
-      "title": "Amazon Quick Docs, Sheets, and Slides: Features and release dates",
+      "id": "bae3250c82bf54",
+      "title": "Your Hotel Has AI. Is It Making a Difference?",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Amazon Quick Docs, Sheets, and Slides: Features and release dates - Mashable",
-          "publisher": "Mashable",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaGJNaEloU0g3SjBqSHdfajRXZFpMRFY1R1F0Rlh5bjNqdzU5cHVGWmJ6RVJTOTMybE8yeDk0TTU4U0hmMmNrSzNLUUplWTJ6TVZRTnQ0clFENENuOFFpNlAtTTY3b0ZlVFRuWmxsN1ZlRmh0UGNHQw?oc=5",
-          "publishedAt": "2026-12-01T02:41:02+00:00"
+          "title": "Your Hotel Has AI. Is It Making a Difference? - Hospitality Net",
+          "publisher": "Hospitality Net",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDdncloxV0xFYlN1dEp0OEJrSWtiajlhU3IwdnVleUJiSF9kMDVublFBOWhSTm9WUjQ2UWFrMEZnNndrSEFuWkprYUh2VXotWHRURTFaRGVsc0ZKc21PUHc2a05uQ3NCMG5kek1Rb19GTjhBOEpKWkFxRF9FVV8yUk9POEVlZUFJZEx0dU81dDFGa3Nw?oc=5",
+          "publishedAt": "2026-12-01T14:30:00+00:00"
         }
       ],
       "scores": {
@@ -2036,16 +2114,16 @@
       ]
     },
     {
-      "id": "5bfac4be1a31e1",
-      "title": "Why Your AI Strategy Is Actually an Org-Design Problem",
+      "id": "2eb765e7c52aa0",
+      "title": "What Is Google AI Pro Plan? Features, Benefits and Pricing Explained",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Why Your AI Strategy Is Actually an Org-Design Problem - Medium",
-          "publisher": "Medium",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzBKc0dIRGhRSUlmZmxfUGgtM2tsb1F0WjA3dk1wTFpZc2wwSGJmSnlNckVvRm9MN3I3dXBhLXBZSXl6bmtSS3NOMnY4OEduSHlsd2Z1S1VZNm5aQm1acng0cWlNQ01NeVJMdm80RnJJVUVuWVZILTB5aVNZbkM1bENKWVpEZWdCYW9saXh0OWVtNnF5ZG1wc1diWkpmUUJY?oc=5",
-          "publishedAt": "2026-11-28T16:51:01+00:00"
+          "title": "What Is Google AI Pro Plan? Features, Benefits and Pricing Explained - Blockchain Council",
+          "publisher": "Blockchain Council",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VeUZXOWpPSDVJN3hJajFnanJXd0FUWmUxaVdTUTRFaXZLSXJ4bndRcE5KN0dmMUZLTHVFd2U2MFVia1pvWHhZcEpmeUU5emVaUFEtQ2owdnBHQkVRMkp2WG51UXlXNmhp?oc=5",
+          "publishedAt": "2026-12-01T09:10:36+00:00"
         }
       ],
       "scores": {
@@ -2066,16 +2144,16 @@
       ]
     },
     {
-      "id": "d0022f4fbda935",
-      "title": "노인일자리 참여자 5명 중 1명만 디지털 기기 사용",
+      "id": "650bb112bf1466",
+      "title": "12월 1일부터 노인일자리 참여자 모집",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "노인일자리 참여자 5명 중 1명만 디지털 기기 사용 - 이투데이",
-          "publisher": "이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsMG9HNGFzMHh0X0FEUWlyVkt2XzdXTzFySlJGaWFkeEZOVnhrcE5OQ2FvVmt1SHB5RU05VzM0LXBzQnA1aDlsX1pCRklnQk1wbndEUzJIYjZaZw?oc=5",
-          "publishedAt": "2026-11-30T05:24:00+00:00"
+          "title": "12월 1일부터 노인일자리 참여자 모집 - Tbc.co.kr",
+          "publisher": "Tbc.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSzExNUUtZ1BHT2NyVS1jajlBbEpYZlltZ1JNcVRZSXEweEg0ZnRTYnM3ZVY2YkdnaTgtOHRGV0U5cDlhVU5mYWJHTzR0MVFqcWw0ZGVMQi0wMzJTRGx0V1FTZHhDU2hzdUlsQ0tKN1IxLWVKWXR4bXRJVTZra0RrclZ3Q1BKdw?oc=5",
+          "publishedAt": "2026-11-30T11:58:03+00:00"
         }
       ],
       "scores": {
@@ -2096,16 +2174,16 @@
       ]
     },
     {
-      "id": "f3941805af3e15",
-      "title": "Logistics Technology M&A: 5 Criteria Buyers Now Screen For",
+      "id": "6e5318757a19c8",
+      "title": "AWS Unveils 'Quick' Office Suite Built for AI Agents, Challenging Microsoft and Google",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Logistics Technology M&A: 5 Criteria Buyers Now Screen For - shattered.io",
-          "publisher": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWVCV1FmUWhjWDNsdmVZN2tuRVhsLWZnWkx0MG9XNDU0a3BHVlJNMkk4MmZ5ZXVoQ1A3Rjk2ZHRBeVRxQ1JDMXowVDZQdklQTC1kV295V2Q0Q1dERGtaTUZOMFBUSGhLTlhNbHp1UlA4TmdXenhEVEl0RnVvZnRoVjZyeGRFWDV1bU1xUGpOdW1WcmZqT3hCdXItT25rSUVqT243Mnh3?oc=5",
-          "publishedAt": "2026-11-25T17:46:29+00:00"
+          "title": "AWS Unveils 'Quick' Office Suite Built for AI Agents, Challenging Microsoft and Google - BigGo Finance",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UYkxyWm5aTnR4RDY1Z1NMcWFqVUlwUUR3Rm5QX0tYSXY4b2U4bnZ5ZERRTnAxeDRMTy1FZU5aT082T3huZ1NjcDU5c3FhZURWbEtzejNGMkNqNzBmal9Uc0RkUm9kNUtSNlZmdE5BTnc2NVlzWXc?oc=5",
+          "publishedAt": "2026-12-01T04:35:00+00:00"
         }
       ],
       "scores": {
@@ -2126,16 +2204,16 @@
       ]
     },
     {
-      "id": "8d2761d83ab1a9",
-      "title": "제주시, 2027년 노인일자리 참여자 모집...1만 1997명 선발",
+      "id": "de115ee1717fb4",
+      "title": "복지행정의 변화 이끌 지역사회 핵심 리더 70명 양성",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "제주시, 2027년 노인일자리 참여자 모집...1만 1997명 선발 - 헤드라인제주",
-          "publisher": "헤드라인제주",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hNjhRSnFlTC1oV3BGWEFXNjhWMjR1YnhjU1QzR3B2RUpoOHZIOG9BbVFBUXhwc2wybXpBT05TX19oUUtQOUMzQnkzSzE2OWdJUURuaTJ6OHBTR3U2bEtPNkc0czJhXzI5U0w3TVBqcHFrb1E?oc=5",
-          "publishedAt": "2026-11-28T00:00:00+00:00"
+          "title": "복지행정의 변화 이끌 지역사회 핵심 리더 70명 양성 - 복지타임즈",
+          "publisher": "복지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QU1d2QWVUSU9LR3ViOXo5ZEpSZENVdjF3RS1kTnZoSzl5RVNHQUMwV2JhUXh1UGZWb2FIY3ZLZ1pmaTQ3QVRNMVJtM0hvb2FEOHVod3diTWxiTDBfNEg2Wm5ubkF3M1o1c2Y0RA?oc=5",
+          "publishedAt": "2026-11-30T08:00:00+00:00"
         }
       ],
       "scores": {
@@ -2156,16 +2234,76 @@
       ]
     },
     {
-      "id": "83071288167140",
-      "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money",
+      "id": "1f9190653337ba",
+      "title": "Amazon Quick Docs, Sheets, and Slides: Features and release dates",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money - CNET",
-          "publisher": "CNET",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5",
-          "publishedAt": "2026-11-25T16:37:00+00:00"
+          "title": "Amazon Quick Docs, Sheets, and Slides: Features and release dates - Mashable",
+          "publisher": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaGJNaEloU0g3SjBqSHdfajRXZFpMRFY1R1F0Rlh5bjNqdzU5cHVGWmJ6RVJTOTMybE8yeDk0TTU4U0hmMmNrSzNLUUplWTJ6TVZRTnQ0clFENENuOFFpNlAtTTY3b0ZlVFRuWmxsN1ZlRmh0UGNHQw?oc=5",
+          "publishedAt": "2026-12-01T02:41:02+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "b0d1074b9fa190",
+      "title": "피겨 신지아, 시니어 그랑프리 생애 첫 금메달",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "피겨 신지아, 시니어 그랑프리 생애 첫 금메달 - YTN",
+          "publisher": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Xd1VCWDZleVBVMkpHalFCRGlCdk1LdTJiZ2FfLWk2NXJIRzE5YU1lZ3d3c3ZFYU5heU9BRGhmc1F3TEFLTXoxUnpFbGE3YTRTVFRmLXJiMXl6eVVzTW1JWF9YckJxU3BOU2IzMFVSd3cydzIxbkE?oc=5",
+          "publishedAt": "2026-11-28T10:54:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "078bb663746f01",
+      "title": "AWS introduces AI-native office suite and Kiro integration for Quick",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "AWS introduces AI-native office suite and Kiro integration for Quick - SiliconANGLE",
+          "publisher": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDZrblhDZEhob3ZPSGo0ZUNKY3RjekFoWmVyUWRsUklsNG5KRHJmdXc4MmJBd3RrcUpxVkxqNDBJMU5XM3lUN09hS3V0VkU1U3pXbVhxNl9zYnhvOEh3eEhtTXNxLW94V0dHMF9WbGpVZnpKb3gyVUJqRWJDbHhtUWR6LXVUdFpMcUwzMVl6MUJQTDZlQkJUQjJSVHN4VmJPNk5DX2Zidm0?oc=5",
+          "publishedAt": "2026-11-30T16:05:00+00:00"
         }
       ],
       "scores": {
@@ -2216,6 +2354,36 @@
       ]
     },
     {
+      "id": "2efc5000126959",
+      "title": "출생아 수 크게 늘자…지급 늦어진 '부모 급여'",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "출생아 수 크게 늘자…지급 늦어진 '부모 급여' - SBS 뉴스",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FWkdkWWtMTmdoYzRGZXpLeTIxRUh1elE2ZExEcDVHejhFcm5jMG1FMFZtTFRUcHlEUUt2bTZEckF2dWJITzFld3I4Vllla0hETXlMVzhhMGIzNmV1Q3pmTHotN20zbVJRRmfSAWZBVV95cUxQTkRpdk5MUjN4Vkh1YlZSaGRWdkZORWlGMkRSemtuTm16dE9oM3ZkV3h4NEFoSGRFNG9MaWtTSEoyTTgzMTVEdGJyb3JsTDZkZGtfdnBYbXRKdVFhbl9td0Zza0JnelE?oc=5",
+          "publishedAt": "2026-11-26T22:28:36+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
       "id": "4c78d0cd7e1b4a",
       "title": "0세 월 100만원, 1세 50만원 ‘부모급여’···예상 밖 출생아 급증에 ‘예산 바닥’, 전국서 지급 지연 속출",
       "category": "시니어·복지",
@@ -2246,16 +2414,16 @@
       ]
     },
     {
-      "id": "5bf8b8b34706e5",
-      "title": "‘3살 딸 살해후 아동수당까지 타며 6년간 숨겨온 친모’…2심서도 징역 25년 구형",
+      "id": "f8845647f223c2",
+      "title": "복지부, 내년 노인일자리 118만개 푼다…27일부터 참여자 모집",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "‘3살 딸 살해후 아동수당까지 타며 6년간 숨겨온 친모’…2심서도 징역 25년 구형 - 문화일보",
-          "publisher": "문화일보",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tcFdid28tM0gyelBtaVlrNGF4dlpIcldWYmhuZUVTMW1XWlNVUkI3NVFWQ3NHMjlUWjBsTjFHcFBuVnRNM3MzSFNYZ0hVYzhr?oc=5",
-          "publishedAt": "2026-11-25T17:06:05+00:00"
+          "title": "복지부, 내년 노인일자리 118만개 푼다…27일부터 참여자 모집 - 뉴스핌",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmR2x5SGxjblV2OWt6cmp4RGRBOHZPLVpDajBvV1FndTZ6cHNfb05FWVFoX05ZRENtVktHTzM5dEFPZ1BrYU9ISnJJSTdiQk15YTh3M09MTko1UXZX?oc=5",
+          "publishedAt": "2026-11-26T03:00:00+00:00"
         }
       ],
       "scores": {
