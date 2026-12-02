@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T01:31:00.028605+00:00",
+  "updatedAt": "2026-12-02T01:30:41.479689+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-11-23": 3,
     "2026-11-24": 3,
     "2026-11-25": 3,
     "2026-11-26": 3,
@@ -11,10 +10,179 @@
     "2026-11-28": 3,
     "2026-11-29": 3,
     "2026-11-30": 3,
-    "2026-12-01": 3
+    "2026-12-01": 3,
+    "2026-12-02": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "4752a043f465c0",
+      "title": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요 > 뉴스",
+      "category": "생활 정보",
+      "region": "KO",
+      "researchedAt": "2026-12-02T01:30:38.708051+00:00",
+      "topic": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요",
+      "summary": "정부가 추진하는 전 국민 무료 인공지능 서비스 '모두의 AI'가 12월 15일 정식 출시됩니다. 이 서비스는 SK텔레콤, 카카오, KT 등 3개 컨소시엄이 참여하여 개발 중이며, 국민 누구나 비용과 이용량 제한 없이 AI 챗봇과 공공 서비스 연계 기능을 이용할 수 있게 됩니다.",
+      "keyFacts": [
+        "'모두의 AI'는 12월 15일 정식 출시 예정입니다.",
+        "서비스는 SK텔레콤, 카카오, KT 등 3개 컨소시엄이 참여하여 개발 중입니다.",
+        "국민 누구나 비용과 이용량 제한 없이 AI 챗봇과 공공 서비스 연계 기능을 이용할 수 있습니다.",
+        "출시 초기에는 질문에 답하고 정보를 찾아주는 챗봇 기능이 중심이며, 내년부터는 공공 서비스 연계 기능이 추가될 예정입니다.",
+        "'모두의 AI'는 해외 유료 AI 서비스의 90% 수준의 성능을 목표로 개발되고 있습니다."
+      ],
+      "openQuestions": [
+        "정확한 서비스 이용 방법과 신청 대상은 무엇인가요?",
+        "각 컨소시엄별로 제공되는 서비스의 차이점은 무엇인가요?",
+        "'모두의 AI'의 개인정보 보호 및 데이터 활용 정책은 어떻게 되나요?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871995&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://biz.sbs.co.kr/amp/article/20000350090?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://foxcg.com/modu-ai-service-guide/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.donga.com/news/amp/all/20261201/135122331/1?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://gigalogs.com/everyone-ai-guide/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://news1608.co.kr/%EB%AA%A8%EB%91%90%EC%9D%98-ai/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.trendmate.co.kr/2026-modu-ai-national-free-ai-december/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.hankookilbo.com/news/article/amp/A2026120114350005659?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 11,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "eb769cef2ae0a2",
+      "title": "AWS adds AI productivity tools to Quick workplace assistant",
+      "category": "AI·생산성",
+      "region": "EN",
+      "researchedAt": "2026-12-02T01:30:34.298222+00:00",
+      "topic": "AWS Quick의 AI 생산성 도구 추가",
+      "summary": "AWS는 Quick 엔터프라이즈 AI 어시스턴트에 AI 기반의 생산성 도구인 Quick Docs, Quick Sheets, Quick Slides를 추가하여 Microsoft 365와 Google Workspace와 경쟁하고 있습니다. 이 도구들은 문서, 스프레드시트, 프레젠테이션 작업을 지원하며, AI 에이전트와의 협업을 통해 업무 효율성을 높입니다. Quick Docs는 2026년 12월에 미리보기 버전이 출시될 예정이며, Quick Sheets와 Quick Slides는 2027년 1월에 출시될 예정입니다. 이러한 도구들은 기존의 Quick 가격에 포함되며, Microsoft Word, Excel, PowerPoint 파일의 가져오기 및 내보내기를 지원합니다. 또한, AWS는 금융, 법률, 자동차, 에너지 등 다양한 산업 분야를 위한 Quick 리소스를 제공하고 있으며, 2027년부터는 일부 HP AI PC에 Quick을 탑재하여 로컬 AI 추론과 에이전트 조정을 통해 보안성과 효율성을 향상시킬 계획입니다. ([aboutamazon.com](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_",
+      "keyFacts": [
+        "AWS는 Quick Docs, Quick Sheets, Quick Slides를 출시하여 Microsoft 365와 Google Workspace와 경쟁하고 있습니다.",
+        "Quick Docs는 2026년 12월에 미리보기 버전이 출시될 예정이며, Quick Sheets와 Quick Slides는 2027년 1월에 출시될 예정입니다.",
+        "이러한 도구들은 기존의 Quick 가격에 포함되며, Microsoft Word, Excel, PowerPoint 파일의 가져오기 및 내보내기를 지원합니다.",
+        "AWS는 금융, 법률, 자동차, 에너지 등 다양한 산업 분야를 위한 Quick 리소스를 제공하고 있습니다.",
+        "2027년부터는 일부 HP AI PC에 Quick을 탑재하여 로컬 AI 추론과 에이전트 조정을 통해 보안성과 효율성을 향상시킬 계획입니다."
+      ],
+      "openQuestions": [
+        "Quick Docs, Sheets, Slides의 정확한 기능과 사용 방법은 무엇인가요?",
+        "AWS는 Quick의 가격 정책을 어떻게 설정하고 있나요?",
+        "HP AI PC에 Quick을 탑재하는 계획의 세부 사항은 무엇인가요?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_source=openai",
+          "title": "AWS Quick: One AI workspace for work, starting on your PC"
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?hideHeaderFooter=true&iframe=true&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/aws/amazon-quick-suite-agentic-ai-aws-work?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/aws/amazon-quick-desktop-ai-assistant?nc2=h_dsc_ex_s5&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aws.amazon.com/quick/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-ai-powered-employee-onboarding-agents-with-amazon-quick/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://itbrief.asia/story/aws-adds-ai-productivity-tools-to-quick-workplace-assistant?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 7,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "ed6d934f59fa3b",
+      "title": "한샘, 웨이브 예능 ‘연애남매2’ 공식 협업사 참여…출연진 숙소 인테리어 연출",
+      "category": "연예",
+      "region": "KO",
+      "researchedAt": "2026-12-02T01:30:29.818880+00:00",
+      "topic": "한샘, 웨이브 예능 '연애남매2' 공식 협업사 참여",
+      "summary": "한샘은 웨이브 오리지널 예능 프로그램 '연애남매2'의 공식 협업사로 참여하여 출연진 숙소의 거실, 다이닝, 드레스룸 등 주요 공간을 자사 가구로 연출했습니다. 이를 통해 시청자들에게 새로운 주거 공간의 영감을 제공하고자 했습니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))",
+      "keyFacts": [
+        "'연애남매2'는 남매가 함께 출연하여 서로의 연애를 지켜보는 가족 참견 연애 리얼리티 프로그램입니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))",
+        "한샘은 거실에 '르베 모듈형 소파', 다이닝 공간에 '볼릭 세라믹 식탁', 드레스룸에 '시그니처 드레스룸'을 배치하여 공간별 특성과 활용도를 살렸습니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))",
+        "한샘은 온라인몰에서 전용 기획전을 진행하여 방송에 등장한 주요 가구와 공간별 인테리어 팁을 소개했습니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))"
+      ],
+      "openQuestions": [],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.newspim.com/news/view/20261201000243?utm_source=openai",
+          "title": "한샘, '연애남매2' 공식 협업사 참여…출연진 숙소 공간 연출"
+        },
+        {
+          "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63569&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.slist.kr/news/articleView.html?idxno=786183&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026089&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261201_0003890989?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261201_0003890989&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=329249&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.wsobi.com/news/articleView.html?idxno=322930&utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 12,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "bd897108d90c62",
       "title": "OTT처럼 금연 방법도 ‘구독’…정부, 맞춤형 금연지원 캠페인",
@@ -760,176 +928,6 @@
         }
       ],
       "distinctSourceDomains": 16,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "700929d3b5356a",
-      "title": "Netflix Officially Releases A 3-Part K-Drama Event Series In December",
-      "category": "K-드라마",
-      "region": "EN",
-      "researchedAt": "2026-11-25T01:18:16.138959+00:00",
-      "topic": "Netflix의 3부작 K-드라마 이벤트 시리즈 '탄타라'",
-      "summary": "넷플릭스는 2026년 12월 11일부터 3주간 주말마다 3부작으로 공개되는 22부작 K-드라마 '탄타라'를 공개할 예정이다. 이 드라마는 1950년대 한국 전쟁 이후 음악 산업에 뛰어든 여성 주인공의 이야기를 그린다.",
-      "keyFacts": [
-        "'탄타라'는 송혜교와 공유가 주연하는 1950년대 배경의 드라마로, 12월 11일 첫 공개를 시작으로 매주 금요일에 새로운 에피소드가 공개된다.",
-        "주인공 민자는 가난한 어린 시절을 극복하고 음악 산업에 발을 들여놓으며, 그녀의 어린 시절 친구 동구와 함께 꿈을 쫓는 이야기를 담고 있다.",
-        "공유는 민자의 어린 시절 친구이자 함께 꿈을 쫓는 동구 역을 맡았다.",
-        "김설현, 차승원, 이하늬 등도 주요 캐스트로 참여한다.",
-        "이 드라마는 넷플릭스에서 전 세계에 공개될 예정이다."
-      ],
-      "openQuestions": [
-        "'탄타라'의 정확한 공개 시간대는 언제인가?",
-        "이 드라마의 감독과 작가는 누구인가?",
-        "'탄타라'의 제작사는 어디인가?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.whats-on-netflix.com/news/netflix-sets-december-2026-release-date-gong-yoo-k-drama-tantara/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.whats-on-netflix.com/news/k-dramas/gift-k-drama-netflix-december-2026-release-date/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.whats-on-netflix.com/news/k-dramas/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.whats-on-netflix.com/k-dramas/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://movified.co/netflix-december-2026-k-drama-preview-tantara/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.kstartrend.com/2026/11/14/kim-woo-bin-kim-hye-soo-and-song-hye-kyo-set-for-major-k-drama-comeback-as-three-new-series-arrive-within-one-week?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.kculture-insider.com/2026/11/december-kdrama-release-schedule.html?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 8,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "fb342e9ddfbb12",
-      "title": "Stray Kids — Gocheok Sky Dome Special Concert Announced for New Year",
-      "category": "K-pop",
-      "region": "EN",
-      "researchedAt": "2026-11-25T01:18:12.791977+00:00",
-      "topic": "Stray Kids Gocheok Sky Dome Special Concert Announcement",
-      "summary": "Stray Kids has announced a special two-day concert titled 'RUN IT SEOUL SPECIAL' at Seoul's Gocheok Sky Dome on January 1 and 2, 2027. This follows their successful world tour, including sold-out shows at the KSPO Dome in Seoul earlier this year. Tickets will be available through fan club pre-sales on December 7 and 8, with general sales starting on December 9. The group has also achieved significant global success, including topping the US Billboard 200 with their mini-album 'THIS & THAT' and headlining the 'STRAYCITY' festival in Latin America. Additionally, member Lee Know has announced pla",
-      "keyFacts": [
-        "Stray Kids will hold 'RUN IT SEOUL SPECIAL' concerts at Gocheok Sky Dome on January 1 and 2, 2027.",
-        "Fan club pre-sales begin on December 7 and 8; general sales start on December 9.",
-        "The group topped the US Billboard 200 with 'THIS & THAT' and headlined 'STRAYCITY' in Latin America.",
-        "Member Lee Know plans to release a solo album in early 2027."
-      ],
-      "openQuestions": [
-        "What are the ticket prices for the upcoming concerts?",
-        "Will there be any special guest performances during the concerts?",
-        "How can international fans access the concerts if they cannot attend in person?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://en.koreadaily.com/stray-kids-gocheok-sky-dome-special-concert/?utm_source=openai",
-          "title": "Stray Kids — Gocheok Sky Dome Special Concert Announced for New Year"
-        },
-        {
-          "url": "https://www.mk.co.kr/en/musics/12217724?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.dipe.co.kr/2351319?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://biz.chosun.com/en/en-entertainment/2026/11/25/J5JHDGDBOBEF5B5XTIB27HRHAQ/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://straykids.concertguides.com/venues/gocheok-sky-dome/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.concertarchives.org/concerts/stray-kids-5-star-dome-tour-seoul-special-unveil-13-day-1?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.concertarchives.org/concerts/stray-kids--6198116?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.concertarchives.org/concerts/stray-kids-121479a0-f61d-43ba-b3ba-10970bdd40d8?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 7,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "f46e14f6d3cf3a",
-      "title": "김해시, 2027년 노인일자리사업 참여자 7,305명 모집",
-      "category": "시니어·복지",
-      "region": "KO",
-      "researchedAt": "2026-11-25T01:18:09.322156+00:00",
-      "topic": "김해시 2027년 노인일자리사업 참여자 모집",
-      "summary": "김해시는 2027년 노인일자리 및 사회활동 지원사업 참여자를 모집합니다. 모집 인원은 총 7,305명으로, 노인공익활동사업 4,453명, 노인역량활용사업 1,738명, 공동체사업단 540명, 취업지원사업 574명입니다. 참여 대상은 만 60세 이상으로, 사업 유형에 따라 자격 요건이 다릅니다. 신청 기간은 12월 7일부터 15일까지이며, 자세한 사항은 김해시 공식 웹사이트를 참고하시기 바랍니다.",
-      "keyFacts": [
-        "모집 인원: 총 7,305명",
-        "신청 기간: 12월 7일 ~ 12월 15일",
-        "참여 대상: 만 60세 이상"
-      ],
-      "openQuestions": [
-        "각 사업 유형별 상세 자격 요건은 무엇인가요?",
-        "신청 방법은 온라인과 오프라인 중 어떤 방식이 가능한가요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.timenews.co.kr/article/1726822?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://gimhaetoday.co.kr/gimhae-2027-disabled-persons-jobs-212-recruit/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://vster.kr/programs/71801?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://gnmaeil.com/news/articleView.html?idxno=597573&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.ynnews.kr/news/articleView.html?idxno=247086&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.ynnews.kr/news/articleView.html?idxno=242432&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.ynnews.kr/news/articleView.html?idxno=237266&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.wellbeingcare.co.kr/2026/11/2027-senior-jobs.html?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 10,
       "status": "needs_human_review"
     }
   ]
