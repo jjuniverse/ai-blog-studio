@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T06:35:10.402456+00:00",
+  "generatedAt": "2026-12-04T12:30:31.176874+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-04T06:35:10.402456+00:00"
+      "lastSuccessAt": "2026-12-04T12:30:31.176874+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-04T06:35:10.402456+00:00"
+      "lastSuccessAt": "2026-12-04T12:30:31.176874+00:00"
     }
   ],
   "posts": [
@@ -319,6 +319,12 @@
     },
     {
       "channel": "tistory",
+      "title": "주민등록증 분실신고 철회 방법 — 재발급 취소해도 남는 것과 다시 쓰는 법",
+      "url": "https://blog83848.tistory.com/80",
+      "publishedAt": "2026-12-04T09:44:17+00:00"
+    },
+    {
+      "channel": "tistory",
       "title": "아이폰 HEIC 사진 윈도우에서 안 열릴 때 — 무료 해결법 5가지와 일괄 변환",
       "url": "https://blog83848.tistory.com/79",
       "publishedAt": "2026-12-03T00:00:26+00:00"
@@ -370,12 +376,6 @@
       "title": "쿠팡 블랙프라이데이 막차 — 오늘(11/29) 담아야 할 전자기기 5종 실속 비교",
       "url": "https://blog83848.tistory.com/71",
       "publishedAt": "2026-11-29T04:53:05+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "2026 연말정산 미리보기 12월 18일 마감 — 예상세액 결과별 12월 막차 절세 시나리오",
-      "url": "https://blog83848.tistory.com/70",
-      "publishedAt": "2026-11-29T04:38:32+00:00"
     }
   ]
 }
