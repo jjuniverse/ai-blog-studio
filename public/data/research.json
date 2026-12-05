@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:36:57.707071+00:00",
+  "updatedAt": "2026-12-05T01:18:18.907095+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-11-26": 3,
     "2026-11-27": 3,
     "2026-11-28": 3,
     "2026-11-29": 3,
@@ -11,10 +10,182 @@
     "2026-12-01": 3,
     "2026-12-02": 3,
     "2026-12-03": 3,
-    "2026-12-04": 3
+    "2026-12-04": 3,
+    "2026-12-05": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "e5dfaf9ed22167",
+      "title": "장민호, 대구 콘서트 티켓 예매 오늘(3일) 시작... 가격·일정은?",
+      "category": "K-pop",
+      "region": "KO",
+      "researchedAt": "2026-12-05T01:18:16.310179+00:00",
+      "topic": "장민호 대구 콘서트 티켓 예매",
+      "summary": "가수 장민호의 전국투어 콘서트 '호시절 : 호(好)캉스' 대구 공연 티켓 예매가 12월 3일 오후 8시에 시작되었습니다. 공연은 2027년 1월 9일과 10일 경북대학교 대강당에서 열리며, 티켓 가격은 화이트석 15만 4,000원, 민트석 14만 3,000원입니다. 예매는 예스24 티켓을 통해 가능합니다.",
+      "keyFacts": [
+        "공연 일시: 2027년 1월 9일(토) 오후 5시, 10일(일) 오후 4시",
+        "공연 장소: 경북대학교 대강당",
+        "티켓 가격: 화이트석 15만 4,000원, 민트석 14만 3,000원",
+        "예매처: 예스24 티켓",
+        "예매 시작일: 2026년 12월 3일 오후 8시"
+      ],
+      "openQuestions": [
+        "할인 혜택은 무엇인가요?",
+        "티켓 예매는 어디에서 할 수 있나요?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197448&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://m.ticket.yes24.com/Notice/18906?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://m.ticket.yes24.com/Notice/18870?order=1&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612030268?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292371&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.topstarnews.net/news/author_wlsflek67.html?box_idxno=0&hd_total=14539&page=1&sc_area=I&sc_word=wlsflek67&total=14539&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.kticketing.com/ko/tickets/jang-min-ho-daegu-2027?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://ticketmate.kr/ko/concerts/bd0a6e0d-2643-413a-be3a-94552997ca8a?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 8,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "16427d88ae1481",
+      "title": "AI Agent Tools: Comparison of 17 Platforms",
+      "category": "AI·생산성",
+      "region": "EN",
+      "researchedAt": "2026-12-05T01:18:13.862533+00:00",
+      "topic": "AI 에이전트 도구 비교: 17개 플랫폼",
+      "summary": "이 연구에서는 코딩 에이전트, 엔터프라이즈 에이전트 플랫폼, 고객 서비스 및 대화형 에이전트, 에이전트 개발 및 자동화 프레임워크 등 네 가지 범주에서 17개의 AI 에이전트 도구를 비교합니다. ([aimultiple.com](https://aimultiple.com/ai-agent-tools?utm_source=openai))",
+      "keyFacts": [
+        "코딩 에이전트는 코드 작성 및 테스트를 자동화하여 개발자의 효율성을 높입니다.",
+        "엔터프라이즈 에이전트 플랫폼은 기업의 다양한 시스템과 애플리케이션을 통합하여 업무를 자동화합니다.",
+        "고객 서비스 및 대화형 에이전트는 고객과의 상호작용을 개선하고 지원을 제공합니다.",
+        "에이전트 개발 및 자동화 프레임워크는 개발자가 AI 에이전트를 구축하고 관리할 수 있는 도구를 제공합니다."
+      ],
+      "openQuestions": [
+        "각 도구의 특정 기능과 제한 사항은 무엇인가요?",
+        "어떤 도구가 특정 산업 분야에 가장 적합한가요?",
+        "각 도구의 가격 정책은 어떻게 되나요?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://aimultiple.com/ai-agent-tools?utm_source=openai",
+          "title": "AI Agent Tools: Comparison of 17 Platforms"
+        },
+        {
+          "url": "https://aimultiple.com/agent-runtime?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aimultiple.com/no-code-ai-agent-builders?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aimultiple.com/ai-agent-platforms?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aimultiple.com/es/ai-agent-tools?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aimultiple.com/agentops?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aimultiple.com/personal-ai-agents?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://aimultiple.com/agent-swarm?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 1,
+      "status": "insufficient_evidence"
+    },
+    {
+      "candidateId": "0678cebd84faee",
+      "title": "내년 태어나는 아기에 월 20만 아동수당, 1000만원 아이맞이지원금 준다",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-05T01:18:10.510891+00:00",
+      "topic": "2027년 출생 아동에 대한 아동수당 및 아이맞이지원금 개편",
+      "summary": "2027년부터 출생하는 아동을 대상으로 아동수당과 아이맞이지원금이 개편되어 지원금이 대폭 확대됩니다. 아동수당은 월 20만 원으로 인상되며, 아이맞이지원금은 출생 순위와 지역에 따라 최대 2,000만 원까지 지원됩니다.",
+      "keyFacts": [
+        "아동수당 월 20만 원으로 인상",
+        "아이맞이지원금 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원 지원",
+        "우대지역 거주 아동은 아이맞이지원금에 추가 500만 원 지원",
+        "0~1세 가정보육 아동에게 월 30만 원 추가 지원"
+      ],
+      "openQuestions": [
+        "우대지역의 정의와 적용 기준은 무엇인가?",
+        "아이맞이지원금의 지급 시기와 방식은 어떻게 되는가?",
+        "가정보육가산의 신청 절차와 자격 요건은 무엇인가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261203084500530?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260828150300530?section=society%2Fwomen-child&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/amp/view/AKR20260828150300530?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.koreadaily.com/article/20261202174353836?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.hankookilbo.com/news/article/A2026090114390004791?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://biz.sbs.co.kr/amp/article/20000350582?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.hani.co.kr/arti/society/rights/1290387.html?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://mobile.newsis.com/view/NISX20260828_0003767518?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 10,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "0fa9f73840b76f",
       "title": "Opcon Automation: Pros, cons, features & 4 alternatives",
