@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T06:32:47.125102+00:00",
+  "fetchedAt": "2026-12-05T12:28:43.628180+00:00",
   "source": "Google News RSS search",
   "sourceType": "headline_discovery_only",
   "collectionVersion": 3,
@@ -9,13 +9,29 @@
     "K-pop/KO": 3,
     "IT·AI/KO": 3,
     "시니어·복지/KO": 28,
-    "생활 정보/KO": 12,
+    "생활 정보/KO": 9,
     "K-pop/EN": 0,
     "K-드라마/EN": 0,
     "AI·생산성/EN": 28
   },
   "retainedFromPrevious": 0,
   "items": [
+    {
+      "title": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 - 강원일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETmppNWg4ZVJnMlVKSkRVVHpna2tyX3NNeHNSMndtTldJYUxnd0tRQkZ5VkprcnppYXFPM1NLcl9GWXZCbF9hWDl0YmZqdl9WX013dkpyVzhOWjA?oc=5",
+      "publisher": "강원일보",
+      "publishedAt": "2026-12-05T06:58:13+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "Anthropic's new design and productivity tools r... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0FyRnJHNmhELTBDS2hSemJ0d09hSzBCb1NTaHZWczBCb3lKbTNCZkRjS25Xdk1jU0Zqdl9YNVNsWEZoaHBPTlhwTHBqX1JaSTFFZm1TaS13S3RRQjlNX1dRYktRVGNBaW1BbUVVb21UU29DaklPeGZwOUNIOS1aYm5jblI?oc=5",
+      "publisher": "Pluang",
+      "publishedAt": "2026-12-05T06:07:22+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
     {
       "title": "‘런닝맨’ 3·4·5세대 걸그룹 총출동…아일릿 원희, 김종국 등에 기습 올라탄다 - 위키트리",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Rb2lGUGpSU2ljYnJ4WFJfRG85TmhUTm1fR0tFRGx1TThic2tDbDJUVjdLS1JmcHFpZ2tXY2tuVG96LURBbWtzTURPVFFONTZmbkhQbldB?oc=5",
@@ -113,14 +129,6 @@
       "region": "KO"
     },
     {
-      "title": "군산시, 2027년 노인일자리 참여자 13,340명 모집 - 한국방송뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KTFB4ai1PNWRUMGtPMnd2R1A1UjRGZXotS3JDT1JJSXBHd2FGa0pid2RaaDRnLTRDYm1zcGF0Mks5RHdhanVXWVU5QWppblU1ajlHeUR3UEVWMFdRVXc?oc=5",
-      "publisher": "한국방송뉴스",
-      "publishedAt": "2026-12-04T06:11:58+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "[생활복지]복지로·129·107…장애인 복지 '디지털 창구' 총정리:장애인인식개선신문 - 장애인인식개선신문",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4NklGdy1wRG1VRFdPMUQyLUVVVEhOR3N2TkhqYlFXajJSOXM4dUZ3VjVIb0ZmREhRaGkzSnRETldiODVuR3g1QXBXQlZVRXfSAV9BVV95cUxOSzNyUk5ibTY4V0NXWGotOHEtN3NfTFBPTFNoRG8zUzZHdGhJUlM0bVBmemVhWXh1aURRM09aUnFnTk5XYk5icG4wSHFjdFNFdjlVVDh1TkVZWFFiSHRTMA?oc=5",
       "publisher": "장애인인식개선신문",
@@ -193,22 +201,6 @@
       "region": "KO"
     },
     {
-      "title": "세종디엑스, 맞춤 복지상담 AI ‘복지봄’으로 새해 복지정보 안내 지원 - 서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5relA5QnBzbFZfa3dJLW9hMXlDTGlOODVtdG95NGlTM1l2SUpRdXpSMXNGc2c1eUNoMlpKZDJlTk5KZk9Ec2VlOHctVXVVeHRCRktzU1k0ODlUQW5BcUJHemk2VUk?oc=5",
-      "publisher": "서울경제TV",
-      "publishedAt": "2026-12-04T00:49:18+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "ASUS targets gamers, creators with portable AI-powered computing - InsiderPH",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObWdaTHItemh6b1M2ODZZRWkwNHpkZVlwbkxfSFNaaDZUUm1WQ2FpbnhmZDYwaEVoTm10UjV4R21ueDVCakotZ0NVaUFJM1BGRnVQSXk2S2NpRjd2YkJsOWp6OU5JZU43blB6VXR1X3AtWGE3RXNESzQ3UkFHTGhabXFwR2t2aTdqaUQyRm53?oc=5",
-      "publisher": "InsiderPH",
-      "publishedAt": "2026-12-04T00:40:09+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "“노후엔 남편보다 AI” 시니어 여성 일상 변화 - 이투데이",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4b3lKajdMVkR5ZzRlZkx3OXMyblowYktQS3FRMUtBaVBzTGI4WFFrWkFocnBxbmNVWVFiYVl2UHVRSE5aWG1kUU5LbEJCaUJlU0k0MW52aXVaQQ?oc=5",
       "publisher": "이투데이",
@@ -233,26 +225,10 @@
       "region": "KO"
     },
     {
-      "title": "올해 놓친 복지혜택 없을까? AI ‘복지봄’으로 연말 복지 챙긴다 - 뉴스탭",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTzlHZGtCNWYzLTZPUEI1UG1mWE10aUc2djRnNmZwMjByTy1aNF9ZS0twNnVSc0UyUGMyMld5ZWYtYWRDQnh5WlU2ai1QM0QzYkRLN1NNU1RQTTNjS3R3VWFYcm1nMGw5M3h2RA?oc=5",
-      "publisher": "뉴스탭",
-      "publishedAt": "2026-12-03T22:35:48+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
       "title": "Amazon introduces AI-powered alternative to Microsoft Office - TechCentral.ie",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeXpGMU1teFM1X2p5djY5OXVGeXFVZlNNdldlN2tybk1panBPYjdHSFlHTGh0NnpzZUw4VTdZWkkyWUp1bEUzQmQ1WlAxbmVHcnpHUFlXYXZELW1TZDFmb3RtVmhpZi1uRjFHdlJfWTBaMjZScEdOcHJfVDNNa1BINENPR2sxZi1VaUc0eFJ0Y3FmQQ?oc=5",
       "publisher": "TechCentral.ie",
       "publishedAt": "2026-12-03T17:39:26+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "Research: How Companies Are Organizing Work Around Agents - Harvard Business Review",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONE55ejl4djdlYzc2RHJPVzd5NV9kbjJRaXkyWV84UXh1Y0UxcDZpSl9qVlBlM0ttREZ1UUVaQ2V6b1lja3NTRG1WY1BwUTJDWFJqT0hVTmc0dENoNXZWcHRxWFRicFdZOGp2Ul96NFEzVlFSc3VtWi1weGg4MkdBRE1COFpLdWs?oc=5",
-      "publisher": "Harvard Business Review",
-      "publishedAt": "2026-12-03T17:37:11+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -309,6 +285,14 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUpaMGQ2SnhyS0E3eC0tN25ITDF4c01NZEE3M0Y4X1dNeUNmVnlrcDE0bzZOQUxBdWtab2RtaTV0QzhqaDZFbk9KeGh3WHhhbHJZNlVoZkFlT0prS3VFTUxSSkhPUkhBWjl4R3V2bDh0UVpXR1RicDNqUm95TEIwUl9sRVRRWlZHRGNMZFFpLUN3aVFEdlhLenhmY3J0SjQ0aFZR?oc=5",
       "publisher": "Small Business Trends",
       "publishedAt": "2026-12-03T14:39:00+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "New Releases from Velotic Make SCADA Easier to Build, Update, and Manage - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMU5SeEZpWWNLWTRhRFRqZ3JVYzlDTzVwTmhBU1B6WU1yaWxLV1NGZmZIcG5IcGk0Q3J4TlZnTGJZcmdsS3lKOTUyOXUxRE9tTm1yY0xwR0Z0b0NWRVFIaDFRWkVfRzR6UmhMdWJ3bUEzTXQxRmU3d1NWSHB1ZmE3YlF6eWx5ZjV2cUstNERDZDRMdnVHaE5zT04xN0d0eHNIMUJlNVpkLXpxQTNBYTJEUE0zM0R3VmViRU1kUk9HcTdZVVFmT3c?oc=5",
+      "publisher": "Business Wire",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -417,12 +401,12 @@
       "region": "KO"
     },
     {
-      "title": "How Freightmate’s $50 savings could lift profit for some small forwarders - MarketScale",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa2JhLUlnbjVsTXlNemxyXzcyd19OOHJZak80VWpQMU4waTZydVAzb0VHczRqanJxYUZ1YUVnMDdyUjBKUk54eXRKVEI1NGsyN2pCVTQwVUMwUlpZb05YaW9uWjNIWFZoTW10eElRYndVMHZSaEZ5MXNhZW9vZGc2MzhITDZCLVZVaXkzZERVY2JNQTZBNGZsU294MWZYUzBrX0o5bmR2dVUwdnVKcUtYUU1iXzB4MDJha2RBNWZHdUtvWGdaR3ZkYldiN2hBZw?oc=5",
-      "publisher": "MarketScale",
-      "publishedAt": "2026-12-03T02:55:04+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
+      "title": "치매로 병의원·약국 찾은 고령자 104만명…약국도 지원 손길 - 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaM1ZwNGR3a0trdUN6MzEzNEhuTmtWZ2UyR2N6WmhOSFlpN005UG4xX0RKajEwU1kwRnkzTjFjbl95dnh0VG5Xa0tNSVkzc2t0Vnppb1NwVTRtZzZvbWljMEdxeC03UkU4M0c5NQ?oc=5",
+      "publisher": "약사공론",
+      "publishedAt": "2026-12-03T03:00:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
     },
     {
       "title": "내년 태어나는 아기에 월 20만 아동수당, 1000만원 아이맞이지원금 준다 - 중앙일보",
@@ -433,28 +417,12 @@
       "region": "KO"
     },
     {
-      "title": "내년 고령자 비수도권 이주 땐 양도세 50% 감면 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tanQwRk1OeWRvd0pBVnRUcTFvT2VaZ0RtWXBWNDFlSmVwdklwR1g1Wl9nQVdnOUVPRzJrRXZnVUxpNjNnM1pZV2c3eEVxTDZMSkI4ZGgtUS1OckF6cTFoWkRLWUhxZw?oc=5",
-      "publisher": "KBS 뉴스",
-      "publishedAt": "2026-12-03T00:31:00+00:00",
+      "title": "광진시니어클럽, 2026년 노인일자리사업 종결평가회 개최 - 디지털광진",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5RaWl5blJETXFMeENsdmJjY3g1UEZjaHRFWkp3WUVuZFMwTXFLZ0djOFdpSXlPV0g5VzlNUXV3cmdHWFE?oc=5",
+      "publisher": "디지털광진",
+      "publishedAt": "2026-12-02T23:57:00+00:00",
       "category": "시니어·복지",
       "region": "KO"
-    },
-    {
-      "title": "Tech Freightmate puts freight forwarding on autopilot with new AI-native platform - The Loadstar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnFiajBaa3JXQUo3OGlBODNyWmoxNUM5RFI0SEJtQ1NkLUhXYmVndDU1a1l2QV9wdVBBSDRIQklsLVdEdVJnUVVSbEZBVUQ3YjAyUlp6RTUwNVh4QXRWWFJYX3hLWjZlbnFsUjBnanJMNkZ0N2s5STFBUEttZ3RZdXN5ZUlPV1FWT1A2aTk2WktVdU92UkJmZVNEVi03THNNOW5n?oc=5",
-      "publisher": "The Loadstar",
-      "publishedAt": "2026-12-03T00:05:23+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "Top 10 Gmail alternatives: Key features and pricing - Hostinger",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CZXp3T1ROOHBpeHlCVWFVX0tESUFqcGlycVB6NUVaTnZsLUhuYVlJLUI1YUJDakFycnpycmFONVRqOFJuV2RjcVNJeGJQamEtV0JTSHN6T0R5TWVtR0pqN0xjalp4S0dnSkE?oc=5",
-      "publisher": "Hostinger",
-      "publishedAt": "2026-12-02T23:45:10+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
     },
     {
       "title": "내년 1월생부터 아동수당 월 20만원…첫째 낳으면 현금 1000만 원 - 부산일보",
@@ -465,12 +433,12 @@
       "region": "KO"
     },
     {
-      "title": "안성시, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 3,550명 모집 - 시사안성",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aNy1sbzRSaEQwcG1VSW5uQkxPSEh3YWU0WUlCeWNUdlZkTTIyM2ZsOHNHZTJIZkdKQnV6SlZJSDI4d1RETFhsejB4VWgxaWZrSHFELWN4bkloUks0LW9YQnJMTEFleHJ5VmxDTA?oc=5",
-      "publisher": "시사안성",
-      "publishedAt": "2026-12-02T21:47:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
+      "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
     },
     {
       "title": "PTC adds AI capabilities to ServiceMax and Servigistics - Engineering.com",
@@ -529,6 +497,22 @@
       "region": "EN"
     },
     {
+      "title": "Persefoni vs Watershed (2026): Carbon Software Compared - ESG News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2ZWZrd0VBMGVMRHVkYUFaeWFmMi1FTGJQeEkwTjNBOTdNUnBJZ1RzZV9mZmNTZ2NBY0NuRGpRNlk0WWpRZ0hVX015bnppdlBfa1NHRTZ3?oc=5",
+      "publisher": "ESG News",
+      "publishedAt": "2026-12-01T18:49:02+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "The Rise Of The Webless Buyer - Demand Gen Report",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXVMYzBVQ1RNa2M2bE9RMmpLeloxNTRBbDBvTExPckFMaDk1R29xN0lnYVBjZzc3TnNmT013cFlqcENTZ1VjVTByMUtTSEwtSTViVmtFSFh4bmhrc004RHBRWEdrRHBLWDJCMm9XMFJQWDlUT0dtMVFOZ0JjY3dwTld1aEJ2bXEwWUJuSA?oc=5",
+      "publisher": "Demand Gen Report",
+      "publishedAt": "2026-12-01T12:04:40+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
       "title": "[논설위원의 단도직입]“부자증세 마중물 삼아 보편증세·보편복지 지향해야 양극화 벗어나” - 경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zb2kzX0otbTBfUXljdFlXYURsZUlxREdCZk16VkRMLTlDZDh6RFFydHJzSDF1ejVvZ2hSX0JJN2JxbXg3RjVCSmstbkZ1bkt1WUtfSlFhd3I1Z9IBX0FVX3lxTFBCTE0yWTFZaGNGNVM5aDEzZEdUU3dIOE5DdTJQYzZyWFRwOVN2OVQ5YWhLODI0ZXVSLUFLck11cGhWR1hWbGx6ZzdkZ0hweXhOWEdZbVktMGlOaG5PelFz?oc=5",
       "publisher": "경향신문",
@@ -558,14 +542,6 @@
       "publisher": "연합뉴스",
       "publishedAt": "2026-12-01T03:00:53+00:00",
       "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "[심층분석] 하나은행, 지드래곤 참여 ‘나라사랑카드’ 출시…군 장병 금융시장, 브랜드 경쟁에서 생활금융 플랫폼 경쟁으로 - 뉴스밸류",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOZ1ZMajhFVVp5N1BDVjVnOWhYeVhZT0xJTjJZZWc4OWUtSERiN1YzWHV5ZHdEV3ZnU2dTVzdPcUhnSU11ZFUtWjYzR1RJZVlQams3NlRFdjFtXzQwVV9kbEdmajdPWW5UNkE?oc=5",
-      "publisher": "뉴스밸류",
-      "publishedAt": "2026-12-01T02:10:00+00:00",
-      "category": "생활 정보",
       "region": "KO"
     },
     {
@@ -601,7 +577,7 @@
       "region": "KO"
     },
     {
-      "title": "우리 집도 주거급여 받을 수 있을까요? - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "title": "월세부터 집수리까지, 2027년 주거급여 혜택을 확인해보세요! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wSF9JbC1SYWZZeFhQRWJ0U1gwdWV4aEZmOVNuSEVHSEJsd1k3TFZFZXhvS2k3aDlCclhYeTV6SmVjMExXeTdLRHI5bjlkUTBaejZTOHdEa2s3NlBJZWdJN3BLZm8tSDN1bFFNbDhn?oc=5",
       "publisher": "대한민국 정책브리핑",
       "publishedAt": "2026-11-30T01:39:20+00:00",
