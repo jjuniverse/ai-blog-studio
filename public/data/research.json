@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T01:18:18.907095+00:00",
+  "updatedAt": "2026-12-06T01:17:03.724777+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-11-27": 3,
     "2026-11-28": 3,
     "2026-11-29": 3,
     "2026-11-30": 3,
@@ -11,10 +10,177 @@
     "2026-12-02": 3,
     "2026-12-03": 3,
     "2026-12-04": 3,
-    "2026-12-05": 3
+    "2026-12-05": 3,
+    "2026-12-06": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "8704676a636bb7",
+      "title": "연구자 AI 활용률 84%...환각·오류 우려 64%, 출처 검증 시급",
+      "category": "IT·AI",
+      "region": "KO",
+      "researchedAt": "2026-12-06T01:17:01.016680+00:00",
+      "topic": "연구자 AI 활용률 및 우려 사항",
+      "summary": "연구자들의 AI 활용률이 84%에 달하지만, 64%는 환각과 오류에 대한 우려를 표하며 출처 검증의 중요성을 강조하고 있습니다. ([gttkorea.com](https://www.gttkorea.com/news/articleView.html?idxno=27903&utm_source=openai))",
+      "keyFacts": [
+        "연구자들의 AI 활용률은 84%에 이른다.",
+        "64%의 연구자들이 AI의 환각과 오류에 대한 우려를 표명한다.",
+        "출처 검증의 중요성이 강조되고 있다."
+      ],
+      "openQuestions": [
+        "AI 활용에 대한 연구자들의 신뢰를 높이기 위한 방안은 무엇인가?",
+        "출처 검증을 위한 효과적인 방법은 무엇인가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.gttkorea.com/news/articleView.html?idxno=27903&utm_source=openai",
+          "title": "연구자 AI 활용률 84%...환각·오류 우려 64%, 출처 검증 시급"
+        },
+        {
+          "url": "https://www.gttkorea.com/news/articleList.html?sc_area=A&sc_word=%EC%9C%88%EB%8F%84%EC%9A%B010&view_type=sm&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.gttkorea.com/news/articleList.html?sc_area=A&sc_word=%EC%84%80%EB%8F%84AI&view_type=sm&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.gttkorea.com/news/articleList.html?sc_area=A&sc_word=AI%EB%AA%A8%EC%9D%98%ED%95%B4%ED%82%B9&view_type=sm&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.gttkorea.com/news/articleView.html?idxno=27878&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.gttkorea.com/news/articleView.html?idxno=27084&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.gttkorea.com/news/articleView.html?idxno=26813&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.gttkorea.com/news/articleList.html?sc_area=A&sc_word=%EC%97%A3%EC%A7%80AI&view_type=sm&utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 1,
+      "status": "insufficient_evidence"
+    },
+    {
+      "candidateId": "feb9a5783f8230",
+      "title": "서울 25개구 내년 예산안 강서구 1.5조 최대…복지에 공통 방점",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-06T01:16:58.100143+00:00",
+      "topic": "서울 25개구 내년 예산안 강서구 1.5조 최대…복지에 공통 방점",
+      "summary": "서울 25개 자치구의 내년도 예산안이 발표되었으며, 강서구가 1조5천791억원으로 가장 큰 규모를 보였다. 전체적으로 복지·돌봄과 민생 지원에 예산을 집중하는 추세가 나타났다. ([yna.co.kr](https://www.yna.co.kr/view/AKR20261204142600004?section=society%2Fall&utm_source=openai))",
+      "keyFacts": [
+        "강서구의 내년도 예산안은 1조5천791억원으로 가장 큰 규모를 보였다.",
+        "전체 예산의 약 69%인 1조830억원이 복지·건강 분야에 배정되었다.",
+        "강서구는 혼인지원금, 아이맞이지원금, 가정보육가산금 등에 총 112억원을 배정하였다."
+      ],
+      "openQuestions": [
+        "각 자치구별 예산안의 세부 항목별 배분 내역은 어떻게 되는가?",
+        "복지·돌봄 분야 예산 증가의 주요 원인은 무엇인가?",
+        "불필요한 지출 구조조정의 구체적인 내용은 무엇인가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261204142600004?section=society%2Fall&utm_source=openai",
+          "title": "서울 25개구 내년 예산안 강서구 1.5조 최대…복지에 공통 방점 | 연합뉴스"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261118015300004?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20251124086400004?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261202139800004?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20251030035500004?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/amp/view/AKR20261029051351004?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/amp/view/AKR20261029077600004?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/amp/view/AKR20251030035500004?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 1,
+      "status": "insufficient_evidence"
+    },
+    {
+      "candidateId": "71314db3de1d51",
+      "title": "무명전설2 방청 모집 신청 방법…첫 방송?",
+      "category": "K-pop",
+      "region": "KO",
+      "researchedAt": "2026-12-06T01:16:54.440645+00:00",
+      "topic": "무명전설2 방청 모집 신청 방법",
+      "summary": "MBN의 남성 트로트 오디션 프로그램 '무명전설2'가 12월 21일과 22일 인천에서 녹화를 진행하며, 방청객을 모집합니다. 신청은 공식 인스타그램의 구글폼을 통해 가능하며, 신청 마감일은 12월 15일입니다. 당첨자는 12월 17일부터 개별 연락을 받게 됩니다. 첫 방송은 2027년에 예정되어 있으나, 정확한 날짜와 시간은 아직 공개되지 않았습니다. ([kpab.net](https://www.kpab.net/news/articleView.html?idxno=2039&utm_source=openai))",
+      "keyFacts": [
+        "녹화 일정: 12월 21일과 22일 인천에서 진행",
+        "신청 마감일: 12월 15일",
+        "당첨자 발표: 12월 17일부터 개별 연락",
+        "첫 방송 예정일: 2027년, 정확한 날짜와 시간 미공개"
+      ],
+      "openQuestions": [
+        "첫 방송의 정확한 날짜와 시간은 언제인가요?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.kpab.net/news/articleView.html?idxno=2039&utm_source=openai",
+          "title": "‘무명전설2’ 방청객 모집…12월 21~22일 인천서 녹화 - 한국가요예술방송원"
+        },
+        {
+          "url": "https://img.bntnews.co.kr/article/view/bnt202612050139?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.bntnews.co.kr/article/list/%21%EC%86%8C%EB%B9%84%EB%AC%B8%ED%99%94?page=3&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.bntnews.co.kr/TV/article/view/bnt202607310062?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16294350&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://trothub.co.kr/%EB%AC%B4%EB%AA%85%EC%A0%84%EC%84%A42/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.mbn.co.kr/pages/customer/customerBoardView_kellip.php?article_seq_no=50142&bbs_id=1000006&page=1&searchKey=title&searchWord=&topic_seq_no=&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.mbn.co.kr/pages/customer/customerBoardView_kellip.php?article_seq_no=50159&bbs_id=1000006&page=1&searchKey=title&searchWord=&topic_seq_no=&utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 14,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "e5dfaf9ed22167",
       "title": "장민호, 대구 콘서트 티켓 예매 오늘(3일) 시작... 가격·일정은?",
@@ -978,138 +1144,6 @@
       "sources": [],
       "distinctSourceDomains": 0,
       "status": "insufficient_evidence"
-    },
-    {
-      "candidateId": "96d1b222e00cb8",
-      "title": "Tau Explains Its Workflow for Candidates Comparing the Best AI for Job Applications",
-      "category": "AI·생산성",
-      "region": "EN",
-      "researchedAt": "2026-11-28T01:18:50.167358+00:00",
-      "topic": "Tau의 AI 기반 구직 지원 워크플로우",
-      "summary": "Tau는 구직자가 LinkedIn의 'Easy Apply' 기능을 통해 효율적으로 지원할 수 있도록 돕는 AI 기반 에이전트입니다. 이 서비스는 사용자의 이력서나 LinkedIn 프로필을 분석하여 적합한 채용 공고를 찾아내고, 각 지원서를 개인의 LinkedIn 계정을 통해 제출합니다. 사용자는 각 지원을 승인하거나 자동화 기능을 활성화하여 일괄적으로 처리할 수 있습니다. ([get-tau.com](https://get-tau.com/?utm_source=openai))",
-      "keyFacts": [
-        "Tau는 사용자의 이력서나 LinkedIn 프로필을 기반으로 적합한 'Easy Apply' 채용 공고를 찾아냅니다.",
-        "각 지원서는 사용자의 LinkedIn 계정을 통해 제출되며, 사용자는 각 지원을 승인하거나 자동화 기능을 활성화하여 일괄 처리할 수 있습니다.",
-        "Tau는 하루 최대 15개의 지원서를 처리할 수 있으며, Starter, Pro, Max의 세 가지 요금제가 있습니다.",
-        "Pro 및 Max 요금제에서는 이력서를 각 채용 공고에 맞게 자동으로 조정하고, 채용 담당자에게 메시지를 작성하는 기능이 제공됩니다.",
-        "Tau는 LinkedIn의 정책에 따라 자동화된 활동이 제한될 수 있으므로, 하루 최대 15개의 지원서로 제한하여 계정의 위험을 최소화합니다."
-      ],
-      "openQuestions": [
-        "Tau의 자동화 기능이 LinkedIn 계정의 제한을 초래할 수 있는 위험을 최소화하기 위해 하루 최대 15개의 지원서로 제한하고 있습니다. ([get-tau.com](https://get-tau.com/?utm_source=openai))",
-        "Tau는 사용자의 이력서나 LinkedIn 프로필을 기반으로 적합한 'Easy Apply' 채용 공고를 찾아냅니다. ([get-tau.com](https://get-tau.com/?utm_source=openai))",
-        "각 지원서는 사용자의 LinkedIn 계정을 통해 제출되며, 사용자는 각 지원을 승인하거나 자동화 기능을 활성화하여 일괄 처리할 수 있습니다. ([get-tau.com](https://get-tau.com/?utm_source=openai))",
-        "Tau는 하루 최대 15개의 지원서를 처리할 수 있으며, Starter, Pro, Max의 세 가지 요금제가 있습니다. ([get-tau.com](https://get-tau.com/?utm_source=openai))",
-        "Pro 및 Max 요금제에서는 이력서를 각 채용 공고에 맞게 자동으로 조정하고, 채용 담당자에게 메시지를 작성하는 기능이 제공됩니다. ([get-tau.com](https://get-tau.com/?utm_source=openai))"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://get-tau.com/blog/do-ai-job-appliers-work?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://get-tau.com/blog/ai-job-search-agent-era-4f9de2c1?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://get-tau.com/?utm_source=openai",
-          "title": "Tau - your AI agent gets you hired"
-        },
-        {
-          "url": "https://get-tau.com/blog/best-ai-to-apply-for-jobs-automatically?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://get-tau.com/blog/ai-job-application-tools?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://get-tau.com/blog/job-search-automation-era-b24230d0?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://get-tau.com/blog/how-to-run-a-targeted-job-search?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://get-tau.com/blog/career-agents-job-search?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 3,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "3f1538d9a6874b",
-      "title": "[공식] '韓 스타쉽-日 아뮤즈 합작' 아이돌 컴백..AEN, 내년 1월 13일 첫 싱글",
-      "category": "K-pop",
-      "region": "KO",
-      "researchedAt": "2026-11-28T01:18:44.232495+00:00",
-      "status": "research_failed",
-      "keyFacts": [],
-      "openQuestions": [
-        "조사 API 오류로 근거를 수집하지 못했어."
-      ],
-      "sources": [],
-      "summary": ""
-    },
-    {
-      "candidateId": "4362323af55f77",
-      "title": "노인일자리 118만 개 역대 최대…참여자 모집 27일 시작",
-      "category": "시니어·복지",
-      "region": "KO",
-      "researchedAt": "2026-11-28T01:18:39.815197+00:00",
-      "topic": "2027년 노인일자리 참여자 모집",
-      "summary": "보건복지부는 2027년 노인일자리 및 사회활동 지원사업 참여자를 11월 27일부터 12월 24일까지 모집합니다. 내년에는 역대 최대 규모인 118만 개의 노인일자리를 제공할 예정입니다. 모집 대상은 노인공익활동사업, 노인역량활용사업, 공동체사업단 등이며, 신청 자격은 사업 유형별로 60세 또는 65세 이상입니다. 신청은 주소지 시·군·구 행정복지센터, 시니어클럽, 노인복지관, 대한노인회 등을 방문하거나 온라인 '노인일자리 여기' 홈페이지를 통해 가능합니다. 참여자 선정은 소득 수준, 활동 역량, 경력 등을 고려하여 점수가 높은 순으로 이루어집니다. ([m.korea.kr](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790949&utm_source=openai))",
-      "keyFacts": [
-        "2027년 노인일자리 118만 개 제공 예정",
-        "모집 기간: 11월 27일 ~ 12월 24일",
-        "신청 자격: 사업 유형별로 60세 또는 65세 이상",
-        "신청 방법: 방문 또는 온라인 신청",
-        "참여자 선정 기준: 소득 수준, 활동 역량, 경력 등"
-      ],
-      "openQuestions": [
-        "신청자 선정 과정에서의 구체적인 평가 기준은 무엇인가요?",
-        "각 사업 유형별로 제공되는 일자리의 상세 내용은 무엇인가요?",
-        "온라인 신청 시 필요한 절차나 주의사항은 무엇인가요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.viva100.com/article/20261126500955?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.etnews.com/20261126000318?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3068213&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.rehabnews.net/news/articleView.html?idxno=32360&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261126033200530?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.etoday.co.kr/news/view/2653272?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.news1.kr/economy/trend/6366611?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.bokjitoday.com/news/articleView.html?idxno=20172&utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 12,
-      "status": "needs_human_review"
     }
   ]
 }
