@@ -1,22 +1,34 @@
 {
-  "generatedAt": "2026-12-06T00:45:43.932438+00:00",
+  "generatedAt": "2026-12-06T06:32:57.321964+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-06T00:45:43.932438+00:00"
+      "lastSuccessAt": "2026-12-06T06:32:57.321964+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-06T00:45:43.932438+00:00"
+      "lastSuccessAt": "2026-12-06T06:32:57.321964+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "주민등록증 분실신고 철회 방법｜카드 찾았을 때 재발급 취소와 차이",
+      "url": "https://blog.naver.com/todaypickkr/224505958607?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-06T04:17:41+00:00"
+    },
+    {
+      "channel": "naver",
+      "title": "카톡 단톡방 조용히 나가기｜옵션이 안 보일 때 먼저 확인할 것",
+      "url": "https://blog.naver.com/todaypickkr/224505957609?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-06T04:16:33+00:00"
+    },
     {
       "channel": "naver",
       "title": "도시가스 가스앱 등록 방법｜고객번호 확인부터 자동이체·캐시까지",
@@ -306,16 +318,16 @@
       "publishedAt": "2026-11-20T03:02:39+00:00"
     },
     {
-      "channel": "naver",
-      "title": "한파 대비 난방비 절약 4종 — 문풍지 5,350원부터 방한 커튼까지 실제 가격 비교",
-      "url": "https://blog.naver.com/todaypickkr/224484403646?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-20T00:57:23+00:00"
+      "channel": "tistory",
+      "title": "아이폰 iCloud 사진 용량 비우기, 원본 잃지 않고 정리하는 순서",
+      "url": "https://blog83848.tistory.com/85",
+      "publishedAt": "2026-12-06T01:49:24+00:00"
     },
     {
-      "channel": "naver",
-      "title": "2027 수능 등급컷·가채점 확인법과 수험표 할인 총정리 — 12월 11일 성적 통지 전에 챙길 것",
-      "url": "https://blog.naver.com/todaypickkr/224484327226?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-19T23:46:50+00:00"
+      "channel": "tistory",
+      "title": "택배 송장 지우개 추천｜송장 그냥 버리면 위험한 이유와 종류별 비교",
+      "url": "https://blog83848.tistory.com/84",
+      "publishedAt": "2026-12-06T01:33:53+00:00"
     },
     {
       "channel": "tistory",
@@ -364,18 +376,6 @@
       "title": "아이폰 윈도우 연결 DCIM 비어있을 때 — 사진 안 보이는 6가지 원인과 해결",
       "url": "https://blog83848.tistory.com/76",
       "publishedAt": "2026-12-01T14:00:09+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "아이폰 통화녹음 상대방 알림 끄기, 통신사별 대안 비교",
-      "url": "https://blog83848.tistory.com/75",
-      "publishedAt": "2026-12-01T00:11:46+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "디지몬 어드벤처 전시회 예매 얼리버드 17,600원 — 12월 7일 한정 특전 티켓까지",
-      "url": "https://blog83848.tistory.com/74",
-      "publishedAt": "2026-11-30T14:58:16+00:00"
     }
   ]
 }
