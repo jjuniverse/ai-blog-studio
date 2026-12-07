@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T01:17:03.724777+00:00",
+  "updatedAt": "2026-12-07T01:19:28.470647+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-11-28": 3,
     "2026-11-29": 3,
     "2026-11-30": 3,
     "2026-12-01": 3,
@@ -11,10 +10,146 @@
     "2026-12-03": 3,
     "2026-12-04": 3,
     "2026-12-05": 3,
-    "2026-12-06": 3
+    "2026-12-06": 3,
+    "2026-12-07": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "d8d94ff707325b",
+      "title": "‘무빙’ 시즌2, 대본 리딩 영상 먼저 공개했다…2027년 예고, 날짜는 아직",
+      "category": "연예",
+      "region": "KO",
+      "researchedAt": "2026-12-07T01:19:25.728171+00:00",
+      "topic": "무빙 시즌2 대본 리딩 영상 공개 및 공개 일정",
+      "summary": "디즈니+ 오리지널 드라마 '무빙' 시즌2의 대본 리딩 영상이 2026년 5월 17일 공식 채널을 통해 공개되었으며, 공개 연도는 2027년으로 예정되어 있으나 구체적인 날짜는 아직 발표되지 않았습니다.",
+      "keyFacts": [
+        "2026년 5월 17일 디즈니+ 공식 채널을 통해 시즌2 대본 리딩 영상 공개",
+        "공개 연도는 2027년으로 예정, 구체적인 날짜는 미정",
+        "2026년 11월 18일 디즈니+ 미디어데이에서 시즌2 공개 연도 발표",
+        "류승룡 배우는 시즌2 촬영이 내년 4월까지 진행될 예정이며, 내후년 공개될 것으로 예상",
+        "시즌2 출연진으로 류승룡, 고윤정, 류혜영 등이 합류 예정"
+      ],
+      "openQuestions": [
+        "시즌2의 정확한 공개 날짜는 언제일까?",
+        "시즌2의 전체 출연진은 누구인가?",
+        "시즌2의 제작진은 누구인가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://m.wikitree.co.kr/articles/1180810?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://ui-tricks.netlify.app/daumSearch/search?DA=DCC&nzq=2026%EB%85%84+12%EC%9B%94+7%EC%9D%BC+%EC%BC%80%EC%9D%B4%EB%B8%94+%EB%93%9C%EB%9D%BC%EB%A7%88+%ED%8E%B8%EC%84%B1%ED%91%9C&q=2027+%EB%93%9C%EB%9D%BC%EB%A7%88+%EB%AA%A9%EB%A1%9D&w=tot&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.fomos.kr/broadcast/article_view?bbs_id=3&indexno=2019651&lurl=%2Fbroadcast%2Farticle_list%3Fbbs_id%3D3%26fkey%3Dtitle%252Ccontents%252Cnick_name%26from_mobile%3D1%26fword%3D%26page%3D705&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://fr103.h-vspo.com/board_free/view/33247/offset/780/limit/20.cat?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://h-vspo.com/board_free/view/33247/offset/660/limit/20.cat?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://fr103.h-vspo.com/board_free/view/33247/offset/800/limit/20.cat?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://h-vspo.com/board_free/view/33247/offset/1080/limit/20.cat?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://entertainment.theplace.io.kr/moving-season2-release-schedule-filming/?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 10,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "709753d9ee0481",
+      "title": "안동시지역사회보장협의체, 경북 고독사․사회적 고립 예방 우수사례 공모전 ‘최우수상’ 수상",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-07T01:19:22.910156+00:00",
+      "topic": "안동시지역사회보장협의체, 경북 고독사․사회적 고립 예방 우수사례 공모전 ‘최우수상’ 수상",
+      "summary": "안동시지역사회보장협의체가 경상북도에서 주최한 고독사 및 사회적 고립 예방 우수사례 공모전에서 최우수상을 수상했습니다. 이 공모전은 지역사회 복지 향상을 위한 우수 사례를 발굴하고 공유하기 위해 개최되었습니다. 안동시지역사회보장협의체는 지역 주민들의 고독사 및 사회적 고립 문제를 예방하기 위한 다양한 프로그램과 활동을 통해 높은 평가를 받았습니다.",
+      "keyFacts": [
+        "안동시지역사회보장협의체, 경상북도 고독사 및 사회적 고립 예방 우수사례 공모전 최우수상 수상",
+        "공모전 목적: 지역사회 복지 향상을 위한 우수 사례 발굴 및 공유",
+        "안동시지역사회보장협의체, 지역 주민들의 고독사 및 사회적 고립 문제 예방을 위한 다양한 프로그램과 활동 수행"
+      ],
+      "openQuestions": [
+        "안동시지역사회보장협의체가 수행한 구체적인 프로그램과 활동은 무엇인가요?",
+        "공모전에서 최우수상을 수상한 다른 사례들은 어떤 것들이 있었나요?"
+      ],
+      "officialSourceSuggested": false,
+      "sources": [],
+      "distinctSourceDomains": 0,
+      "status": "insufficient_evidence"
+    },
+    {
+      "candidateId": "180dd9cd6e5d2e",
+      "title": "인터넷 이전설치 불가 시 위약금은? 기가요 등 통신 판매업계의 안내 과제",
+      "category": "생활 정보",
+      "region": "KO",
+      "researchedAt": "2026-12-07T01:19:18.877853+00:00",
+      "topic": "인터넷 이전설치 불가 시 위약금 관련 통신사 안내",
+      "summary": "이전설치가 불가능한 경우, 통신사들은 위약금 면제 또는 감면을 제공할 수 있습니다. 예를 들어, 건물주 반대로 서비스 제공이 불가할 경우 50%의 위약금을 감면하는 약관을 가진 통신사도 있습니다. ([kmcc.go.kr](https://www.kmcc.go.kr/download.do?fileSeq=61186&utm_source=openai#page=60)) 또한, 해외 이주나 장기 유학 등의 사유로 서비스 제공이 불가능한 경우에도 위약금 면제 대상이 될 수 있습니다. ([kmcc.go.kr](https://www.kmcc.go.kr/download.do?fileSeq=48425&utm_source=openai#page=65)) 그러나 이러한 면제나 감면은 통신사의 약관과 개별 상황에 따라 다를 수 있으므로, 정확한 정보는 해당 통신사와 직접 확인하는 것이 중요합니다.",
+      "keyFacts": [
+        "건물주 반대로 서비스 제공이 불가할 경우 50%의 위약금을 감면하는 약관을 가진 통신사도 있음.",
+        "해외 이주나 장기 유학 등의 사유로 서비스 제공이 불가능한 경우 위약금 면제 대상이 될 수 있음.",
+        "위약금 면제나 감면은 통신사의 약관과 개별 상황에 따라 다를 수 있음."
+      ],
+      "openQuestions": [
+        "각 통신사의 위약금 면제 및 감면 정책은 어떻게 다를까?",
+        "이전설치 불가 시 위약금 면제나 감면을 받기 위한 절차는 무엇인가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.eanews.kr/news/1068418?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.kdnp.org/news/890160?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.consumuch.com/news/articleView.html?idxno=71945&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.consumuch.com/news/articleView.html?idxno=77530&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.consumuch.com/news/articleView.html?idxno=70230&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://albup.co.kr/lawyers/son-su-hyeok/articles/554/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://internettermsguide.com/faq/relocation-fee/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://internettermsguide.com/case/moving-lower-speed/?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 8,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "8704676a636bb7",
       "title": "연구자 AI 활용률 84%...환각·오류 우려 64%, 출처 검증 시급",
@@ -1069,81 +1204,6 @@
       ],
       "sources": [],
       "summary": ""
-    },
-    {
-      "candidateId": "a15e1634398881",
-      "title": "I’ve worn smart glasses for over 5 years — here’s the best AR and AI glasses in 2026",
-      "category": "AI·생산성",
-      "region": "EN",
-      "researchedAt": "2026-11-29T01:18:23.406188+00:00",
-      "topic": "2026년 최고의 AR 및 AI 스마트 안경",
-      "summary": "2026년 최고의 AR 및 AI 스마트 안경으로는 Ray-Ban Meta (3세대), Meta Ray-Ban Display, Viture Beast XR 등이 있습니다. Ray-Ban Meta (3세대)는 카메라와 Meta AI를 탑재하여 일상적인 안경처럼 보이며, 최대 9시간의 배터리 수명을 제공합니다. Meta Ray-Ban Display는 렌즈에 화면을 표시하여 증강 현실 경험을 제공합니다. Viture Beast XR은 휴대용 모니터로 활용할 수 있는 AR 안경입니다.",
-      "keyFacts": [
-        "Ray-Ban Meta (3세대): 카메라와 Meta AI 탑재, 최대 9시간 배터리 수명",
-        "Meta Ray-Ban Display: 렌즈에 화면 표시, 증강 현실 경험 제공",
-        "Viture Beast XR: 휴대용 모니터로 활용 가능한 AR 안경"
-      ],
-      "openQuestions": [
-        "각 모델의 가격은 얼마인가요?",
-        "이러한 스마트 안경의 개인정보 보호 문제는 어떻게 해결되고 있나요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.tomsguide.com/computing/vr-ar/best-smart-glasses?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.tomsguide.com/computing/smart-glasses/the-best-smart-glasses-of-ces-2026-so-far?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.arcompare.com/best/best-smart-glasses-2026/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-smart-glasses/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.androidcentral.com/best-smart-glasses?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://digitaltatva.com/best-ai-smart-glasses/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://knowledgelib.io/consumer-electronics/gaming/ar-smart-glasses/2026?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://vr.org/best-smart-glasses?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 11,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "be0ac8c1c39983",
-      "title": "이찬원, 겨울 감성 담은 미소…일요일 아침 미스터리 여행 안내",
-      "category": "연예",
-      "region": "KO",
-      "researchedAt": "2026-11-29T01:18:21.095632+00:00",
-      "topic": "이찬원, 겨울 감성 담은 미소…일요일 아침 미스터리 여행 안내",
-      "summary": "이찬원은 겨울 감성을 담은 미소로 일요일 아침 미스터리 여행을 안내하며, 제민일보에서 해당 소식을 전했습니다.",
-      "keyFacts": [
-        "이찬원은 겨울 감성을 담은 미소로 일요일 아침 미스터리 여행을 안내했습니다."
-      ],
-      "openQuestions": [
-        "이찬원이 안내한 미스터리 여행의 구체적인 내용은 무엇인가요?",
-        "제민일보에서 해당 소식을 전한 날짜는 언제인가요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [],
-      "distinctSourceDomains": 0,
-      "status": "insufficient_evidence"
     }
   ]
 }
