@@ -1,22 +1,34 @@
 {
-  "generatedAt": "2026-12-07T06:46:23.219891+00:00",
+  "generatedAt": "2026-12-07T12:31:19.174250+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-07T06:46:23.219891+00:00"
+      "lastSuccessAt": "2026-12-07T12:31:19.174250+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-07T06:46:23.219891+00:00"
+      "lastSuccessAt": "2026-12-07T12:31:19.174250+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "아이폰 iCloud 사진 용량 비우기｜원본 잃지 않고 정리하는 순서",
+      "url": "https://blog.naver.com/todaypickkr/224507410933?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-07T07:51:11+00:00"
+    },
+    {
+      "channel": "naver",
+      "title": "중고폰 직거래 전 IMEI 조회하는 법｜송금 전 분실·도난 확인",
+      "url": "https://blog.naver.com/todaypickkr/224507409679?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-07T07:50:15+00:00"
+    },
     {
       "channel": "naver",
       "title": "주민등록증 분실신고 철회 방법｜카드 찾았을 때 재발급 취소와 차이",
@@ -306,16 +318,10 @@
       "publishedAt": "2026-11-21T04:48:11+00:00"
     },
     {
-      "channel": "naver",
-      "title": "구글 제미나이 '태스크' 한국 무료 출시 & 제미나이 4 네온 총정리",
-      "url": "https://blog.naver.com/todaypickkr/224485901200?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-21T04:09:07+00:00"
-    },
-    {
-      "channel": "naver",
-      "title": "2026 난방비 지원금 총정리 — 에너지바우처 29만~70만 원, 도시가스·전기요금 감면까지",
-      "url": "https://blog.naver.com/todaypickkr/224484570663?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-20T03:02:39+00:00"
+      "channel": "tistory",
+      "title": "피부묘기증 원인·증상부터 약국 항히스타민제·피부과 치료·생활 관리까지",
+      "url": "https://blog83848.tistory.com/87",
+      "publishedAt": "2026-12-07T12:21:34+00:00"
     },
     {
       "channel": "tistory",
@@ -370,12 +376,6 @@
       "title": "에어팟 한쪽 연결 안됨·무음 해결 순서와 1~5·프로 초기화",
       "url": "https://blog83848.tistory.com/78",
       "publishedAt": "2026-12-02T02:01:13+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "복권 당첨금 수령 방법 완벽 정리 — 등수별 농협 지점·동행복권 본사·세금",
-      "url": "https://blog83848.tistory.com/77",
-      "publishedAt": "2026-12-02T00:41:23+00:00"
     }
   ]
 }
