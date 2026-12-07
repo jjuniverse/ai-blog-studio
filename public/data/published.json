@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-06T18:26:09.722657+00:00",
+  "generatedAt": "2026-12-07T00:45:51.911846+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-06T18:26:09.722657+00:00"
+      "lastSuccessAt": "2026-12-07T00:45:51.911846+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-06T18:26:09.722657+00:00"
+      "lastSuccessAt": "2026-12-07T00:45:51.911846+00:00"
     }
   ],
   "posts": [
@@ -319,6 +319,12 @@
     },
     {
       "channel": "tistory",
+      "title": "폰 물 빠졌을 때 소리 안 들릴 때 | 물 빼는 소리 원리와 아이폰·갤럭시 대처 순서",
+      "url": "https://blog83848.tistory.com/86",
+      "publishedAt": "2026-12-07T00:22:51+00:00"
+    },
+    {
+      "channel": "tistory",
       "title": "아이폰 iCloud 사진 용량 비우기, 원본 잃지 않고 정리하는 순서",
       "url": "https://blog83848.tistory.com/85",
       "publishedAt": "2026-12-06T01:49:24+00:00"
@@ -370,12 +376,6 @@
       "title": "복권 당첨금 수령 방법 완벽 정리 — 등수별 농협 지점·동행복권 본사·세금",
       "url": "https://blog83848.tistory.com/77",
       "publishedAt": "2026-12-02T00:41:23+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "아이폰 윈도우 연결 DCIM 비어있을 때 — 사진 안 보이는 6가지 원인과 해결",
-      "url": "https://blog83848.tistory.com/76",
-      "publishedAt": "2026-12-01T14:00:09+00:00"
     }
   ]
 }
