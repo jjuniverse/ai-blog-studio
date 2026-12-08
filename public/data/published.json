@@ -1,22 +1,34 @@
 {
-  "generatedAt": "2026-12-08T00:42:22.761166+00:00",
+  "generatedAt": "2026-12-08T06:34:53.745504+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-08T00:42:22.761166+00:00"
+      "lastSuccessAt": "2026-12-08T06:34:53.745504+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-08T00:42:22.761166+00:00"
+      "lastSuccessAt": "2026-12-08T06:34:53.745504+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "폰 물에 빠졌을 때 소리가 안 들린다면? 아이폰·갤럭시 대처 순서",
+      "url": "https://blog.naver.com/todaypickkr/224508202340?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-08T00:59:53+00:00"
+    },
+    {
+      "channel": "naver",
+      "title": "택배 송장 안 떼질 때｜주소·바코드 가리고 버리는 법",
+      "url": "https://blog.naver.com/todaypickkr/224508200847?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-08T00:58:42+00:00"
+    },
     {
       "channel": "naver",
       "title": "아이폰 iCloud 사진 용량 비우기｜원본 잃지 않고 정리하는 순서",
@@ -306,16 +318,16 @@
       "publishedAt": "2026-11-21T05:48:10+00:00"
     },
     {
-      "channel": "naver",
-      "title": "2027 노인일자리 모집 — 월 최대 77만 원, 유형별 조건과 신청법",
-      "url": "https://blog.naver.com/todaypickkr/224485962570?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-21T05:17:31+00:00"
+      "channel": "tistory",
+      "title": "올바른 자세 — 거북목·허리 통증 줄이는 앉는 자세와 모니터 높이",
+      "url": "https://blog83848.tistory.com/89",
+      "publishedAt": "2026-12-08T03:57:51+00:00"
     },
     {
-      "channel": "naver",
-      "title": "2026 MAMA 오늘(11/21) 2일차 라인업·생중계 시간 총정리 — 빅뱅×둘리 무대와 1일차 수상 결과",
-      "url": "https://blog.naver.com/todaypickkr/224485937690?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-21T04:48:11+00:00"
+      "channel": "tistory",
+      "title": "아침 얼굴 붓기 빼는 법 — 5분 루틴과 전날 저녁 예방 습관",
+      "url": "https://blog83848.tistory.com/88",
+      "publishedAt": "2026-12-08T03:44:14+00:00"
     },
     {
       "channel": "tistory",
@@ -364,18 +376,6 @@
       "title": "주민등록증 분실신고 철회 방법 — 재발급 취소해도 남는 것과 다시 쓰는 법",
       "url": "https://blog83848.tistory.com/80",
       "publishedAt": "2026-12-04T09:44:17+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "아이폰 HEIC 사진 윈도우에서 안 열릴 때 — 무료 해결법 5가지와 일괄 변환",
-      "url": "https://blog83848.tistory.com/79",
-      "publishedAt": "2026-12-03T00:00:26+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "에어팟 한쪽 연결 안됨·무음 해결 순서와 1~5·프로 초기화",
-      "url": "https://blog83848.tistory.com/78",
-      "publishedAt": "2026-12-02T02:01:13+00:00"
     }
   ]
 }
