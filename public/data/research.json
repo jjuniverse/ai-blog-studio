@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T01:19:28.470647+00:00",
+  "updatedAt": "2026-12-08T01:19:26.046013+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-11-29": 3,
     "2026-11-30": 3,
     "2026-12-01": 3,
     "2026-12-02": 3,
@@ -11,10 +10,173 @@
     "2026-12-04": 3,
     "2026-12-05": 3,
     "2026-12-06": 3,
-    "2026-12-07": 3
+    "2026-12-07": 3,
+    "2026-12-08": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "52aba98980aa36",
+      "title": "Here’s The Setlist For BTS’ World Tour Arirang Comeback Concert",
+      "category": "K-pop",
+      "region": "EN",
+      "researchedAt": "2026-12-08T01:19:21.668404+00:00",
+      "topic": "BTS ARIRANG 월드 투어 콘서트 세트리스트",
+      "summary": "BTS의 ARIRANG 월드 투어 콘서트는 총 23곡으로 구성되어 있으며, 세트리스트는 다음과 같습니다:\n\n**Act I**\n\n1. Hooligan\n2. Aliens\n3. Run BTS (리믹스)\n4. they don't know 'bout us\n5. Like Animals (FAKE LOVE로 전환)\n6. FAKE LOVE (리믹스)\n7. SWIM\n8. Merry Go Round\n\n**Act II**\n\n9. 2.0\n10. NORMAL\n11. Not Today (리믹스)\n12. MIC Drop (Steve Aoki 리믹스)\n13. FYA\n14. Fire (FYA와 혼합)\n15. Body to Body\n16. IDOL\n\n**앙코르**\n\n17. Come Over\n18. Butter\n19. Dynamite\n20. (서프라이즈 곡 1)\n21. (서프라이즈 곡 2)\n22. Please\n23. Into the Sun\n\n서프라이즈 곡은 매 공연마다 다르게 선정되며, 팬들에게 특별한 경험을 선사합니다. ([bangtannow.com](https://bangtannow.com/en/bts-arirang-tour-setlist/?utm_source=openai))",
+      "keyFacts": [
+        "서프라이즈 곡은 매 공연마다 다르게 선정됩니다.",
+        "'Come Over'는 ARIRANG 앨범의 보너스 트랙으로, 앙코르에서 공연됩니다.",
+        "'Like Animals'는 'FAKE LOVE'로 전환되어 공연됩니다."
+      ],
+      "openQuestions": [
+        "서프라이즈 곡의 목록은 어디에서 확인할 수 있나요?",
+        "각 공연에서 서프라이즈 곡은 어떻게 선정되나요?"
+      ],
+      "officialSourceSuggested": false,
+      "sources": [
+        {
+          "url": "https://www.ticketmaster.com/bts-tickets/artist/2110227?page=67&tt_scene=anchor_view&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://btsboy.com/bts-arirang-tour-setlist?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.btsboy.com/bts-arirang-tour-setlist?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://loveforbts.com/bts-tour/setlist/?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://bangtannow.com/en/bts-arirang-tour-setlist/?utm_source=openai",
+          "title": "BTS ARIRANG Tour Setlist: fixed songs and surprises per show"
+        },
+        {
+          "url": "https://www.setlist.fm/setlist/bts/2026/gwanghwamun-square-seoul-south-korea-634a2267.html?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.setlist.fm/setlist/bts/2026/goyang-stadium-goyang-si-south-korea-334a80e1.html?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-arirang-comeback-2026-5975911?cid=telegram_cna_social_28112017_cna&utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 9,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "59ca6d21e5f018",
+      "title": "정규 편성 '니돈내산' 예고편 공개…허성태·이준혁·제이블랙 출연",
+      "category": "연예",
+      "region": "KO",
+      "researchedAt": "2026-12-08T01:19:18.651615+00:00",
+      "topic": "정규 편성 '니돈내산' 예고편 공개…허성태·이준혁·제이블랙 출연",
+      "summary": "ENA 예능 프로그램 '니돈내산'이 정규 시즌 첫 방송을 앞두고 예고편과 공식 포스터를 공개했습니다. 예고편에는 배우 허성태, 이준혁, 박준면, 안무가 제이블랙, 조진세, 무속인 윤대만 등이 등장하며, 김숙, 이준, 최미나수가 MC로 참여합니다. 프로그램은 스타들의 실제 소비 내역을 다른 출연자가 재현하는 형식으로, 오는 20일 오후 8시에 첫 방송됩니다.",
+      "keyFacts": [
+        "'니돈내산'은 스타들의 실제 소비 내역을 다른 출연자가 재현하는 예능 프로그램입니다.",
+        "김숙, 이준, 최미나수가 MC로 참여하며, 소비 본체와 아바타로도 활약합니다.",
+        "예고편에는 허성태, 이준혁, 박준면, 제이블랙, 조진세, 윤대만 등이 출연합니다.",
+        "첫 방송은 12월 20일 오후 8시에 ENA에서 진행됩니다."
+      ],
+      "openQuestions": [],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.slist.kr/news/articleView.html?idxno=787968&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.slist.kr/news/articleList.html?box_idxno=&page=36193&sc_is_image=Y&total=723855&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.slist.kr/news/articleList.html?box_idxno=&page=10&sc_section_code=S1N8&total=724489&view_type=sm&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612080056?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www3.newsen.com/news_view.php?uid=202612080826282410&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://swtvnews.com/news/newsview.php?ncode=1065567720383021&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://socialvalue.kr/news/view/1065568136106355?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/526595?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 9,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "9d1ae1544518a7",
+      "title": "상주시지역사회보장협의체, 취약계층에 따뜻한 겨울 선물",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-08T01:19:13.757882+00:00",
+      "topic": "상주시지역사회보장협의체, 취약계층에 따뜻한 겨울 선물",
+      "summary": "상주시지역사회보장협의체는 동절기를 맞아 저소득 취약계층과 복지사각지대 가구의 따뜻한 겨울나기를 지원하기 위해 12월 4일에 '2026년 함께모아행복금고 연합모금 매칭금 지원사업'을 추진했습니다. 총사업비 797만 7천 원을 투입하여 관내 120가구에 탄소열선 전기요를 지원할 계획입니다. 지원 대상은 읍면동지역사회보장협의체를 통해 발굴된 난방 취약가구로, 경제적 여건과 주거환경 등을 종합적으로 고려하여 선정됩니다. 이 사업은 상주시지역사회보장협의체가 물품을 일괄 구입하여 각 읍면동 협의체에 배부하고, 현장에서 대상 가구에 직접 전달하는 민관협력 방식으로 진행됩니다. 또한 물품 전달과 함께 가구별 생활실태와 안부를 확인하고, 추가적인 복지 욕구가 발견되면 필요한 복지서비스와 연계하여 실질적인 생활밀착형 돌봄을 제공할 예정입니다. ([newsro.kr](https://www.newsro.kr/articles/1948556?utm_source=openai))",
+      "keyFacts": [
+        "상주시지역사회보장협의체는 12월 4일에 '2026년 함께모아행복금고 연합모금 매칭금 지원사업'을 추진함.",
+        "총사업비 797만 7천 원을 투입하여 관내 120가구에 탄소열선 전기요를 지원할 계획임.",
+        "지원 대상은 읍면동지역사회보장협의체를 통해 발굴된 난방 취약가구로, 경제적 여건과 주거환경 등을 종합적으로 고려하여 선정됨.",
+        "이 사업은 상주시지역사회보장협의체가 물품을 일괄 구입하여 각 읍면동 협의체에 배부하고, 현장에서 대상 가구에 직접 전달하는 민관협력 방식으로 진행됨.",
+        "물품 전달과 함께 가구별 생활실태와 안부를 확인하고, 추가적인 복지 욕구가 발견되면 필요한 복지서비스와 연계하여 실질적인 생활밀착형 돌봄을 제공할 예정임."
+      ],
+      "openQuestions": [],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.newsro.kr/articles/1948556?utm_source=openai",
+          "title": "뉴스로 - 지자체가 보인다! - 상주시지역사회보장협의체, 취약계층에 따뜻한 겨울 선물"
+        },
+        {
+          "url": "https://gyeongnampost.com/post/8kseo9ze?utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.sjfocus.kr/bbs/board.php?bo_table=news&wr_id=3101&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.sjfocus.kr/bbs/search.php?device=mobile&onetable=news&page=2&sfl=wr_subject%7C%7Cwr_content&sop=or&srows=10&stx=%EB%82%99%EB%8F%99%EA%B0%95&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://pressgo.co.kr/press-rss?q=%EC%83%81%EC%A3%BC%EC%8B%9C&sf=agency&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=732525&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=563152&utm_source=openai",
+          "title": ""
+        },
+        {
+          "url": "https://todaygyeongbuk.com/article/welfare-5484?utm_source=openai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 11,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "d8d94ff707325b",
       "title": "‘무빙’ 시즌2, 대본 리딩 영상 먼저 공개했다…2027년 예고, 날짜는 아직",
@@ -1119,91 +1281,6 @@
       ],
       "distinctSourceDomains": 9,
       "status": "needs_human_review"
-    },
-    {
-      "candidateId": "efbc70b3f14faa",
-      "title": "젠스파크 가격·요금제·사용법 2026 완벽가이드",
-      "category": "IT·AI",
-      "region": "KO",
-      "researchedAt": "2026-11-30T01:20:20.597876+00:00",
-      "topic": "젠스파크 가격·요금제·사용법 2026 완벽가이드",
-      "summary": "젠스파크는 AI 에이전트를 활용하여 슬라이드, 문서, 영상 등을 생성하는 AI 워크스페이스입니다. 2026년 기준으로 젠스파크는 무료 플랜과 세 가지 유료 플랜을 제공합니다.",
-      "keyFacts": [
-        "무료 플랜은 하루 100크레딧과 1GB의 AI 드라이브 저장공간을 제공합니다.",
-        "Plus 플랜은 월 $24.99 또는 연간 월 $19.99로, 월 10,000크레딧과 50GB의 저장공간을 제공합니다.",
-        "Pro 플랜은 월 $249.99 또는 연간 월 $199.99로, 월 125,000크레딧과 1TB의 저장공간을 제공합니다.",
-        "연간 결제 시 각 플랜에서 20% 할인 혜택이 적용됩니다.",
-        "2026년 11월 기준, 블랙프라이데이 할인으로 Plus와 Pro의 연간 요금제 첫 1년을 50% 할인하는 행사가 진행 중입니다."
-      ],
-      "openQuestions": [
-        "블랙프라이데이 할인 종료일 이후의 가격 변동은 어떻게 될까요?",
-        "각 플랜의 크레딧 소모량은 실제 사용 시 어떻게 달라질까요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.gpters.org/news/post/zenspark-plans-prices-plus?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.gpters.org/news/post/zenspark-plans-prices-plus-obecoZxGl2HzfMY?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://fieldnotes-guide.com/ko/genspark-pricing-workload-guide?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://foxcg.com/genspark-credit-usage-guide/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://dev-pilot.tistory.com/89?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://korea-emobility.tistory.com/59?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://jobsbee.kr/%EC%A0%A0%EC%8A%A4%ED%8C%8C%ED%81%AC-%EA%B0%80%EA%B2%A9-%EB%B9%84%EA%B5%90-plus-pro-%EC%9A%94%EA%B8%88%EC%A0%9C/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://dnublog.co.kr/2026/04/24/%EC%A0%A0%EC%8A%A4%ED%8C%8C%ED%81%AC-%EA%B0%80%EC%9E%A5-%EC%A0%80%EB%A0%B4%ED%95%98%EA%B2%8C-%EC%93%B0%EB%8A%94-%EB%B2%95-%EC%97%B0%EA%B0%84-20-%EA%B2%9C%EC%8A%A4%EA%B3%A0-%EC%9B%94-18-77-%EC%9D%B4/?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 11,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "50f32d11bf72f2",
-      "title": "7 Best Test Management Tools for Agile & Automation Teams in 2026: Compared",
-      "category": "AI·생산성",
-      "region": "EN",
-      "researchedAt": "2026-11-30T01:20:14.273081+00:00",
-      "status": "research_failed",
-      "keyFacts": [],
-      "openQuestions": [
-        "조사 API 오류로 근거를 수집하지 못했어."
-      ],
-      "sources": [],
-      "summary": ""
-    },
-    {
-      "candidateId": "60f434790ea6af",
-      "title": "내년 노인일자리 역대 최대 118만개…내일부터 참여자 모집",
-      "category": "시니어·복지",
-      "region": "KO",
-      "researchedAt": "2026-11-30T01:20:04.283017+00:00",
-      "status": "research_failed",
-      "keyFacts": [],
-      "openQuestions": [
-        "조사 API 오류로 근거를 수집하지 못했어."
-      ],
-      "sources": [],
-      "summary": ""
     }
   ]
 }
