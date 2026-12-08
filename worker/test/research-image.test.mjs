@@ -82,6 +82,8 @@ test('benefit verification requires a passage and the exact searched notice, nev
   });
   globalThis.fetch=async (_url, options)=>{
     const payload=JSON.parse(options.body);
+    assert.equal(payload.model, "gpt-6-luna");
+    assert.deepEqual(payload.reasoning, { effort: "none" });
     assert.match(payload.instructions,/documents by applicant\/channel/);
     assert.match(payload.instructions,/registered merchant scope/);
     assert.equal(JSON.parse(payload.input).category,'시니어·복지');

@@ -28,9 +28,11 @@ for item in chosen:
   'Return valid JSON object with keys naver, tistory, shortform, verificationChecklist, title; '
   'naver/tistory/shortform as strings, verificationChecklist array of strings. '
  )
- payload={'model':os.getenv('OPENAI_MODEL','gpt-4.1-mini'),'instructions':rules,
+ model=os.getenv('OPENAI_MODEL','gpt-6-luna')
+ payload={'model':model,'instructions':rules,
           'input':json.dumps({'topic':item['title'],'region':item['region'],'sources':sources},ensure_ascii=False),
           'max_output_tokens':2500}
+ if model=='gpt-6-luna':payload['reasoning']={'effort':'none'}
  request=urllib.request.Request('https://api.openai.com/v1/responses',
      data=json.dumps(payload,ensure_ascii=False).encode(),headers={'Authorization':'Bearer '+API_KEY,'Content-Type':'application/json'},method='POST')
  try:

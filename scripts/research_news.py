@@ -18,7 +18,7 @@ CANDIDATES = Path("public/data/candidates.json")
 OUTPUT = Path("public/data/research.json")
 MAX_DAILY_CALLS = 3  # bound spend even for repeated manual workflow runs
 MAX_CACHE_DAYS = 7
-MODEL = os.getenv("RESEARCH_MODEL", "gpt-4.1-mini")
+MODEL = os.getenv("RESEARCH_MODEL", "gpt-6-luna")
 
 
 def is_valid_https(url):
@@ -61,6 +61,7 @@ def request_research(candidate, key):
     )
     payload = {
         "model": MODEL, "instructions": instructions,
+        **({"reasoning": {"effort": "none"}} if MODEL == "gpt-6-luna" else {}),
         "input": json.dumps({"title": title, "category": candidate["category"],
                              "language": candidate["region"], "headlines": source_titles}, ensure_ascii=False),
         "tools": [{"type": "web_search", "search_context_size": "low"}],

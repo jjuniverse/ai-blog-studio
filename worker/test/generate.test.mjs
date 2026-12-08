@@ -372,6 +372,12 @@ test('writer receives only vetted evidence, never the original HTML or independe
   const result=await generateFromResponsesShape([assistantMessage([outputText(JSON.stringify(structuredResponseFixture))])]);
   assert.equal(result.body.draft.mode,'article');
   const [research,writer]=result.requests;
+  for (const payload of [research, writer]) {
+    assert.equal(payload.model, 'gpt-6-luna');
+    assert.deepEqual(payload.reasoning, { effort: 'none' });
+    assert.equal(payload.temperature, undefined);
+    assert.equal(payload.text.format.strict, true);
+  }
   assert.equal(research.max_tool_calls,3);
   assert.ok(research.max_output_tokens+writer.max_output_tokens <= 6500);
   assert.equal(writer.tools,undefined);
