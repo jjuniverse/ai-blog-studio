@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T12:30:37.411134+00:00",
+  "updatedAt": "2026-12-09T01:17:56.202515+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-11-30": 3,
     "2026-12-01": 3,
     "2026-12-02": 3,
     "2026-12-03": 3,
@@ -11,10 +10,179 @@
     "2026-12-05": 3,
     "2026-12-06": 3,
     "2026-12-07": 3,
-    "2026-12-08": 3
+    "2026-12-08": 3,
+    "2026-12-09": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "dc5925f147404d",
+      "title": "Should Small Teams Use Cloud AI, or Run Agents on a Dell Pro Precision 9 T2? How to Compare Costs",
+      "category": "AI·생산성",
+      "region": "EN",
+      "researchedAt": "2026-12-09T01:17:49.644175+00:00",
+      "topic": "소규모 팀의 클라우드 AI와 Dell Pro Precision 9 T2 로컬 에이전트 비용 비교",
+      "summary": "PCMag 원문은 robots.txt 제한으로 확인하지 못했습니다. 비교의 핵심은 초기 하드웨어·운영비와 지속적인 클라우드 사용료를 같은 기간·워크로드 기준으로 계산하는 것입니다. Dell이 의뢰한 분석은 특정 지속형 에이전트 시나리오에서 로컬 장비가 더 저렴하다고 보고하지만, 저활용·간헐적 사용이나 최고 성능 모델이 필요한 경우에는 클라우드가 유리할 수 있습니다. 따라서 해당 절감률을 일반적인 소규모 팀의 결과로 단정할 수 없습니다.",
+      "keyFacts": [
+        "Dell은 Pro Precision 9 T2를 개인 개발자나 소규모 팀의 로컬 AI 시험용 구성으로 소개합니다.",
+        "Dell이 제시한 비용 비교는 특정 에이전트 워크로드와 가정에 기반하며, Dell 의뢰 연구의 결과입니다.",
+        "비교 시 장비 구입·전력·유지관리 비용과 클라우드 추론 요금, 사용량, 모델 성능 및 운영 인력을 함께 고려해야 합니다.",
+        "Dell 자료도 사용이 적거나 간헐적이고, 최첨단 모델이 필요하거나 로컬 시스템을 관리할 인력이 없는 경우 클라우드가 더 적합할 수 있다고 설명합니다.",
+        "PCMag 원문 페이지는 검색 도구에서 접근이 차단되어 기사 본문 및 구체적인 주장·수치를 확인하지 못했습니다."
+      ],
+      "openQuestions": [
+        "PCMag 기사가 제시한 비용 산정 방식과 수치는 무엇인가요?",
+        "팀의 실제 에이전트 수, 사용 빈도, 토큰량, 모델 품질 요구사항을 반영하면 손익분기점은 언제인가요?",
+        "T2의 실제 구성·구입가와 로컬 모델 운영 및 관리 인건비는 어떻게 반영됐나요?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.techradar.com/pro/from-data-to-token-rethinking-compute-and-storage-for-edge-ai",
+          "title": ""
+        },
+        {
+          "url": "https://www.techradar.com/pro/the-return-of-cheese-grater-cheeky-startup-recycles-old-gpus-into-personal-ai-inference-station-using-apples-iconic-mac-pro-chassis",
+          "title": ""
+        },
+        {
+          "url": "https://www.creativebloq.com/reviews/tested-the-asus-proart-p16-puts-nvidias-rtx-spark-chips-in-a-top-end-16-incher",
+          "title": ""
+        },
+        {
+          "url": "https://www.dell.com/en-us/blog/agentic-ai-and-you-what-agents-cost-to-run/",
+          "title": ""
+        },
+        {
+          "url": "https://www.techrepublic.com/a/sponsored/cost-advantages-of-dell-ai-factory-with-nvidia-vs-public-cloud-from-pilot-to-scale/",
+          "title": ""
+        },
+        {
+          "url": "https://www.dell.com/en-us/shop/ai/lp/deskside-agentic-ai",
+          "title": ""
+        },
+        {
+          "url": "https://www.dell.com/en-us/blog/what-does-your-pc-need-to-run-agentic-ai-/",
+          "title": ""
+        },
+        {
+          "url": "https://www.dell.com/en-us/shop/artificial-intelligence/sc/agentic-ai",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 10,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "3f68c881bc1e3c",
+      "title": "김천시, 따뜻한 동행으로 지역복지 꽃피운다!",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-09T01:17:40.956785+00:00",
+      "topic": "김천시, 따뜻한 동행으로 지역복지 꽃피운다!",
+      "summary": "제공된 제목과 일치하는 데일리대구경북뉴스 원문이나 김천시 공식 자료는 확인하지 못했습니다. 다만 다른 보도에 따르면 김천시지역사회보장협의체는 2026년 12월 7일 읍면동 협의체 성과공유회를 열어 지역 복지 활동과 우수사례를 공유했습니다. 이 보도가 사용자가 제시한 기사와 같은 건인지는 확인되지 않았습니다.",
+      "keyFacts": [
+        "다른 언론 보도는 2026년 12월 7일 김천시청에서 읍면동지역사회보장협의체 성과공유회가 열렸다고 전했습니다.",
+        "해당 보도에 따르면 행사에는 22개 읍면동 협의체 관계자 등 약 150명이 참석해 활동 성과와 우수사례를 나눴습니다.",
+        "김천시 공식 사이트에서 해당 행사 관련 자료는 검색되지 않았습니다."
+      ],
+      "openQuestions": [
+        "제공된 제목의 기사 원문과 게시일은 무엇인가요?",
+        "제목이 성과공유회 관련 보도의 부제 또는 다른 매체의 변형 제목인가요?"
+      ],
+      "officialSourceSuggested": false,
+      "sources": [
+        {
+          "url": "https://bct.fnewstv.com/news/newsview.php?ncode=1065592848089499",
+          "title": ""
+        },
+        {
+          "url": "https://gyeongnampost.com/tag/%EA%B2%BD%EB%B6%81%20%EA%B9%80%EC%B2%9C%EC%8B%9C",
+          "title": ""
+        },
+        {
+          "url": "https://m.sgcnews.kr/view.php?idx=21509",
+          "title": ""
+        },
+        {
+          "url": "https://www.pressian.com/pages/articles/2026111911222250228",
+          "title": ""
+        },
+        {
+          "url": "https://www.bzeronews.com/news/articleView.html?idxno=826504",
+          "title": ""
+        },
+        {
+          "url": "https://www.gbdmmedia.com/news/view.php?idx=207366",
+          "title": ""
+        },
+        {
+          "url": "https://v.daum.net/v/5PdaUC8Boy",
+          "title": ""
+        },
+        {
+          "url": "https://www.pressian.com/pages/articles/2026040615302772842",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 16,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "125b3c4fd58211",
+      "title": "[공식] 뉴진스, 활동 재개 소식 전했다…해린·혜인 컴백, 민지 연기·하니 솔로 도전 (전문)",
+      "category": "K-pop",
+      "region": "KO",
+      "researchedAt": "2026-12-09T01:17:33.942842+00:00",
+      "topic": "뉴진스 멤버별 활동 계획 발표",
+      "summary": "어도어는 2026년 12월 8일 공지를 통해 해린·혜인이 2027년 상반기 뉴진스 새 앨범으로 활동을 재개하고, 민지는 연기 기회를 검토하며 하니는 솔로 음악 활동을 준비한다고 밝혔다. 네 멤버가 향후 뉴진스 활동으로 함께할 가능성도 열어뒀다.",
+      "keyFacts": [
+        "어도어 공식 위버스 공지는 해린·혜인의 새 앨범이 2027년 상반기 예정이라고 밝혔다.",
+        "민지는 배우 활동 관련 제안을 검토 중이며, 하니는 자신의 취향과 생각을 담은 솔로 음악을 준비 중이다.",
+        "어도어는 민지·하니·해린·혜인이 향후 뉴진스 활동으로 함께할 가능성도 열려 있다고 밝혔다."
+      ],
+      "openQuestions": [
+        "새 앨범의 발매일·형식과 구체적인 활동 일정은 공지에 명시되지 않았다.",
+        "민지의 연기 활동 및 하니의 솔로 음악 공개 시점은 발표되지 않았다."
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261208113500005?section=entertainment%2Fall",
+          "title": ""
+        },
+        {
+          "url": "https://v.isplus.com/article/view/isp202612080123",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261208113552005",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/amp/view/AKR20261208113500005",
+          "title": ""
+        },
+        {
+          "url": "https://www.slist.kr/news/articleView.html?idxno=788164",
+          "title": ""
+        },
+        {
+          "url": "https://www2.newsen.com/news_view.php?code=999999&uid=202612081403192410",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261208113551005?section=entertainment%2Fall",
+          "title": ""
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008883046",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 15,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "52aba98980aa36",
       "title": "Here’s The Setlist For BTS’ World Tour Arirang Comeback Concert",
