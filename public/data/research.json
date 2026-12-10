@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T01:17:56.202515+00:00",
+  "updatedAt": "2026-12-10T01:27:11.157349+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-12-01": 3,
     "2026-12-02": 3,
     "2026-12-03": 3,
     "2026-12-04": 3,
@@ -11,10 +10,178 @@
     "2026-12-06": 3,
     "2026-12-07": 3,
     "2026-12-08": 3,
-    "2026-12-09": 3
+    "2026-12-09": 3,
+    "2026-12-10": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "aad50ca7c600ff",
+      "title": "[이민사회는 동네에서 만들어진다 ④] 동네의 '통역자'는 누구인가",
+      "category": "생활 정보",
+      "region": "KO",
+      "researchedAt": "2026-12-10T01:27:05.966370+00:00",
+      "topic": "[이민사회는 동네에서 만들어진다 ④] 동네의 '통역자'는 누구인가",
+      "summary": "검색 결과에서 이로운넷의 연재 안내는 4회에서 가족·직장동료·선배 이주민·종교인과 전문통역사가 병원·학교·행정기관에서 맡는 역할과 한계를 다룰 예정이라고 소개합니다. 다만 해당 4회 본문은 확인되지 않아 기사에서 제시한 구체적 사례나 결론은 요약할 수 없습니다.",
+      "keyFacts": [
+        "이로운넷 연재 안내에 따르면 4회 주제는 동네에서 통역을 맡는 사람들의 역할과 한계다.",
+        "안내문은 가족·직장동료·선배 이주민·종교인과 전문통역사를 주요 통역 주체로 열거한다."
+      ],
+      "openQuestions": [
+        "4회 본문에서 각 통역 주체의 구체적 사례와 한계를 어떻게 설명하는가?",
+        "기사의 게시일과 현장 취재 내용은 무엇인가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.eroun.net/news/articleView.html?idxno=95493",
+          "title": ""
+        },
+        {
+          "url": "https://www.eroun.net/news/articleView.html?idxno=96161",
+          "title": ""
+        },
+        {
+          "url": "https://www.eroun.net/news/articleView.html?idxno=95494",
+          "title": ""
+        },
+        {
+          "url": "https://www.eroun.net/",
+          "title": ""
+        },
+        {
+          "url": "https://www.burtis.or.kr/",
+          "title": ""
+        },
+        {
+          "url": "https://ui-tricks.netlify.app/daumSearch/search?DA=NSJ&nzq=%EC%9A%B8%EC%82%B0+%EC%95%A0%ED%94%8C+%EC%84%9C%EB%B9%84%EC%8A%A4%EC%84%BC%ED%84%B0&q=%EC%9A%B8%EC%82%B0+%EB%B0%A9%EA%B3%BC%ED%9B%84%ED%95%99%EA%B5%90+%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0&w=tot",
+          "title": ""
+        },
+        {
+          "url": "https://ui-tricks.netlify.app/daumSearch/search?DA=DCC&nzq=%EC%9D%BC%EB%B3%B8+%EB%B9%84%EC%9E%90&q=%EC%9D%BC%EB%B3%B8+%EB%B9%84%EC%9E%90+%EC%A2%85%EB%A5%98&w=tot",
+          "title": ""
+        },
+        {
+          "url": "https://thevc.kr/hellofriends?source=ranking",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 4,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "93b0ed55f9df9d",
+      "title": "[보도설명자료][12.8.화 세계일보] 일부 지자체 긴급복지 예산 '조기 소진' 관련",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-10T01:27:00.537531+00:00",
+      "topic": "일부 지자체 긴급복지 예산 조기 소진 관련 보도설명",
+      "summary": "보건복지부는 2026년 긴급복지 예산 전체는 11월 말 기준 약 83% 집행돼 부족하지 않다고 설명했다. 양양군·과천시 등 일부 지자체의 집행 부족은 시·도 내 예산 조정과 추경 편성으로 대응 중이며, 예산 성립 전 국비·시도비 우선 집행도 가능하다고 밝혔다. 이는 정부의 설명이며, 지역별 지원 상황은 별도 확인이 필요하다.",
+      "keyFacts": [
+        "복지부 자료상 2026년 긴급복지 예산은 4,183억 원이며, 11월 말 기준 집행률은 약 83%다.",
+        "복지부는 양양군·과천시의 부족분에 대해 시·도 내 지자체 간 배정액 조정과 추경 편성이 진행 중이라고 밝혔다.",
+        "복지부는 예산 성립 전에도 국비나 시·도비로 우선 집행할 수 있다고 설명했다.",
+        "세계일보는 양양군과 과천시의 예산 소진 및 지원 지연 우려를 보도했다.",
+        "복지부는 2027년 예산을 4,325억 원으로 편성하고 지원 기준 완화·생계지원금 인상 계획을 밝혔다."
+      ],
+      "openQuestions": [
+        "양양군·과천시의 예산 조정과 추경이 실제 완료됐는지, 신청자 지원에 지연이 있었는지 확인이 필요하다.",
+        "지역별 긴급복지 예산 집행률과 연말 추가 수요는 어떻게 되는가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148977434&pWiseMinistry=ministryNews&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&repCode_F=",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977434&pWise=main&pWiseMain=B3",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977434&pWise=sub&pWiseMain=F1",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977434&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977434&pWise=mSub&pWiseSub=F1",
+          "title": ""
+        },
+        {
+          "url": "https://www.segye.com/newsView/20261207514897",
+          "title": ""
+        },
+        {
+          "url": "https://www.sgt.co.kr/newsView/20261207514897",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/news/ministryNewsList.do?repCode=A00012",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 4,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "c16c680d3e361b",
+      "title": "NewJeans duo comeback in 2027: Hanni solo, Minji acting",
+      "category": "K-pop",
+      "region": "EN",
+      "researchedAt": "2026-12-10T01:26:52.068200+00:00",
+      "topic": "NewJeansの2027年活動計画",
+      "summary": "ADORは2026年12月8日、HaerinとHyeinが2027年前半にNewJeansの新アルバムを発表予定と告知。Minjiは俳優活動に向けて機会を検討し、Hanniはソロ音楽活動を続ける。4人で将来NewJeansとして活動する可能性も残すとしている。",
+      "keyFacts": [
+        "新アルバムの予定は2027年前半で、参加予定はHaerinとHyein。",
+        "Minjiは俳優としての活動機会を検討中。確定した出演作やデビュー時期は発表されていない。",
+        "Hanniはソロアーティストとして音楽活動を続け、ADORと本人の芸術的方向性を反映した音楽を準備中。",
+        "ADORは4人での将来のNewJeans活動の可能性も残している。"
+      ],
+      "openQuestions": [
+        "アルバムの発売日、内容、プロモーション詳細は未発表。",
+        "Minjiの出演作や俳優デビュー時期、Hanniのソロ作品の発売時期は未発表。"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.koreajoongangdaily.com/entertainment/from-newjeans-to-twojeans-only-two-members-will-be-on-new-album/13011997",
+          "title": ""
+        },
+        {
+          "url": "https://karlobag.eu/en/music/newjeans-comeback-as-a-duo-with-haerin-and-hyein-hanni-s-solo-music-career-and-m-0ysvi/",
+          "title": ""
+        },
+        {
+          "url": "https://www.channelnewsasia.com/lifestyle/entertainment/newjeans-update-new-album-acting-solo-6629521",
+          "title": ""
+        },
+        {
+          "url": "https://www.malaymail.com/amp/news/showbiz/2026/12/08/newjeans-enters-a-new-era-with-haerin-and-hyein-comeback-hanni-solo-career-and-minji-acting-debut-plans/246436",
+          "title": ""
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261208/newjeans-to-return-as-duo-with-haerin-hyein-as-minji-hanni-go-solo",
+          "title": ""
+        },
+        {
+          "url": "https://malaysia.news.yahoo.com/newjeans-enters-era-haerin-hyein-055900444.html",
+          "title": ""
+        },
+        {
+          "url": "https://www.nme.com/news/music/newjeans-confirm-new-album-is-coming-in-2027-3978283",
+          "title": ""
+        },
+        {
+          "url": "https://dcb0ucee30q2g.cloudfront.net/culture/2026/12/08/newjeans-to-return-as-duo-in-first-half-of-2027",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 16,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "dc5925f147404d",
       "title": "Should Small Teams Use Cloud AI, or Run Agents on a Dell Pro Precision 9 T2? How to Compare Costs",
@@ -1113,174 +1280,6 @@
         }
       ],
       "distinctSourceDomains": 10,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "4752a043f465c0",
-      "title": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요 > 뉴스",
-      "category": "생활 정보",
-      "region": "KO",
-      "researchedAt": "2026-12-02T01:30:38.708051+00:00",
-      "topic": "모두의 AI 12월 15일 무료 출시, 이용 방법과 신청 대상 확인하세요",
-      "summary": "정부가 추진하는 전 국민 무료 인공지능 서비스 '모두의 AI'가 12월 15일 정식 출시됩니다. 이 서비스는 SK텔레콤, 카카오, KT 등 3개 컨소시엄이 참여하여 개발 중이며, 국민 누구나 비용과 이용량 제한 없이 AI 챗봇과 공공 서비스 연계 기능을 이용할 수 있게 됩니다.",
-      "keyFacts": [
-        "'모두의 AI'는 12월 15일 정식 출시 예정입니다.",
-        "서비스는 SK텔레콤, 카카오, KT 등 3개 컨소시엄이 참여하여 개발 중입니다.",
-        "국민 누구나 비용과 이용량 제한 없이 AI 챗봇과 공공 서비스 연계 기능을 이용할 수 있습니다.",
-        "출시 초기에는 질문에 답하고 정보를 찾아주는 챗봇 기능이 중심이며, 내년부터는 공공 서비스 연계 기능이 추가될 예정입니다.",
-        "'모두의 AI'는 해외 유료 AI 서비스의 90% 수준의 성능을 목표로 개발되고 있습니다."
-      ],
-      "openQuestions": [
-        "정확한 서비스 이용 방법과 신청 대상은 무엇인가요?",
-        "각 컨소시엄별로 제공되는 서비스의 차이점은 무엇인가요?",
-        "'모두의 AI'의 개인정보 보호 및 데이터 활용 정책은 어떻게 되나요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871995&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://biz.sbs.co.kr/amp/article/20000350090?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://foxcg.com/modu-ai-service-guide/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.donga.com/news/amp/all/20261201/135122331/1?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://gigalogs.com/everyone-ai-guide/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://news1608.co.kr/%EB%AA%A8%EB%91%90%EC%9D%98-ai/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.trendmate.co.kr/2026-modu-ai-national-free-ai-december/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.hankookilbo.com/news/article/amp/A2026120114350005659?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 11,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "eb769cef2ae0a2",
-      "title": "AWS adds AI productivity tools to Quick workplace assistant",
-      "category": "AI·생산성",
-      "region": "EN",
-      "researchedAt": "2026-12-02T01:30:34.298222+00:00",
-      "topic": "AWS Quick의 AI 생산성 도구 추가",
-      "summary": "AWS는 Quick 엔터프라이즈 AI 어시스턴트에 AI 기반의 생산성 도구인 Quick Docs, Quick Sheets, Quick Slides를 추가하여 Microsoft 365와 Google Workspace와 경쟁하고 있습니다. 이 도구들은 문서, 스프레드시트, 프레젠테이션 작업을 지원하며, AI 에이전트와의 협업을 통해 업무 효율성을 높입니다. Quick Docs는 2026년 12월에 미리보기 버전이 출시될 예정이며, Quick Sheets와 Quick Slides는 2027년 1월에 출시될 예정입니다. 이러한 도구들은 기존의 Quick 가격에 포함되며, Microsoft Word, Excel, PowerPoint 파일의 가져오기 및 내보내기를 지원합니다. 또한, AWS는 금융, 법률, 자동차, 에너지 등 다양한 산업 분야를 위한 Quick 리소스를 제공하고 있으며, 2027년부터는 일부 HP AI PC에 Quick을 탑재하여 로컬 AI 추론과 에이전트 조정을 통해 보안성과 효율성을 향상시킬 계획입니다. ([aboutamazon.com](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_",
-      "keyFacts": [
-        "AWS는 Quick Docs, Quick Sheets, Quick Slides를 출시하여 Microsoft 365와 Google Workspace와 경쟁하고 있습니다.",
-        "Quick Docs는 2026년 12월에 미리보기 버전이 출시될 예정이며, Quick Sheets와 Quick Slides는 2027년 1월에 출시될 예정입니다.",
-        "이러한 도구들은 기존의 Quick 가격에 포함되며, Microsoft Word, Excel, PowerPoint 파일의 가져오기 및 내보내기를 지원합니다.",
-        "AWS는 금융, 법률, 자동차, 에너지 등 다양한 산업 분야를 위한 Quick 리소스를 제공하고 있습니다.",
-        "2027년부터는 일부 HP AI PC에 Quick을 탑재하여 로컬 AI 추론과 에이전트 조정을 통해 보안성과 효율성을 향상시킬 계획입니다."
-      ],
-      "openQuestions": [
-        "Quick Docs, Sheets, Slides의 정확한 기능과 사용 방법은 무엇인가요?",
-        "AWS는 Quick의 가격 정책을 어떻게 설정하고 있나요?",
-        "HP AI PC에 Quick을 탑재하는 계획의 세부 사항은 무엇인가요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_source=openai",
-          "title": "AWS Quick: One AI workspace for work, starting on your PC"
-        },
-        {
-          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?hideHeaderFooter=true&iframe=true&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.aboutamazon.com/news/aws/amazon-quick-suite-agentic-ai-aws-work?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.aboutamazon.com/news/aws/amazon-quick-desktop-ai-assistant?nc2=h_dsc_ex_s5&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://aws.amazon.com/quick/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-ai-powered-employee-onboarding-agents-with-amazon-quick/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://itbrief.asia/story/aws-adds-ai-productivity-tools-to-quick-workplace-assistant?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 7,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "ed6d934f59fa3b",
-      "title": "한샘, 웨이브 예능 ‘연애남매2’ 공식 협업사 참여…출연진 숙소 인테리어 연출",
-      "category": "연예",
-      "region": "KO",
-      "researchedAt": "2026-12-02T01:30:29.818880+00:00",
-      "topic": "한샘, 웨이브 예능 '연애남매2' 공식 협업사 참여",
-      "summary": "한샘은 웨이브 오리지널 예능 프로그램 '연애남매2'의 공식 협업사로 참여하여 출연진 숙소의 거실, 다이닝, 드레스룸 등 주요 공간을 자사 가구로 연출했습니다. 이를 통해 시청자들에게 새로운 주거 공간의 영감을 제공하고자 했습니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))",
-      "keyFacts": [
-        "'연애남매2'는 남매가 함께 출연하여 서로의 연애를 지켜보는 가족 참견 연애 리얼리티 프로그램입니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))",
-        "한샘은 거실에 '르베 모듈형 소파', 다이닝 공간에 '볼릭 세라믹 식탁', 드레스룸에 '시그니처 드레스룸'을 배치하여 공간별 특성과 활용도를 살렸습니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))",
-        "한샘은 온라인몰에서 전용 기획전을 진행하여 방송에 등장한 주요 가구와 공간별 인테리어 팁을 소개했습니다. ([newspim.com](https://www.newspim.com/news/view/20261201000243?utm_source=openai))"
-      ],
-      "openQuestions": [],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.newspim.com/news/view/20261201000243?utm_source=openai",
-          "title": "한샘, '연애남매2' 공식 협업사 참여…출연진 숙소 공간 연출"
-        },
-        {
-          "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63569&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.slist.kr/news/articleView.html?idxno=786183&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026089&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261201_0003890989?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261201_0003890989&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.thepublic.kr/news/articleView.html?idxno=329249&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.wsobi.com/news/articleView.html?idxno=322930&utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 12,
       "status": "needs_human_review"
     }
   ]
