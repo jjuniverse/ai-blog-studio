@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T01:27:11.157349+00:00",
+  "updatedAt": "2026-12-11T01:26:33.166116+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-12-02": 3,
     "2026-12-03": 3,
     "2026-12-04": 3,
     "2026-12-05": 3,
@@ -11,10 +10,177 @@
     "2026-12-07": 3,
     "2026-12-08": 3,
     "2026-12-09": 3,
-    "2026-12-10": 3
+    "2026-12-10": 3,
+    "2026-12-11": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "a8a231b884717c",
+      "title": "장애인 인권…어떤 권리가 보장되고 어디서 지원받나",
+      "category": "생활 정보",
+      "region": "KO",
+      "researchedAt": "2026-12-11T01:26:12.767566+00:00",
+      "topic": "장애인 인권: 보장되는 권리와 지원기관",
+      "summary": "장애인차별금지법은 모든 생활영역에서 장애를 이유로 한 차별을 금지하고 권리구제를 규정한다. 차별을 겪으면 국가인권위원회에 상담·진정을 요청할 수 있으며, 학대가 의심되면 장애인권익옹호기관에 신고·상담할 수 있다. 제시된 한국사회복지저널 기사 자체의 내용은 확인하지 못했다.",
+      "keyFacts": [
+        "장애인차별금지법은 장애를 이유로 한 불리한 대우와 정당한 편의 제공 거부 등 차별행위를 금지한다. ([law.go.kr](https://www.law.go.kr/lsInfoP.do?efYd=20251111&lsiSeq=279699&utm_source=openai))",
+        "법 제38조에 따라 피해자뿐 아니라 차별 사실을 아는 사람이나 단체도 국가인권위원회에 진정할 수 있다. 인권위 상담 전화는 1331이다. ([law.go.kr](https://www.law.go.kr/lsInfoP.do?efYd=20210630&lsiSeq=224955&utm_source=openai))",
+        "장애인 학대 신고·상담은 전국 공통번호 1644-8295로 안내된다. ([icaapd.or.kr](https://icaapd.or.kr/way_page/p0202.php?utm_source=openai))"
+      ],
+      "openQuestions": [
+        "제공된 제목의 한국사회복지저널 원문과 게시일은 검색 결과에서 확인되지 않았다.",
+        "장애인 권리구제 절차와 복지서비스의 구체적 자격·신청 방법은 사안과 지역에 따라 추가 확인이 필요하다."
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20251111&lsiSeq=279699",
+          "title": ""
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269933",
+          "title": ""
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsId=010420",
+          "title": ""
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsId=010420",
+          "title": ""
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsSc.do?eventGubun=060101&menuId=1&query=%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%B0%A8%EB%B3%84%EA%B8%88%EC%A7%80+%EB%B0%8F+%EA%B6%8C%EB%A6%AC%EA%B5%AC%EC%A0%9C+%EB%93%B1%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0&section=&subMenuId=15&tabMenuId=81",
+          "title": ""
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0032&lsiSeq=279699&urlMode=lsScJoRltInfoR",
+          "title": ""
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0026&lsiSeq=279699&urlMode=lsScJoRltInfoR",
+          "title": ""
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%B0%A8%EB%B3%84%EA%B8%88%EC%A7%80%20%EB%B0%8F%20%EA%B6%8C%EB%A6%AC%EA%B5%AC%EC%A0%9C%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0/%2818334%2C20210727%29",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 2,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "0007c5ab0b749d",
+      "title": "[모바일용] 복지로에서 기초연금 신청하는 방법, 한눈에 알아보기! - 영상 | 멀티미디어",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-11T01:26:07.971884+00:00",
+      "topic": "복지로 모바일 기초연금 신청 안내 영상",
+      "summary": "대한민국 정책브리핑이 2026년 12월 10일 보건복지부 영상 안내를 게시했다. 영상은 복지로에서 기초연금을 온라인 신청하는 절차를 다루며, 신청 전 확인사항부터 신청서 작성, 서류 첨부, 최종 제출까지 안내한다고 소개한다. ([korea.kr](https://www.korea.kr/multi/mediaNewsView.do?newsId=148977700&utm_source=openai))",
+      "keyFacts": [
+        "정책브리핑 게시일은 2026년 12월 10일이다. ([korea.kr](https://www.korea.kr/multi/mediaNewsView.do?newsId=148977700&utm_source=openai))",
+        "게시 내용은 복지로 홈페이지를 통한 비대면 온라인 신청 방법을 안내한다고 설명한다. ([korea.kr](https://www.korea.kr/multi/mediaNewsView.do?newsId=148977700&utm_source=openai))",
+        "복지로 공식 블로그는 2026년 11월 13일 온라인 신청 편의 개선 내용을 소개했다. ([blog.bokjiro.go.kr](https://blog.bokjiro.go.kr/1920?utm_source=openai))"
+      ],
+      "openQuestions": [
+        "영상에서 요구하는 구체적인 본인인증 방식과 제출 서류 목록은 제공된 페이지 설명만으로 확인되지 않는다.",
+        "복지로 앱의 화면별 실제 신청 경로가 영상에서 어떻게 안내되는지 확인이 필요하다."
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977700",
+          "title": ""
+        },
+        {
+          "url": "https://m.korea.kr/multi/mediaNewsView.do?newsId=148977700&pWise=mSub&pWiseSub=RT6",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977697&pWise=main&pWiseMain=R3",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977697&pWise=main&pWiseMain=T1_5&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977700&pWise=main&pWiseMain=T1_4&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977700&pWise=sub&pWiseSub=C2",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.kr/news/customizedNewsView.do?keyType=KW02&newsId=148977700",
+          "title": ""
+        },
+        {
+          "url": "https://m.korea.kr/multi/mediaNewsView.do?newsId=148977697&pWise=main&pWiseMain=T1_5&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&repCode_M=A00012",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 5,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "e89f8db7716031",
+      "title": "Kpop group NewJeans to make a comeback after two years with just two members",
+      "category": "K-pop",
+      "region": "EN",
+      "researchedAt": "2026-12-11T01:25:58.837096+00:00",
+      "topic": "NewJeans 2027년 컴백 계획",
+      "summary": "ADOR는 2026년 12월 8일 공지를 통해 Haerin과 Hyein이 2027년 상반기 NewJeans 새 앨범으로 복귀할 예정이라고 밝혔다. Minji는 연기 활동을 준비하고 Hanni는 솔로 음악 활동을 이어갈 계획이다. 네 사람은 향후 NewJeans로 함께 활동할 가능성을 열어뒀다.",
+      "keyFacts": [
+        "ADOR 공식 Weverse 공지에서 Haerin·Hyein의 2027년 상반기 새 앨범 계획을 발표했다.",
+        "공식 공지에 따르면 Minji는 연기 분야를 준비하고, Hanni는 솔로 음악 활동을 한다.",
+        "ADOR는 네 멤버가 향후 NewJeans로 함께 활동할 가능성을 열어뒀다고 밝혔다.",
+        "ADOR 공식 공지를 확인했으며, Yonhap도 앨범이 2024년 6월 이후 첫 NewJeans 앨범이 될 것이라고 보도했다."
+      ],
+      "openQuestions": [
+        "앨범의 정확한 발매일과 세부 일정은 발표되지 않았다.",
+        "향후 네 멤버가 함께 활동할지, 구체적인 방식과 시기는 정해지지 않았다."
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://en.yna.co.kr/view/AEN20261208005651315?section=news",
+          "title": ""
+        },
+        {
+          "url": "https://weverse.io/newjeansofficial/notice/41702",
+          "title": ""
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/entertainment/newjeans-sets-comeback-but-only-two-members-will-be-on-new-album/13011997",
+          "title": ""
+        },
+        {
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/08/BQPTOTQOCFC4HOLN3PYOSYEOU4/",
+          "title": ""
+        },
+        {
+          "url": "https://www.straitstimes.com/life/kpop-group-newjeans-to-make-a-comeback-after-two-years-with-just-two-members",
+          "title": ""
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261208/newjeans-to-return-as-duo-with-haerin-hyein-as-minji-hanni-go-solo",
+          "title": ""
+        },
+        {
+          "url": "https://interaksyon.philstar.com/celebrities/2026/12/09/323201/kpop-group-newjeans-to-make-a-comeback-after-two-years-with-just-two-members/",
+          "title": ""
+        },
+        {
+          "url": "https://www.mk.co.kr/en/entertain/12228871",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 13,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "aad50ca7c600ff",
       "title": "[이민사회는 동네에서 만들어진다 ④] 동네의 '통역자'는 누구인가",
@@ -1110,177 +1276,6 @@
       ],
       "sources": [],
       "summary": ""
-    },
-    {
-      "candidateId": "b2fd4e9c9fbfb4",
-      "title": "한샘, ‘연애남매2’ 출연진 일상 담은 맞춤형 가구 스타일링 공개",
-      "category": "연예",
-      "region": "KO",
-      "researchedAt": "2026-12-03T01:31:51.991125+00:00",
-      "topic": "한샘, '연애남매2' 출연진 일상 담은 맞춤형 가구 스타일링 공개",
-      "summary": "한샘은 웨이브 오리지널 예능 프로그램 '연애남매2'의 공식 협업사로 참여하여 출연진의 거실, 다이닝, 드레스룸 등 주요 공간을 자사 가구로 꾸몄습니다. 이를 통해 감각적인 라이프스타일 인테리어를 선보였으며, 방송 공개에 맞춰 온라인 한샘몰에서 전용 기획전을 진행하여 시청자들이 실제 주거 환경에 적용할 수 있는 인테리어 팁을 제공하고 있습니다.",
-      "keyFacts": [
-        "한샘은 '연애남매2'의 공식 협업사로 참여하여 출연진의 주요 공간을 자사 가구로 연출함.",
-        "거실에는 '르베 모듈형 소파', 다이닝 공간에는 '볼릭 세라믹 식탁', 드레스룸에는 '시그니처 드레스룸'을 배치함.",
-        "한샘몰에서 방송에 등장한 가구와 인테리어 팁을 소개하는 기획전을 진행함."
-      ],
-      "openQuestions": [],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026089&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261201000243?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://m.ekn.kr/view.php?key=20261202027157423&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.bizwnews.com/news/articleView.html?idxno=153817&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.jeonguknews.co.kr/news/articleView.html?idxno=88446&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.lawissue.co.kr/view.php?ud=20261201173027800007f28b58b8_12&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.news1.kr/industry/general-industry/6371363?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.slist.kr/news/articleView.html?idxno=786183&utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 12,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "9281d5666e82d1",
-      "title": "Wand Innovates Patent Search and Technology Comparison Workflows with AI [Seoul AI Hub 2027]",
-      "category": "AI·생산성",
-      "region": "EN",
-      "researchedAt": "2026-12-03T01:31:47.849377+00:00",
-      "topic": "Wand의 AI 기반 특허 검색 및 기술 비교 혁신",
-      "summary": "Wand는 AI 기반 특허 지능 플랫폼 'PatSol'을 통해 특허 검색과 기술 비교 워크플로우를 혁신하고 있습니다. 이 플랫폼은 자연어 쿼리와 기술 문서를 특허 용어에 맞게 해석하는 특허 도메인 임베딩 기술을 활용하며, Elasticsearch 기반 키워드 검색과 Milvus 기반 벡터 검색을 결합한 하이브리드 검색 아키텍처를 채택하고 있습니다. 또한, 특허 사양과 청구항 간의 유사성, 차이점, 청구 요소를 비교하고, 검색된 특허 원문을 기반으로 한 분석을 수행하는 Retrieval-Augmented Generation(RAG) 방식을 적용하고 있습니다. 이러한 접근 방식을 통해 기술 문서 입력, 유사 특허 발견, 문헌 및 청구항 비교, AI 지원 분석, 기술 동향 추적, OS(Object-Solution) 매트릭스/화이트스페이스 기술 식별 등 포괄적인 웹 기반 워크플로우를 지원합니다. 특히, 사용자가 특허 원문과 분석 근거를 직접 검토할 수 있도록 하여, 전문 용어나 검색 공식 구문 없이도 자연어로 아이디어나 기술을 설명하여 검색할 수 있게 합니다. 이는 전담 부서가 없는 스타트업과 중소기업에 특히 유용하며, 웹을 통해 독립적인 인프라 구축이나 소프트웨어",
-      "keyFacts": [
-        "Wand는 2024년에 설립된 AI 기업으로, CEO는 한상호입니다.",
-        "주요 제품은 AI 기반 특허 지능 플랫폼 'PatSol'입니다.",
-        "PatSol은 자연어 쿼리와 기술 문서를 특허 용어에 맞게 해석하는 특허 도메인 임베딩 기술을 활용합니다.",
-        "하이브리드 검색 아키텍처로 Elasticsearch 기반 키워드 검색과 Milvus 기반 벡터 검색을 결합합니다.",
-        "Retrieval-Augmented Generation(RAG) 방식을 적용하여 검색된 특허 원문을 기반으로 분석을 수행합니다.",
-        "스타트업과 중소기업을 주요 대상으로 하며, 웹을 통해 월별 구독 방식으로 서비스를 제공합니다."
-      ],
-      "openQuestions": [
-        "PatSol의 정확도와 신뢰성은 어느 정도인가요?",
-        "PatSol의 가격 정책은 어떻게 되나요?",
-        "PatSol은 어떤 언어를 지원하나요?",
-        "PatSol의 보안 수준은 어떻게 되나요?",
-        "PatSol은 어떤 산업 분야에서 활용되고 있나요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002222&utm_source=openai",
-          "title": "Wand Innovates Patent Search and Technology Comparison Workflows with AI [Seoul AI Hub 2027] - IT조선"
-        },
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=2023092170587&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002218&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002172&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002168&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002185&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002219&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002325&utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 1,
-      "status": "insufficient_evidence"
-    },
-    {
-      "candidateId": "fa280ef32c53ea",
-      "title": "내년 1월생부터 아동수당 월 20만원…첫째 낳으면 현금 1000만 원",
-      "category": "시니어·복지",
-      "region": "KO",
-      "researchedAt": "2026-12-03T01:31:44.156273+00:00",
-      "topic": "아동수당 및 출산 지원금 개편",
-      "summary": "2027년부터 정부는 출산 및 양육 지원을 강화하기 위해 아동수당과 출산 지원금을 개편합니다. 아동수당은 0세부터 13세 미만까지 월 20만 원을 지급하며, 우대지역에서는 월 30만 원을 지급합니다. 또한, 0~1세 아동 중 가정 보육을 하는 경우 월 30만 원의 추가 지원이 제공됩니다. 출산 지원금은 첫째 아이에게 1,000만 원, 둘째 아이에게 1,200만 원, 셋째 아이 이상에게 1,500만 원을 지급하며, 우대지역에서는 추가로 500만 원이 지원됩니다. 이러한 개편은 2027년 7월 1일 이후 출생 아동부터 적용됩니다. ([yna.co.kr](https://www.yna.co.kr/view/AKR20260828150300530?section=society%2Fwomen-child&utm_source=openai))",
-      "keyFacts": [
-        "아동수당 월 20만 원 지급, 우대지역 월 30만 원",
-        "0~1세 가정 보육 아동 월 30만 원 추가 지원",
-        "출산 지원금: 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원",
-        "우대지역 출산 시 추가 500만 원 지원",
-        "2027년 7월 1일 이후 출생 아동부터 적용"
-      ],
-      "openQuestions": [
-        "우대지역의 정의와 선정 기준은 무엇인가요?",
-        "가정 보육을 하는 아동에 대한 추가 지원의 신청 절차는 어떻게 되나요?",
-        "2027년 7월 1일 이전 출생 아동에 대한 지원은 어떻게 처리되나요?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20260828150300530?section=society%2Fwomen-child&utm_source=openai",
-          "title": "내년 7월 출생아부터 첫째 1천만원·셋째 1천500만원 현금 지원 | 연합뉴스"
-        },
-        {
-          "url": "https://www.yna.co.kr/amp/view/AKR20260828150300530?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.hankookilbo.com/news/article/A2026090114390004791?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.mt.co.kr/amp/policy/2026/08/28/2026082818032130294?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://eroke.kr/child-benefit-reform-2027/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://v.daum.net/v/20260828195650526?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://narasem.com/calc/guide/parent-allowance-child-allowance-2027/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04513286645551912&utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 10,
-      "status": "needs_human_review"
     }
   ]
 }
