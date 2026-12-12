@@ -1,21 +1,61 @@
 {
-  "fetchedAt": "2026-12-12T00:50:43.396050+00:00",
+  "fetchedAt": "2026-12-12T06:39:15.529357+00:00",
   "source": "Google News RSS search",
   "sourceType": "headline_discovery_only",
   "collectionVersion": 3,
   "note": "Headlines are not verified facts. Verify official sources, article content and rights before publishing.",
   "categoryCounts": {
-    "연예/KO": 3,
-    "K-pop/KO": 8,
+    "연예/KO": 1,
+    "K-pop/KO": 7,
     "IT·AI/KO": 0,
     "시니어·복지/KO": 28,
     "생활 정보/KO": 10,
-    "K-pop/EN": 12,
+    "K-pop/EN": 8,
     "K-드라마/EN": 0,
     "AI·생산성/EN": 28
   },
   "retainedFromPrevious": 0,
   "items": [
+    {
+      "title": "[공식] 육성재, 겨울 발라드로 컴백…13일 신곡 ‘발걸음’ 발표 - 스포츠동아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFZVhYaXNtbXdiT0I5eko2cEdEeVI3Sk90bGhPazNFLUgtMUxsc0xvRGlyWld0N0pOcDdVenVybFBSdFFGY1ZmR0djZkcyenhMVGZhWHBBMmlScFp6M0JLUXJ2Y1NiTDFKRzZVbTF3?oc=5",
+      "publisher": "스포츠동아",
+      "publishedAt": "2026-12-12T05:59:37+00:00",
+      "category": "K-pop",
+      "region": "KO"
+    },
+    {
+      "title": "Best Know Your Agent (KYA) Software: 4 Platforms Compared - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wckp3alhqVC1IUlpiUzFDSnlFcGlOWllSbGs2ekgza2FPYWNpSGVvQzhqNUJTWTl1RC1fQW1rQ29xbmNQZUNMVVZ5S2lBMmNQSEtIV0tXYkhKN3Z4WnZ2VWFaZC1yQQ?oc=5",
+      "publisher": "shattered.io",
+      "publishedAt": "2026-12-12T05:20:49+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "Ji-hoon announces comeback with new album featuring Jung Kook and DPR I-han - www.famtimes.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84MW5Rb3kzaHMtSWZoY251bi1pS3pnYjdOal81dkU5bjEwME1WR253cW5XbUk5U2poay1LX2RYdzNaLUd4X2JlaVFHLW9GQkVIdFBTSVlESW5XOWZ1dU8xTFEtbWFVT2l5SWZqNjRZYm5jZw?oc=5",
+      "publisher": "www.famtimes.co.kr",
+      "publishedAt": "2026-12-12T04:35:19+00:00",
+      "category": "K-pop",
+      "region": "EN"
+    },
+    {
+      "title": "시니어 하우스, 중요해지는 '운영·서비스 역량' - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vUlB4aVV1b1o1OE44M0ZjUWh0czdSNWE5RW0wYjlEZVdidFVZTlV4Snd6MncyQUJFazBQM2tTOGk3UHhWdGlNd0pWd3NkSUxfaGV0dUNxTUhVT0IwNkpDMGdVYzR3dUhMNVZVbHkwUlM?oc=5",
+      "publisher": "신아일보",
+      "publishedAt": "2026-12-12T02:45:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "The Tech for Better Productivity? You Probably Already Have It. - GovTech",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRk5uUS16SGlDNlJBSlVrWjhzbGlDVnY5OWlSR05mbFBkR1MyZU5TVjFSd1diUDl5OWF3TDNHZ1JQeDdiUTh3QTlQbWZhWjZYeFBUblJoNHUwa1A5a0dhM0R6Mm1aajZqRlZDOXhFVTNQUHZLNG5nb3BpRVd6UVNNZ204SC1ScmItS3BDTHROMFo0VENyZGJF?oc=5",
+      "publisher": "GovTech",
+      "publishedAt": "2026-12-11T23:05:47+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
     {
       "title": "The 6 best AI laptops of 2026 that make your old computer feel outdated - New York Post",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBER2lSSzluQnQ4MldYM2tkcV9LZHZtUTI2WUoybFB0d1NuWXZTUTBvM1ZDTFJwYkdfMHFscHpiaFlqZE4zVng0OG15SUtHN2UycHc?oc=5",
@@ -57,27 +97,11 @@
       "region": "KO"
     },
     {
-      "title": "BTS IN BANGKOK 💜\n \nAfter rocking Taiwan, the Korean boy band made fans thrilled during the Thailand leg of their Arirang World Tour.\n \nThe group will also have a Philippine leg of their much-anticipated tour from March 13 to 14 and on Mar. ",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWEJ0ejlpS1l2V1RRU2hsWWtkN2E1amcxNHVJajFvQ1VMdW9GZE1NY2gxM3dhYXR6dnpoMWYyazFrLVZxZE13NlJ6ZDZ0d1lQTWZqeGlfbGVZX2llZGt6dGZNUWlqN0E2b2tsa0tSMzNYWVZlVHIybFVabjd0M3ROandhYy1BaHg4TmNTRHc0YWpXVmJCWVpwQzFteDdJS1cxVGZJbm5FSU1WQmhuRUp6SDQ2Wkl6ZEdZZUIycUo5dlNRdnlMc2hmeGJDZGliUENJNy1MMUhobw?oc=5",
-      "publisher": "Facebook",
-      "publishedAt": "2026-12-11T11:53:08+00:00",
-      "category": "K-pop",
-      "region": "EN"
-    },
-    {
       "title": "Best Workflow Automation Software for Teams in 2026 - https://www.thekeyword.co/",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91RTlrZV9fZk4xQkgtRmFLUHlEendIVURQcGR5dklGNWFiNjVLRnpQNFlYd1BQeTVxdFFqQ2FMbncyY01QQ2NLQ0g0VE5XTUVxMTc3aEkzTF9TOU5jSXd0UFFkVDlYOWQ4RXdRMmlvUnlLQVk?oc=5",
       "publisher": "https://www.thekeyword.co/",
       "publishedAt": "2026-12-11T11:20:15+00:00",
       "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "Blumfeld in Düsseldorf: Live Comeback and 1999 Album - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUl4OGVRRWxjQTI4NHJlRENuWmlEZGVBWTIwam1vdTE0cFpTMGFQMmpWVXNaWUtDSTdmX3BvOUVGNXdBX0pQemNmMU9TRWl2c2NSZHZOblBvZkM1aDlfbXI3SXFSRTVHRXZELVNQOXFBY3Jwd2pmV3dGLUlQcG1pRTZfWEplWGkySHB6UTFsSTdvUklBM2lmRkFQNTZvYzVoZEtmdVhlV2dGNGFfSHRTQnpkcm54ejQ?oc=5",
-      "publisher": "KarloBag.eu",
-      "publishedAt": "2026-12-11T10:44:00+00:00",
-      "category": "K-pop",
       "region": "EN"
     },
     {
@@ -95,14 +119,6 @@
       "publishedAt": "2026-12-11T10:02:25+00:00",
       "category": "AI·생산성",
       "region": "EN"
-    },
-    {
-      "title": "SHINee 태민, 첫 단독 타이베이 아레나 콘서트! 티켓 800대만부터…설 연휴 팬들과 만난다 - VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjZlpES3pEQXhvNThNQmNBVWJSTzRZdkZnNWJmbXlEM2plX2VZM1IwRURWSFRPZGI5QnF4RmNiaGZDQnMteVd0azlTX1V5RjBjbFMwYWxMRlpURHI3OERST3NHUm9KYVROdy1oMGV2b1VSeDVjREFBdmk5OA?oc=5",
-      "publisher": "VOCO News",
-      "publishedAt": "2026-12-11T08:30:45+00:00",
-      "category": "K-pop",
-      "region": "KO"
     },
     {
       "title": "대구 달성군. ‘2026 지역사회보장협의체 성과공유회’ 개최 - 데일리대구경북뉴스",
@@ -142,6 +158,14 @@
       "publisher": "경남포스트",
       "publishedAt": "2026-12-11T06:18:00+00:00",
       "category": "생활 정보",
+      "region": "KO"
+    },
+    {
+      "title": "[대구소식] 북구, 스마트태그로 치매 어르신 실종 예방 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94aGRPcDJCZXN3SkJCWDdDTkxKdFN1RmF6QlFWVEEzUGlGRWcyRmhIOS1kNWk4T0VSeFVlOG1aU2lMVzhUOE9pcnhoZDFQdHhXZ1gtT1dTM0dySnpnZmJpcNIBYEFVX3lxTE94aGRPcDJCZXN3SkJCWDdDTkxKdFN1RmF6QlFWVEEzUGlGRWcyRmhIOS1kNWk4T0VSeFVlOG1aU2lMVzhUOE9pcnhoZDFQdHhXZ1gtT1dTM0dySnpnZmJpcA?oc=5",
+      "publisher": "연합뉴스",
+      "publishedAt": "2026-12-11T05:54:51+00:00",
+      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -257,14 +281,6 @@
       "region": "EN"
     },
     {
-      "title": "Google AI Ultra Subscribers Gain Direct Access to Gemini 4 in Coding Tools - Small Business Trends",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEZxSUVJbl9yV05HMUhmMnJQaUE5Z3k0eXdROWFVQl96YXJiU1VhM2l3UTd6ZFFxMl9sR2VZamlIR1NObEw4dzBHZTBuZTFUSk1ycVNIVEplV3B5dEdRdDB1V093X19rdzVCazFTbEVlN0ZlRUg5bGF6anA4T0NmY3JjSERSWWYyN05pcTlqUzV5cy15TzhOVGt2RFA1ZE5KSi1WMQ?oc=5",
-      "publisher": "Small Business Trends",
-      "publishedAt": "2026-12-10T19:31:01+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "AXP Uses AI to Turn Travel and Dining Discovery Into New Growth Drivers - TradingView",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd085R0ZiZWtJU1JDdEFSckhNUEMzNVg5WjZXYkg5ZjU5bl92Uzhldzg3dXRwSjE2UzhncW45WVl6OWR0ZjEzbWxRbXFpWnJseDR6YXdJam1FQzNNZTlYeXdMaHFTMkRrZGhNa1d4aTFDdnFWOFNhOWpTQWgzaTBOaTBENG1oNzE0SU5hTGR6WHdUM040Q0RaR1JiX3JCdDItZ2dRMGNLS0t4ZFJCaVBTUFRUSlo2TXprdFNFOWhrSzQyWVMwX0E?oc=5",
       "publisher": "TradingView",
@@ -277,14 +293,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yanc1Q3RrZWhoWnRFSW1DR1Q0R0YtOVVnVnVfSnZfeW95ZDdtVTFEZnQ5WnMyMW5UeW5hZEYzRXVpV25NNVZkQURhMnFWVExnSnZDczVLSzJSZnhJWFdaWkZBcWFjMUtvQXV5Qk80Q1JCQQ?oc=5",
       "publisher": "GameDev.net",
       "publishedAt": "2026-12-10T16:30:11+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "NOTHING LAUNCHES EAR (NOTE) WIRELESS EARBUDS WITH AI RECORDING, SMART TRANSCRIPTION AND UP TO 38 HOURS OF BATTERY LIFE! - Verge Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXVib3hwei11V3RTR2U0WERqQlpmN2hkclZYS2xYbFY4ZlgxUDR1aTlNcHB2OHFSY08yd1dXal9JZl82anNNNHR6OXJfTGY2R3o3djNtb3E5SXlDMkZabUhfWk1kN1ZSeXB6Tmdpc0hMQVVZdnVvU3U5YkMzZkMxZ2Nydm9rMWtYTWw3ZzBlUHpTSXZJS0oxaDlDcmRaNXZWbVRrcWdScjk3OVB0eHQtV0xHa2RqZFNsTmJBbGhDVE1reE9FdFhNVkZmaFFRcWsycDNpT2FwZHcxc2xt?oc=5",
-      "publisher": "Verge Magazine",
-      "publishedAt": "2026-12-10T16:28:30+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -345,6 +353,14 @@
       "region": "EN"
     },
     {
+      "title": "BTS IN BANGKOK 💜\n \nAfter rocking Taiwan, the Korean boy band made fans thrilled during the Thailand leg of their Arirang World Tour.\n \nThe group will also have a Philippine leg of their much-anticipated tour from March 13 to 14 and on Mar. ",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeGdqdWlsQkx3bENKNTlWQjRuaFFWaW8tWXc0X2Y2d0M0YjN1MDBTdUE4OWd2TWZOeTh4RWFENlJXNXZFRkQyNUxxQWVlNzNaM1ctRFZjQjAzQkozbGZYdmgxRHA5UjRvOE1KRVhFalR0WmkxSnBzXzlGX0d3RHFQNjh4YnhVelNNa20wbmRrVE1JdVppR2ptYmh5NlZyRThlZzJ0TEFoNWVrWmN5ZldaZkszNmdiLUlUTUdndWRTbmNSRThsUVlsZkN5T1paT1ZfRGtMSWRHRlY?oc=5",
+      "publisher": "Facebook",
+      "publishedAt": "2026-12-10T11:30:02+00:00",
+      "category": "K-pop",
+      "region": "EN"
+    },
+    {
       "title": "Best new-tab extensions for productivity and discovery - Superpower Daily",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVGRXY0N6TE0wSVp1YWJYU3ZhVk5DR0ZpWDYyTDJIU2N3cG5aUlBVS2pzX1VUUWpjeTdhWXBOTUh4WTFjQnBWQUt3QndKdGtsMllsbldqVzctX3RBV3JqVEFhOW8walFUS1VN?oc=5",
       "publisher": "Superpower Daily",
@@ -359,14 +375,6 @@
       "publishedAt": "2026-12-10T08:44:58+00:00",
       "category": "시니어·복지",
       "region": "KO"
-    },
-    {
-      "title": "The K-Pop Groups You Grew Up With Are Back in 2026 - https://pulpmagazine.com/",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53aWM5QWctTFVhX19yZ0MyZjQtYjdGdEtaSmI4LUhadlctM2NwekRhNUYyRC0xbi1qVTA3a19SSnBsLXRyWTBVdHpOYVdWQQ?oc=5",
-      "publisher": "https://pulpmagazine.com/",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "category": "K-pop",
-      "region": "EN"
     },
     {
       "title": "NewJeans Enters a New Era as a Duo With 2027 Comeback Album - Power 106",
@@ -489,12 +497,12 @@
       "region": "KO"
     },
     {
-      "title": "80세 어르신 ‘10년 더’ 산다 - 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wMnpFa1VUZTFqTGJ3dUZNSGppbDZ4eGttemx1V08yeGViUjF1eTFpSThvY190SnNrNWtuYjl4WWl1anVSV3dDdEhGdzlCRDZSd00zNnZ4N1hXZw?oc=5",
-      "publisher": "경향신문",
-      "publishedAt": "2026-12-09T12:17:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
+      "title": "Mozilla Firefox Introduces Free iOS VPN and Custom AI-Powered Smart Window Pages - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeEZiNDU5TXZKVTQ3Z1M2amNaWVFzM2JxZVBQZEtrVko5bE5MeVlmR2Q2VnNsNGtjeEJHN2hiN05JREE2eElMdU9iOUhIYjdWUGtNX2RWZml3cEpSTUhkaF85cHlTUnNMbUFVb1BnMVRXXzJpUGZEQ1JUbU1RejIwMGNiLU5RdElMNFE4VTVBZmFGb0NCR2RNRm81VTdrc0hoZ01vWVNtcUpEbVFMYTVMaXZXcm9DVmhwZWJ0VzlVQW1nLU85dVJIVzVmZw?oc=5",
+      "publisher": "Tech Times",
+      "publishedAt": "2026-12-09T09:50:31+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
     },
     {
       "title": "아동수당 더 주고 밤에도 아이 돌봐준다…부산, 복지부 아동정책 평가 2관왕 - 문화일보",
@@ -511,22 +519,6 @@
       "publishedAt": "2026-12-09T07:00:30+00:00",
       "category": "K-pop",
       "region": "KO"
-    },
-    {
-      "title": "'천천히 강렬하게' 송혜교 1위·공유 2위…김설현·차승원·이하늬까지 OTT 석권 - 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SLWJNLVRhbEFzSW1fSjlDVnJGOGhFRmpsRVNfVzVwT1pFdUdQaDBfZGlJejhJTG9oMDZXNmt2d0VYRHpRTzRESGxtZHZwcF9zVHFLa045QXdGOFN2XzhzNkNQYVptQmZKblZPU1NidEV1QQ?oc=5",
-      "publisher": "톱스타뉴스",
-      "publishedAt": "2026-12-09T06:17:14+00:00",
-      "category": "연예",
-      "region": "KO"
-    },
-    {
-      "title": "BTS tour revenue — K-Pop Group Breaks Billboard Record with $586M - The Korea Daily",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaMEJtT2s5ek9qcFFKVk9sMnZWR0JxLWFkVzlyVnF1UV9Xb21SRkZOS0tEcTNRU3lHYlppbXlvVEpmY0daX2hWWHVVLW1JenYxclhCWGF3?oc=5",
-      "publisher": "The Korea Daily",
-      "publishedAt": "2026-12-09T06:09:48+00:00",
-      "category": "K-pop",
-      "region": "EN"
     },
     {
       "title": "﻿부당청구 장기요양기관 신고 ‘최대 2억원’ 포상 - 데일리메디",
@@ -551,38 +543,6 @@
       "publishedAt": "2026-12-09T05:29:10+00:00",
       "category": "AI·생산성",
       "region": "EN"
-    },
-    {
-      "title": "‘표절 의혹’에…고현정 예능, ‘최애로그’로 이름은 바꿨다 - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEcUZscWx4OTdZa2RnWWVYTk9SZk5ubVRZVnFNMjktZzRCN040VHZXMmRxRTVaQXdaMC1Yc2k2X2VsMFdEcXZReUExY3BCRzN4YzZEbmhNNVpLRlVfN1HSAWNBVV95cUxQWkk5dldjUXhQNWZQaWgyakNiLTl0SzVKU2pJVlpXWmJ2Q21FSy0tdjJXcFl0bFFwT053Mjc5LTBCNjZNcmhzZ1hoTjVIb2J6d01ZS0VoUWp0aURsVFdkbTd5UXM?oc=5",
-      "publisher": "스포츠경향",
-      "publishedAt": "2026-12-09T04:13:00+00:00",
-      "category": "연예",
-      "region": "KO"
-    },
-    {
-      "title": "NewJeans duo comeback in 2027: Hanni solo, Minji acting - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGZaUWRDanBBU0Z6Y2hDSzEyeWhUcldXbjNmY0g3cEg2ZFllVE9td2VQZG85MHN0N2MyWmVnU05OMUJhQVJBamhzdUFVLXFJWHZ3b04wS3ZQVzVNLVF3UTk4NGF6OUZibF9GRnNpcVd5Q3dOb3VGaDN0c0lqSmFrZzdfYjFEWk1lRkh0V1Z6WmFTalE0aFN6S1ppZ1VyQTdOd2ZSMUh3eGVZRUxaQWJOSUNwdmE4VDA?oc=5",
-      "publisher": "KarloBag.eu",
-      "publishedAt": "2026-12-09T03:13:54+00:00",
-      "category": "K-pop",
-      "region": "EN"
-    },
-    {
-      "title": "Kpop group NewJeans to make a comeback after two years with just two members - Interaksyon",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQzlqUzRQc0dkTkJlV3ZlNktXdkk2ZEc3TjZ5bkhDMC1SMUxZN2t5a0QyOERUZDR3YmM4TjJxaUVWeVhVMm4yRXBveDd1d3owS1Rrd2NGWDZCWFZQbmc2ck9JNndFX2JyWF9hVWdYRE9oX3lWLTV4ZWVFQ2dGWFBaMU9uaWwzMGNYVGdJUkhKQmphSnFxM2tfS1A4bEJraVRFYUIwakdGUXZ0dHNIMHlDLTRhaHhZS0s3TFpqbGtSVzkzdUdrNmxPTkZYTno1NUsxNVNETXBUOA?oc=5",
-      "publisher": "Interaksyon",
-      "publishedAt": "2026-12-09T03:05:47+00:00",
-      "category": "K-pop",
-      "region": "EN"
-    },
-    {
-      "title": "[공식발표] ‘2위→9위’ 한화 코치진 싹 바뀌었다! 강인권 수석-김광삼 투수-김강 타격…장종훈 컴백+정우람 1군 승격 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQjUxaUZEaTFnenlLRml6TzEteDg0dnBSNmZIcTNBMlY4VW56U0VKMllEUktLSWZqaUNIMlNlLUR5Z3Yzb2F4RlVXaG9zV0RKWkNncktsazRyRHdzcXRzbWdMNVlZLTdtSFZqSWl1LVg0dE9udi1aQmU3Tkk2Rk1PY2RPONIBlwFBVV95cUxNQ2ZnZHdOQU0zblNNOVlPN3U1MlFRSExoU2pwYjBnZjlmOXlXZHZjbVZmMURkdHZXZUZvQ1JuSXdXc0xMcWdjcVNxMVhMNEU4eTY4bzQ5TjdhNm9fTk9HYzZFUXBMVmRXZFdBbjczdGVRYWhYYnVLMjIxTmhUcGRueDh1cWphQkVZSmVLXzZSSXVjWExKWkI0?oc=5",
-      "publisher": "Chosunbiz",
-      "publishedAt": "2026-12-09T02:27:00+00:00",
-      "category": "K-pop",
-      "region": "KO"
     },
     {
       "title": "Should Small Teams Use Cloud AI, or Run Agents on a Dell Pro Precision 9 T2? How to Compare Costs - PCMag",
@@ -625,14 +585,6 @@
       "region": "KO"
     },
     {
-      "title": "9 Best Project Management Software for Mac Users in 2027 - TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSRXQzVERTVEN5R3hhaVo5RGVlVGFQYzV2ZTNIYXNKNXVYZUk0a3dqVkxZUkpYQnhqVGNJR3c4Y2RWWDFfTGRNSUYtX3c3SFRDT2RMY0FTbzBaMG5UUE9yZFJGVi1NZFNmZDBXQUlfV2VIc2piWDd4ZjVOSU42a0U?oc=5",
-      "publisher": "TechRepublic",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "양육지원 체계 개편 속도…아동수당 월 20만원으로 확대 - 베이비뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96RVkxUmU0Z2Z3TllLX0QtMXkyUGIxRVJFLXpnMDdkZ2tqT1E1Q3VSZkhwQXE4LV9Ta0xYdmR1ai1fQnZSTGYwYnhoeEpLLTc0ZUNrbGdRX0Z3WTYtNm9mMzJoUk9yWEx4YlhLSA?oc=5",
       "publisher": "베이비뉴스",
@@ -670,14 +622,6 @@
       "publisher": "한국공공정책신문",
       "publishedAt": "2026-12-07T23:51:51+00:00",
       "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "“병원 가려는데 러키다”…일본 고령자 아파트촌 버스가 소통의 장으로 - 한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2tPWkJNWWRKdzdITm5CWG5odUs0Q3FsYnNvcVVFWXk1QVdXaW8wZllCNzlYdVJJc0lPOFluOXJJMjJBdlpPZHIzYkNjcHNXX25VeE1xbXh2dlhtd3pUV3lzUEtMemM0dWVuWTROdXduREdOTGI2bFZrOUhkeXFIcXVR?oc=5",
-      "publisher": "한겨레",
-      "publishedAt": "2026-12-07T23:47:00+00:00",
-      "category": "시니어·복지",
       "region": "KO"
     },
     {
