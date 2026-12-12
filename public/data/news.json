@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T06:39:15.529357+00:00",
+  "fetchedAt": "2026-12-12T12:33:28.560765+00:00",
   "source": "Google News RSS search",
   "sourceType": "headline_discovery_only",
   "collectionVersion": 3,
@@ -10,7 +10,7 @@
     "IT·AI/KO": 0,
     "시니어·복지/KO": 28,
     "생활 정보/KO": 10,
-    "K-pop/EN": 8,
+    "K-pop/EN": 9,
     "K-드라마/EN": 0,
     "AI·생산성/EN": 28
   },
@@ -41,11 +41,35 @@
       "region": "EN"
     },
     {
+      "title": "NouerA Announces Comeback With “TOAST” Mini Album and First Teaser - TechnoSports Media Group",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NamhXN2FWTm1HSTZETGJXamZWdlB0ZHJIQXNOU1RMeWhtWkVPSXNSX1JIUWFUM3p3bXFoN280YXZLb0NCYURiLWdhT3E4VWJmREc0VXp4NGNiUVVvR0E?oc=5",
+      "publisher": "TechnoSports Media Group",
+      "publishedAt": "2026-12-12T03:59:58+00:00",
+      "category": "K-pop",
+      "region": "EN"
+    },
+    {
       "title": "시니어 하우스, 중요해지는 '운영·서비스 역량' - 신아일보",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vUlB4aVV1b1o1OE44M0ZjUWh0czdSNWE5RW0wYjlEZVdidFVZTlV4Snd6MncyQUJFazBQM2tTOGk3UHhWdGlNd0pWd3NkSUxfaGV0dUNxTUhVT0IwNkpDMGdVYzR3dUhMNVZVbHkwUlM?oc=5",
       "publisher": "신아일보",
       "publishedAt": "2026-12-12T02:45:00+00:00",
       "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "Google Chrome tests a redesigned New Tab page with widgets and customizable Classic and Productivity layouts - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGF6d2lwVjFWZDZILXRNZndISEdpVVktbzUzb0J5dDhNZjNSVjdTUzlsRnNud1ZqWkdNdXVrU3MyR2dWcHNRR3BNSl9mZmg5QVBWdTJzT0Q1Vjc5Zk9Fc001MVNtWjFYdnhuQzJQOE9GbUstYzBuQ0JmdXRCLXQ4THRLdDF1RkZvVGY5TFlVVkh2OU1kdFZsVkxOQkVqQUtiT2VEVHg1TVBLSzJBN3RjZTVFNW5na2hWbVdiY09B?oc=5",
+      "publisher": "KarloBag.eu",
+      "publishedAt": "2026-12-12T02:12:02+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "\"컴백 해린·혜인, 3차례 해외 송캠프…뉴진스, 향후 완전체 가능성도\" [공식] - 엑스포츠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZc2cxYVJXYndHRG53aUw3cGpwNzRORlNTQmZnc3hjeUNDcHNhd1VNYXZYVGFVbmFaaGxqQlpDSHYxbDkycGc1X1BBaXNYdWR2eDk2Mg?oc=5",
+      "publisher": "엑스포츠뉴스",
+      "publishedAt": "2026-12-12T01:41:04+00:00",
+      "category": "K-pop",
       "region": "KO"
     },
     {
@@ -63,6 +87,14 @@
       "publishedAt": "2026-12-11T23:00:00+00:00",
       "category": "AI·생산성",
       "region": "EN"
+    },
+    {
+      "title": "아스피린, 심혈관질환 예방약이지만… 고령자 일상적 복용 '위험' - 히트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UaG5wWUVwTkJvbHB5QWdXS0w0TVNHcmZvVXBQZWRLdklvU2l3VEFzWGVXSmpscnJmOGdLc1dpeXZWSzBUNmJWU2lMaGFqSWd1bnEtVFFhbXNCRDIzOGV0VDhnQTduNHd4UjZR?oc=5",
+      "publisher": "히트뉴스",
+      "publishedAt": "2026-12-11T21:07:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
     },
     {
       "title": "Arc is shutting down December 22, and these 5 browsers can replace it - MakeUseOf",
@@ -105,14 +137,6 @@
       "region": "EN"
     },
     {
-      "title": "'배움으로 넓어진 어르신의 세상' - 미디어대전",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wdzk1NGJLd2VDV1FwY290Y0VVb1dicTJUN05JMkN3ZW1BeHdGMndIbk41dlkxWHlNc3J4Y2liVWRaTFZxX3U4MUpFOTRnbUxtR2hETXRWMjlTYU9PVmREbzRvcUVVZw?oc=5",
-      "publisher": "미디어대전",
-      "publishedAt": "2026-12-11T10:06:17+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "I Ranked the 7 Best Free Workflow Management Software for SMBs - G2 Learn Hub",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WYml2Mmc1bkl1aDE4bW5WVnlfR1NMUDFJYThVMldoai1OYVNnOTlMRUk0UkRVY0JaZWNfNTNaZlRJLUhBUWcxd1hLUlhyRlMyLVNRZmFFb0RZYkNwR1RHdThabHFFU2xoMDVHdnh4SEtVM1BRWWhB0gGHAUFVX3lxTE1pYS1ZdTA5YzR5T3JnRDh1NjUyMnZyWTNBMThSWjRFWWxydC1FQXVJWS1SeUNLUDdSU2JraF9JOVhNTlJubHpKa1h3bjNqV0NFSElGUGppenVYcXBMbkFCdjBzRmpleHlxVURZSF8tc1VfT1hqYXBqekNwSTNnd0ZsZmNpUFF4NA?oc=5",
       "publisher": "G2 Learn Hub",
@@ -133,14 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUEZoNXQ5cjdDTXlWZTZjWEZZQ0F0dzhXaTVpWWo1eC1wZzYxTVppdWNnU2QtWGs1bVRmUEhLV05yUnhkd1ZqN29jUFBqM1Jqb0tRWi1hbDRZcmFFd1hKZw?oc=5",
       "publisher": "KBC광주방송",
       "publishedAt": "2026-12-11T07:50:36+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "대한전기산업연합회, 취약계층·어르신 위한 하반기 사회공헌활동 전개 - 전기저널",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yNXlUclZNYjZBeEhmdDF2aU1TUDE3ZHdjN1pVcEMxVGJyRHJUbFA5Uk5iTks2Z0NQazZUVUwxbWJJRGZVamZoUGluX0t0b19hbERXZUVuem9tZE90enNCLVV3?oc=5",
-      "publisher": "전기저널",
-      "publishedAt": "2026-12-11T06:27:23+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -177,6 +193,14 @@
       "region": "KO"
     },
     {
+      "title": "인플루엔자 주간 입원환자 7년 만에 '최다'…고령층 사망 급증 - 메디파나뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RWnNjeXJnQ25sZUx6RHVKQTcyOTAwMzFNbmZuN1pySUR1dUVXaHRkVGZIZDFXU3hHU3lXS1RSSm9aUkRqZzBwTVhVd3BjNm5rb1hwSDNkT3NwWlJ0RlBGOVhGbFk3cEN5Yjl3?oc=5",
+      "publisher": "메디파나뉴스",
+      "publishedAt": "2026-12-11T04:46:14+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "[정책안전리포트]노동자 7만6000명 미청구 퇴직연금 1710억원…수도권 공공주택 5만6000호 모집 계획 - 스포츠 피플 타임즈",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vVFlTbkpLLWRqUG16RHlDTkNQamhITkJBRnpWR0cwaFBMNjhUUC1CQV9FdV9xMGRWZEVjS2lJLTNVOVBrdDBySlgxYngxbnZVa212M1h2NHNrQTNQc3NsMWJncS1XSnhQOWRfQ0VQZXJOMF9pdlpv0gF3QVVfeXFMTW9UWVNuSkstZGpQbXpEeUNOQ1BqaEhOQkFGelZHRzBoUEw2OFRQLUJBX0V1X3EwZFZkRWNLaUktM1U5UGt0MHJKWDFieDFudlVrbXYzWHY0c2tBM1Bzc2wxYmdxLVdKeFA5ZF9DRVBlck4wX2l2Wm8?oc=5",
       "publisher": "스포츠 피플 타임즈",
@@ -209,14 +233,6 @@
       "region": "KO"
     },
     {
-      "title": "공인중개사도 복지 안전망으로…위기가구 발굴 나선다 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pWFFsTVRNck1hUHZ4ODNtVElWVWpYUjVXSHkwYnFnNTJwUExkTnRZLXlrQkJQSTFIQnN2NDBpWDc1TWdVeGd2djB3M3cwQU9OcFNIQUtqb1pEelHSAWBBVV95cUxPenBER2x4eGZJZE1kMm5XdS13cURpVW55MWxHWWtOR2kxeVlaQ1VaY1F0Z0VneDJPc1NpM25xdk5RRUc5RE5EaFRJRzhyWWlkSTZKYkk3YkRVMXQ3NHc0Z0I?oc=5",
-      "publisher": "연합뉴스",
-      "publishedAt": "2026-12-11T01:30:01+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "코웨이라이프솔루션, 유학네트와 맞손…해외유학 상담·수속 할인 제공 - 더파워",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GdjNJODY2d3R6NTFTcDhwdVNDVGxCVjdGZ2MzdFNNX2hkSFNobjFMdEY4U0h3UmZYLTVqaDlLampjZXJNTmk4ZFFYVEx3WHZqTVpMSF9ET3d4QWpFVzdpcGRVUHprdFZBQm5yR3lRbE4wbC1jVGFBcnZnenpmUQ?oc=5",
       "publisher": "더파워",
@@ -225,12 +241,12 @@
       "region": "KO"
     },
     {
-      "title": "Adobe Apps Meet Meta Muse: Features of the AI Integration - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbHBFU211Y2Nwc3g1QTFHYnZHczgxOEd1WGZRR1pGTFBXbFluUWRjbUE0LS1nZm43eVVtNVpvZkJtOTM5WHVaQS1kaDlPeTFQN2pNUG1nU256NTlScTdLT3A0TG4waU1LYkNyc055VGhzMV9aTUE4Zm01aV83Qm9haUxCQVd6eHlrSDlPZG1ZemNLRXU1YUhMQ3E0UHk0U25jSlRBYUhwYWRxUmx1VXZTODkyMW5TeHZuMWRabHd3?oc=5",
-      "publisher": "KarloBag.eu",
-      "publishedAt": "2026-12-11T00:50:09+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
+      "title": "군위군 치유농업 시범사업, 어르신 돌봄 협약으로 이어지다 - 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QQk9jYUJsNnVoYXZmeC1Rd1BTaF9OekQyWXN5cnRMbktrY3ZUeXBQcUxzeW1EUGJ6a1VUZFI5SlFYYWNBdlZMSHNQZW9odTFGRXNlby1iZlhQYncybjkzQlZJZ2Y5QQ?oc=5",
+      "publisher": "데일리대구경북뉴스",
+      "publishedAt": "2026-12-11T01:01:01+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
     },
     {
       "title": "'33.36 Million Followers' IU Suddenly Deletes All Instagram Feed Posts & Sets Following to '0'… Signal for 6th Full-Length Album Comeback? · netizenspill - Howl.Link",
@@ -273,10 +289,10 @@
       "region": "KO"
     },
     {
-      "title": "The R&D adoption gap - AlixPartners",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmEwS3JlQS1LUS1KeUs1cE1KaHZoMWVsenRRSkVwZGFmYlY5eTFxOUcta1BDRU1jamI2UDdTZnM1Mmg4clBwTjBHQjBnd0NKUlc0b2Q3akp3NXpfX2NLWjJlMjNMakZDTXFaemlhX1hDUS0yajV6VEJzbVloVzhuX3R2bDhQRlM4bmlkQWh0X3J1dmhNbGoyM1lJUlk3TnpQSVJzbk1Ibk9kQ29VaFBFQk9xOA?oc=5",
-      "publisher": "AlixPartners",
-      "publishedAt": "2026-12-10T20:37:28+00:00",
+      "title": "Google AI Ultra Subscribers Gain Direct Access to Gemini 4 in Coding Tools - Small Business Trends",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEZxSUVJbl9yV05HMUhmMnJQaUE5Z3k0eXdROWFVQl96YXJiU1VhM2l3UTd6ZFFxMl9sR2VZamlIR1NObEw4dzBHZTBuZTFUSk1ycVNIVEplV3B5dEdRdDB1V093X19rdzVCazFTbEVlN0ZlRUg5bGF6anA4T0NmY3JjSERSWWYyN05pcTlqUzV5cy15TzhOVGt2RFA1ZE5KSi1WMQ?oc=5",
+      "publisher": "Small Business Trends",
+      "publishedAt": "2026-12-10T19:31:01+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -313,6 +329,14 @@
       "region": "EN"
     },
     {
+      "title": "12 projects I vibe-coded with Claude and Codex in 2026 – including my Etsy business - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdHlqQ01jbnVaTnFiLVNSLUpoWHVFU1BhWW04NjdmWUZyTFlCSmhJbVp6WUpZcWR3YWFzT095Mk04Ujl6T1VWYUJHNjg0UENGMWlkMGlEbTM2a1dpbjJGOU9iV0o3XzhJcG1UanRUaXotRm5OYXhhMnBIQkpQekt1TnRTRQ?oc=5",
+      "publisher": "ZDNET",
+      "publishedAt": "2026-12-10T14:36:19+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
       "title": "Best AI Platform for MSPs 2027: 7 Options Compared - Technology Org",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZExXUmFIZjlTb2FNZC15Q1FSUkJEQkdFaWV0NGNGN1Fzd2ZxWkluWVdkTkZJbzVWc0paUU5iRWFyQWpMV0NzRGdmY1RkUmpRYzRFX0UyT01iM2Q5bFNDdDl0Y05UQlI4NXQxZ3lsUGxjRm4tQWhnUE11RzdrRzlLR2dseC0tNjhaTG5YWVYwdjVmQQ?oc=5",
       "publisher": "Technology Org",
@@ -337,14 +361,6 @@
       "region": "EN"
     },
     {
-      "title": "Aicomparison Highlights Its AI Software Comparison Platform and Resources for Business Users - StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOVhaZm5BYUFXaFhDWVJSNDliRlFweDJrTV95MGczUENXUVlUbkFTalM2TGNmVTdFR3kxUGRhcHhtVFBIc2YtR2ExTFVUWU1Zb0JtRW9CWmFhQkFibWVqc1BnWjhjdk9MZkNybXBNMHNzQk5JWTdabWx5ZHpBZWJFRERIWFltQmFySmEzeXVBQmRoVzgxYlQtLUhjN3VuZDZjdlZUMVNVSDdSZWtnTVNZNkNMMG8zQ0tQZFVyZlpwZEtmUld3VXJ5Nlh5VU9MRzdBR0NlVVFMSEdNWk5lSTRUd3VKWkpKQQ?oc=5",
-      "publisher": "StreetInsider",
-      "publishedAt": "2026-12-10T12:15:42+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "Anthropic Launches Claude Explore, Lets Users Claim Unique Usernames - The Mac Observer",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2FVbmdtME9McGhEd1pHT2pZNFJNQzdJdTQ2Ry1wYzcyRnZnbTJuLS1uSjZkNVhOLUFrYjBVT25zTEZfTktFMmxkMHlTUGRGU0F3Y0VNUmVsNkNLUHhWUGFJVUNRSFc0ZXZKWVF6aDBZZS12Wlo1WVJ3REQ1Tmpva29jWXlLTW9seWQ4YzVCNmxvOXh0elI4ZGtkMU95aVFRdUxV?oc=5",
       "publisher": "The Mac Observer",
@@ -358,6 +374,14 @@
       "publisher": "Facebook",
       "publishedAt": "2026-12-10T11:30:02+00:00",
       "category": "K-pop",
+      "region": "EN"
+    },
+    {
+      "title": "Shadow AI: Do you know which tools your team uses? - ESET",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUE42YVBlRTVQSmhXbThIMWFzelR0cEVFMmdrOXI4VU5ya1ZoVFhUOHNhX2s3cHZmSGttaFVxWGxQMFQxTUhTLWtIN3RVU0QzTnpKTklsdmRodkozajhVS0swT2tlUk9MeXh0Z2dHNDAydnY4QngycFhuQV92WlhkWmp2aTFXcjJWS00wYlR6M3FFRUhiWjhRT3k2Qm5ra2xFaUx6VUJfXzdFbk0?oc=5",
+      "publisher": "ESET",
+      "publishedAt": "2026-12-10T11:20:28+00:00",
+      "category": "AI·생산성",
       "region": "EN"
     },
     {
@@ -409,18 +433,18 @@
       "region": "KO"
     },
     {
-      "title": "[2027년 보건복지부 예산] 복지안전매트 강화 - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44V2o3S0hDcFVJYTBZR1FTNjdxMUdCSDUycmg3bnNpWmJxNERCQ3pGc2pjQ2JoanRKc0M3b3dvRHk5MWRHVWVIX09WMFhORlk4SmhTc0tYZGlTblhnczFGLXhGZlMwSmFZWDJSVFVn?oc=5",
-      "publisher": "정책브리핑",
-      "publishedAt": "2026-12-10T00:34:02+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "2027년 주거급여 신청 자격과 금액 | 1인 가구 월세 얼마 받나요? - KB Think",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pc0tkNHF6anhQbmIzQ2d5ZndoXzRoWGdGR0lRNlJhbWNSS1VzbUJ0bWNzTnc0NkdybVZGNUxVVlFYeFpuM3p1Q0I0NkFYdlZZcVk1OGl2MVppTFVkdXZOUE1ucjhFWS1DSVE?oc=5",
       "publisher": "KB Think",
       "publishedAt": "2026-12-10T00:30:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "34억 원 사회적 가치 만든 노인 일자리는? - OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93Qk5EM0d5Tld0RE8zalZfbVdXV1o5bldfZTFIY0JhWml5eUVLR3JrQ0NEV3hmUzR4UFNnWmJDVEtobkZKV04xMUN3X0I4WjdDbVNXNnRuLWZJTmRtQm4tOXpxSWNySTVQUWVuNjMybHVQXzRwOTlj0gF0QVVfeXFMT0VjcUtLVnlGWFRXU29uckhUWHZNalR1Sml2Ml9fT1htbFNsWFJnOXczMjNRMEliSnpxX3ItUEtFVTBoRXpmdW5OVXV0Y3JVSGFTdHhXVTFwcm1MVnViQlBEMXpGMlVOZVZ6c1lYdnF1T3gya0k?oc=5",
+      "publisher": "OhmyNews",
+      "publishedAt": "2026-12-10T00:11:00+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -465,6 +489,14 @@
       "region": "EN"
     },
     {
+      "title": "\"선동정치\" vs \"사과하라\"...'노인 일자리' 놓고 전주시장-진보당 '거센 공방' 왜? - 전북의소리",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rUDJ0bDRiTEtOX0puTmNtRTVLbTQ4UUE0QmxtZEo3cEIwMWF1UHlreG5hZzFuakNXSGczUjVyYVJLRVZ4NXZjejg0dVJEWUpyTUZoemZ4SzA5S2oxLXBjRzg4cHlydUk?oc=5",
+      "publisher": "전북의소리",
+      "publishedAt": "2026-12-09T18:18:39+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "26 apps that made the Mac better in 2026 - 9to5Mac",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44RzBTb24wblZvSF9IR2w1NEg4em9PUGRoZXJYWmkwOHZjcnFNRHNqZERXSlVXdjFPcTVweTBuWjdCdVVKWlZyNEFvbXNuTmN5Z2oyT3pDWWF5Y0ZNazJrTS0xMk0xTEpwSWNkdHRWWEpwbWd6RHhnN2k5cGQ?oc=5",
       "publisher": "9to5Mac",
@@ -481,14 +513,6 @@
       "region": "EN"
     },
     {
-      "title": "부당청구 장기요양기관 신고인에 최대 2억 포상금… - 서귀포방송",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BZDhWcHVsakZzQmx1SGVKdmdFTjBmcHE5TXlTQ19WWHh4SmtoVHQ2UkFGbTlTV0VvUDBzbFZPNzM4ZkdZQjQ5WS1IbkFyWktfRElQU3VHdFZod1ZYb1NFUUNuQUNEQTA?oc=5",
-      "publisher": "서귀포방송",
-      "publishedAt": "2026-12-09T13:14:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "남동발전, 노인일자리로 에너지복지 사각지대 메웠다 - 전기신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sal9pVHNueklXRzRrVGRWbFFMdkw4U1J2MW1BTExRaXVxMWpZWUkzY3V1cEdfOXJoY2Ezb0twenBlRmlkcU9nbHo1V1NLdEY1V2JLdkxVbFRvMFlEYS11Z2NhOTJjLXNDUlpzWNIBcEFVX3lxTE4yUHlFeDhXLURvNnN4NUNoeEpTM0toVE82UmxDU0tJc09nQnpqaDFXel9JNVFUcU01TnFpalRyUVFWa2tqeDBhSWdHT1lfcnIwWFZlQVA1WG5xRnJ5cEw3b1hnMTRjei12OGl1R1Zwelo?oc=5",
       "publisher": "전기신문",
@@ -497,12 +521,20 @@
       "region": "KO"
     },
     {
-      "title": "Mozilla Firefox Introduces Free iOS VPN and Custom AI-Powered Smart Window Pages - Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeEZiNDU5TXZKVTQ3Z1M2amNaWVFzM2JxZVBQZEtrVko5bE5MeVlmR2Q2VnNsNGtjeEJHN2hiN05JREE2eElMdU9iOUhIYjdWUGtNX2RWZml3cEpSTUhkaF85cHlTUnNMbUFVb1BnMVRXXzJpUGZEQ1JUbU1RejIwMGNiLU5RdElMNFE4VTVBZmFGb0NCR2RNRm81VTdrc0hoZ01vWVNtcUpEbVFMYTVMaXZXcm9DVmhwZWJ0VzlVQW1nLU85dVJIVzVmZw?oc=5",
-      "publisher": "Tech Times",
-      "publishedAt": "2026-12-09T09:50:31+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
+      "title": "80세 어르신 ‘10년 더’ 산다 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wMnpFa1VUZTFqTGJ3dUZNSGppbDZ4eGttemx1V08yeGViUjF1eTFpSThvY190SnNrNWtuYjl4WWl1anVSV3dDdEhGdzlCRDZSd00zNnZ4N1hXZw?oc=5",
+      "publisher": "경향신문",
+      "publishedAt": "2026-12-09T12:17:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "근로복지공단 노사 잠정합의, 전면파업 보류 - 매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iOTNIRDltcEpwcXBJdVlpdENZMnFNcktveFcxQndqNkZ3VEVlODE2TlZlOVBuazktbHp1NXdOSWY2aDZ4LXE0V0x1VkNGb21qd05HT3J0eEZZYWFyM0RYWFlVWFozcGZxVkxBZXZNU2E?oc=5",
+      "publisher": "매일노동뉴스",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
     },
     {
       "title": "아동수당 더 주고 밤에도 아이 돌봐준다…부산, 복지부 아동정책 평가 2관왕 - 문화일보",
@@ -513,26 +545,10 @@
       "region": "KO"
     },
     {
-      "title": "NewJeans는 민지와 하니, 두 멤버로 구성된 라인업으로 돌아왔습니다. 두 사람은 각자의 길을 걷고 있습니다. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0FBcV8tazlGTzFnWHR6RzJIckVjNWtNc0hSaERFVkNUNjMxRVRmaFNwRmNHbDdlT1ZlVzh4blRwYXZGQzlwS3NDdmhITl9zQ1hpWEZxb1RrQVJMdnBZdUdRZ21QanpkM3pUaHVSRGdRaFBBdTdRcVVISndWTHk2LVYyaHIxd0NLNF9WcUZpU0dhZmg4TjB5bXN4U0lXVW5BRHFCb3hTQ016WEda?oc=5",
-      "publisher": "Vietnam.vn",
-      "publishedAt": "2026-12-09T07:00:30+00:00",
-      "category": "K-pop",
-      "region": "KO"
-    },
-    {
       "title": "﻿부당청구 장기요양기관 신고 ‘최대 2억원’ 포상 - 데일리메디",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQRzc3YmNlZVRLQjlPWllXcVg2SmFKdkN1eVpuX004bHVULXZUNWVQZFRDY2NVWUMyUVJyX1hONEtJV1ItOGFzT3ZvdVRXS25TWVdVbWVQaVBiS0lXTlVKR2tHQi0zVnE3?oc=5",
       "publisher": "데일리메디",
       "publishedAt": "2026-12-09T06:03:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "영광군, 2027년 노인일자리사업 참여자 2,781명 모집 - 웰페어뉴스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HQnJwNVpPU0NKampzSVhBYTJrRVdHSFF2N0J2X3hiVFNNTUUtM3NsTTF4c0xjUUJXTXhNYVlpdzhVLTB1WkJrX3hJNzVrdEpuelpyOWNScDdqcmo0RkZXMWg3c0hZMGRtNUdoU1N1aw?oc=5",
-      "publisher": "웰페어뉴스",
-      "publishedAt": "2026-12-09T06:02:51+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -549,14 +565,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFQ5alFvYl9KcjNrYWhjejZFRGpEVUVTM0ZQYWp4U1A0cXRna2FNQ3FrRnBnQXN0NFFSY0JtWWdPZHZLdTQwLS05aHpON250LXRqQkRVSU45NGhIV1JETk90MUZicExQSU9PVG1nNnhnMHJidUoxZnhHMkw0bDJlUHhvTmNmamtZVDdtT0NMMzlESFUyeEVQWE50ckdRVE9yYmppeg?oc=5",
       "publisher": "PCMag",
       "publishedAt": "2026-12-08T23:54:51+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "How CentralSquare builds and tests software with AI-driven development - Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc0VfM0RDUWl1cmlRUDZNZkItNnlQN1NnWWJHWTluYjBVU0ZRMlh3bXBMZ1VoSENkSWZmNmZ4d001WkNYN2JFcFh1ZDZWNEFNNVhuTDlJQktFUVJtVTF4VnU3LW1nczhwbHZPWlpKcndzbkltTnItVVJ5WG9SUmZmMmpYSi16UEc4ZG5XVkJMVkpUQnJvN0VPZ0pzb25YcDBiTGp3b1lQSkx6T2FjdnBWR1B6V3RidUtQ?oc=5",
-      "publisher": "Amazon Web Services (AWS)",
-      "publishedAt": "2026-12-08T19:52:51+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -583,6 +591,14 @@
       "publishedAt": "2026-12-08T10:23:55+00:00",
       "category": "생활 정보",
       "region": "KO"
+    },
+    {
+      "title": "9 Best Project Management Software for Mac Users in 2027 - TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSRXQzVERTVEN5R3hhaVo5RGVlVGFQYzV2ZTNIYXNKNXVYZUk0a3dqVkxZUkpYQnhqVGNJR3c4Y2RWWDFfTGRNSUYtX3c3SFRDT2RMY0FTbzBaMG5UUE9yZFJGVi1NZFNmZDBXQUlfV2VIc2piWDd4ZjVOSU42a0U?oc=5",
+      "publisher": "TechRepublic",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
     },
     {
       "title": "양육지원 체계 개편 속도…아동수당 월 20만원으로 확대 - 베이비뉴스",
@@ -617,6 +633,14 @@
       "region": "KO"
     },
     {
+      "title": "울주군, 내년 노인일자리 4천68명 배정…활기찬 노후 지원 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ub1JjN0tEQTdxSXJmSWVoY2t0Z2pkYWVaaVZqdnM3X1BQY3Jta0RtaUFIY3FubW8weUVoX2VRdjVfM2pfbmozN0tPdzRGZDJkWGFldk5VVVRMQlU?oc=5",
+      "publisher": "연합뉴스",
+      "publishedAt": "2026-12-08T01:08:38+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "인터넷 명의자 사망 시 해지와 위약금은? 기가요 등 통신업계의 안내 과제 - 한국공공정책신문",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82aUdSVlh2M05yXzZDTjc0ODRLZ3J2UEU2bjdZbFpvaUFPSVdVZWhTekpYVlgtbm5UNkFrRkhsSHVaSnc?oc=5",
       "publisher": "한국공공정책신문",
@@ -633,18 +657,18 @@
       "region": "KO"
     },
     {
-      "title": "나이보다 경력에 주목! 서울시 '시니어 동행기업'은 어디? - 서울특별시",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qS3Z0NkluUVpvTlZnZGw0bjlkZFJzWWpSZkJkSFR1YVVjMDBlWkxRUXFMNHo2ZWF2U3pFbDRyLXpmNy0tMTRiY1Y1Skt5eXNlOHZKZ0hXSTc?oc=5",
-      "publisher": "서울특별시",
-      "publishedAt": "2026-12-07T04:17:50+00:00",
+      "title": "국회 복지위, 기초연금 차등 지급·아동수당 월 20만원 이상 인상 의결 - M이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sdElhMGtwTjNTeFBtYm1DbkNUUEpMdnNTZGg1aHJkSks3QTJUTGdyTVJPRzNleEVpUzJMNzJiYzRiOVlzOVQ5QmxlbGRBWmxYN3Z2SlhwN2thbVJaSk52WnFJQVBUZDQ?oc=5",
+      "publisher": "M이코노미뉴스",
+      "publishedAt": "2026-12-07T08:53:19+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
     {
-      "title": "거동 불편한 장기요양 어르신, 집에서 자립훈련 받는다 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUWNxMXY2a05iUG1TMmNQRHcxWTc0QkxsUzBpSTlXWGNOamdqS1N1aEx0d0ZmZ09Sa0pZTDRnYWhwWnpnaXAyX1Axc3UwOENEVFYxdGlBUGJPMEXSAWBBVV95cUxOZThXMDU0RG1kanQxNkRiZGhVQm95ZUl6NEJtaGNDaUFrSTFBTDRpRjZhZUJjazBvZzJNdmNldUM3WmVZT3BKcFpaR2w1dUU3QlVWZ21sdU4zbDd1R1BuR2I?oc=5",
-      "publisher": "연합뉴스",
-      "publishedAt": "2026-12-07T01:36:34+00:00",
+      "title": "나이보다 경력에 주목! 서울시 '시니어 동행기업'은 어디? - 서울특별시",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qS3Z0NkluUVpvTlZnZGw0bjlkZFJzWWpSZkJkSFR1YVVjMDBlWkxRUXFMNHo2ZWF2U3pFbDRyLXpmNy0tMTRiY1Y1Skt5eXNlOHZKZ0hXSTc?oc=5",
+      "publisher": "서울특별시",
+      "publishedAt": "2026-12-07T04:17:50+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -654,22 +678,6 @@
       "publisher": "CBC뉴스",
       "publishedAt": "2026-12-05T15:00:00+00:00",
       "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "어르신에겐 고면역 백신…내년 국가예방접종 뭐가 달라지나 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04bFk3ZTlXdmFTN1EwNDQxaVdaV2xtb3dYVGNUcEpSUXBwZm8za1pjUXFXZ0YzaXNJWnNDOWg4cmRITHZSbmVWZE1rR1lnZ1VNeldTRE15SHhJUFE?oc=5",
-      "publisher": "KBS 뉴스",
-      "publishedAt": "2026-12-05T12:20:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "2027년 아동수당·부모급여: 최대 2000만 원 + 월 60만 원 받을 수 있어요 👶 - 뉴닉",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FTVZpNndUc3doV0NnVWhISGZiQ3ZDaGJjZGFrQ0JhMjMyOHBreUQtTDdrQTZVTVFDVnNjREpONURyWUM5YWJpR2JBV242ZlUybWRMVEdn?oc=5",
-      "publisher": "뉴닉",
-      "publishedAt": "2026-12-05T09:00:00+00:00",
-      "category": "시니어·복지",
       "region": "KO"
     }
   ],
