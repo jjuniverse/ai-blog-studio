@@ -1,22 +1,34 @@
 {
-  "generatedAt": "2026-12-13T12:33:54.580454+00:00",
+  "generatedAt": "2026-12-13T18:30:19.083616+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-13T12:33:54.580454+00:00"
+      "lastSuccessAt": "2026-12-13T18:30:19.083616+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-13T12:33:54.580454+00:00"
+      "lastSuccessAt": "2026-12-13T18:30:19.083616+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "AI가 그리는 MBTI별 이상형｜여자·남자 얼굴과 전신룩 16유형",
+      "url": "https://blog.naver.com/todaypickkr/224514978884?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-13T15:56:54+00:00"
+    },
+    {
+      "channel": "naver",
+      "title": "휴대폰으로 종이 문서 찍어 PDF 만드는 법｜아이폰·갤럭시",
+      "url": "https://blog.naver.com/todaypickkr/224514939311?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-13T15:04:56+00:00"
+    },
     {
       "channel": "naver",
       "title": "카톡 용량 줄이기｜캐시 삭제하면 대화도 지워질까?",
@@ -306,16 +318,16 @@
       "publishedAt": "2026-11-22T03:30:01+00:00"
     },
     {
-      "channel": "naver",
-      "title": "전기요·탄소매트 가성비 BEST 4 — 25,330원부터 퀸 사이즈까지 실제 가격 비교",
-      "url": "https://blog.naver.com/todaypickkr/224486321397?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-21T12:06:21+00:00"
+      "channel": "tistory",
+      "title": "카카오톡 PC버전 로그인 안됨 — 인증번호부터 기기 5대 초과까지 원인별 해결",
+      "url": "https://blog83848.tistory.com/93",
+      "publishedAt": "2026-12-13T15:27:03+00:00"
     },
     {
-      "channel": "naver",
-      "title": "2026 블랙프라이데이 삼성 vs LG 가전 — 삼성위크·엘지닷 쿠폰·카드 혜택 비교",
-      "url": "https://blog.naver.com/todaypickkr/224486279514?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-21T11:16:07+00:00"
+      "channel": "tistory",
+      "title": "아이폰 카카오톡 용량 줄이기 — 대화는 그대로, 캐시만 지우는 순서",
+      "url": "https://blog83848.tistory.com/92",
+      "publishedAt": "2026-12-13T15:04:53+00:00"
     },
     {
       "channel": "tistory",
@@ -364,18 +376,6 @@
       "title": "택배 송장 지우개 추천｜송장 그냥 버리면 위험한 이유와 종류별 비교",
       "url": "https://blog83848.tistory.com/84",
       "publishedAt": "2026-12-06T01:33:53+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "도시가스 앱 가스앱 설치·연결부터 자동이체·캐시 혜택까지",
-      "url": "https://blog83848.tistory.com/83",
-      "publishedAt": "2026-12-05T02:24:54+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "카톡 단톡방 조용히 나가기 — 옵션 안 뜨는 6가지와 초대거부 차이",
-      "url": "https://blog83848.tistory.com/82",
-      "publishedAt": "2026-12-05T02:24:40+00:00"
     }
   ]
 }
