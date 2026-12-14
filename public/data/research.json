@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T01:25:43.860754+00:00",
+  "updatedAt": "2026-12-14T01:28:02.576588+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-12-05": 3,
     "2026-12-06": 3,
     "2026-12-07": 3,
     "2026-12-08": 3,
@@ -11,10 +10,170 @@
     "2026-12-10": 3,
     "2026-12-11": 3,
     "2026-12-12": 3,
-    "2026-12-13": 3
+    "2026-12-13": 3,
+    "2026-12-14": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "f4c16f1e151074",
+      "title": "03화 AI로 툴을 만드는 시대, HR의 '정리정돈'",
+      "category": "IT·AI",
+      "region": "KO",
+      "researchedAt": "2026-12-14T01:27:59.300992+00:00",
+      "topic": "브런치 글 「03화 AI로 툴을 만드는 시대, HR의 '정리정돈'」",
+      "summary": "제공된 제목과 매체를 바탕으로 해당 브런치 글을 검색했으나, 제목과 일치하는 원문이나 내용을 확인할 수 있는 공식 페이지를 찾지 못했습니다. 따라서 글의 구체적인 주장이나 사실관계는 요약하지 않습니다.",
+      "keyFacts": [],
+      "openQuestions": [
+        "정확한 브런치 글 URL 또는 작가명을 확인할 수 있나요?",
+        "제목 표기나 회차 정보가 원문과 정확히 일치하나요?"
+      ],
+      "officialSourceSuggested": false,
+      "sources": [
+        {
+          "url": "https://brunch.co.kr/brunchbook/contentengine",
+          "title": ""
+        },
+        {
+          "url": "https://brunch.co.kr/magazine/plusclovusiness",
+          "title": ""
+        },
+        {
+          "url": "https://brunch.co.kr/?redirectUrl=%2F%40freeman3102%2F26%2Fwrite&signin=",
+          "title": ""
+        },
+        {
+          "url": "https://brunch.co.kr/?redirectUrl=%2F%40a297903142a143e%2F163%2Fwrite&signin=",
+          "title": ""
+        },
+        {
+          "url": "https://brunch.co.kr/?redirectUrl=%2F%40clairenechaehee%2F40%2Fwrite&signin=",
+          "title": ""
+        },
+        {
+          "url": "https://brunch.co.kr/?trk=public_profile_project-title",
+          "title": ""
+        },
+        {
+          "url": "https://brunch.co.kr/?redirectUrl=%2F%40a297903142a143e%2F167%2Fwrite&signin=",
+          "title": ""
+        },
+        {
+          "url": "https://brunch.co.kr/?redirectUrl=%2F%40ryansmchoi%2F246%2Fwrite&signin=",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 1,
+      "status": "insufficient_evidence"
+    },
+    {
+      "candidateId": "b20f698e7f7d33",
+      "title": "현혹 공개일·몇부작?",
+      "category": "연예",
+      "region": "KO",
+      "researchedAt": "2026-12-14T01:27:50.636571+00:00",
+      "topic": "드라마 ‘현혹’ 공개일·몇부작",
+      "summary": "‘현혹’은 2027년 1월 6일 디즈니+에서 공개될 예정입니다. 총 9부작이라는 보도가 있지만, 디즈니+ 공식 작품 페이지에는 회차 수와 공개 일정이 표시되지 않아 공식 확인된 정보로 단정하기 어렵습니다.",
+      "keyFacts": [
+        "공개일: 2027년 1월 6일. 연합뉴스는 디즈니+ 발표를 인용해 공개일을 보도했습니다. ([yna.co.kr](https://www.yna.co.kr/view/AKR20261124043300005?utm_source=openai))",
+        "디즈니+ 공식 작품 페이지는 ‘현혹’을 시리즈로 소개하고 수지·김선호 출연을 명시하지만, 회차 수는 기재하지 않았습니다. ([disneyplus.com](https://www.disneyplus.com/ko-kr/browse/entity-7b13be11-573f-4704-81ea-645c91c6ccae?utm_source=openai))",
+        "bnt뉴스는 9부작이라는 보도가 있다고 전하면서, 디즈니+ 공식 발표에는 회차 수가 명시되지 않았다고 보도했습니다. ([img.bntnews.co.kr](https://img.bntnews.co.kr/article/view/bnt202612140070?utm_source=openai))"
+      ],
+      "openQuestions": [
+        "총 9부작 여부와 회차별 공개 일정이 디즈니+ 또는 제작사에 의해 공식 확정·발표됐는지 추가 확인이 필요합니다."
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612140070",
+          "title": ""
+        },
+        {
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612110115",
+          "title": ""
+        },
+        {
+          "url": "https://img.bntnews.co.kr/article/list/bnt000000000?page=5",
+          "title": ""
+        },
+        {
+          "url": "https://view.athatbuilding.com/hyunhok-live/",
+          "title": ""
+        },
+        {
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612020121",
+          "title": ""
+        },
+        {
+          "url": "https://www2.bntnews.co.kr/article/view/bnt202611240126",
+          "title": ""
+        },
+        {
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612070067",
+          "title": ""
+        },
+        {
+          "url": "https://entbrief.com/drama/portraits-of-delusion-2027/",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 13,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "9d78cb56723b7e",
+      "title": "[공식] 육성재, 겨울 발라드로 컴백…13일 신곡 ‘발걸음’ 발표",
+      "category": "K-pop",
+      "region": "KO",
+      "researchedAt": "2026-12-14T01:27:44.359620+00:00",
+      "topic": "육성재 디지털 싱글 ‘발걸음’ 발표",
+      "summary": "보도에 따르면 육성재는 2026년 12월 13일 오후 6시 디지털 싱글 ‘발걸음’을 발표했다. 이별 뒤 각자의 길을 걷는 상대의 앞날을 축복하는 서정적인 발라드로 소개됐으며, 12월 11일 팬미팅에서 무대를 먼저 선보였다. 검색 결과에서 소속사 공식 공지는 확인하지 못했다.",
+      "keyFacts": [
+        "JTBC 보도는 발매 시점을 2026년 12월 13일 오후 6시로 전했다. ([news.jtbc.co.kr](https://news.jtbc.co.kr/article/NB12332740?utm_source=openai))",
+        "곡은 이별 후 상대의 앞날을 축복하는 발라드로 소개됐다. ([news.jtbc.co.kr](https://news.jtbc.co.kr/article/NB12332692?utm_source=openai))",
+        "육성재는 12월 11일 단독 팬미팅에서 곡을 처음 공개한 것으로 보도됐다. ([cbci.co.kr](https://www.cbci.co.kr/news/articleView.html?idxno=635716&utm_source=openai))"
+      ],
+      "openQuestions": [
+        "소속사 또는 공식 음원 플랫폼의 발매 공지를 추가로 확인할 필요가 있다."
+      ],
+      "officialSourceSuggested": false,
+      "sources": [
+        {
+          "url": "https://m.ezday.co.kr/bbs/view_board.html?q_id_info=1351&q_sq_board=9864264&srh%5Bpage%5D=1&srh%5Bscal%5D=20&srh%5Bsort%5D=date",
+          "title": ""
+        },
+        {
+          "url": "https://news.jtbc.co.kr/article/NB12332740",
+          "title": ""
+        },
+        {
+          "url": "https://www.tenasia.co.kr/article/2026121365244",
+          "title": ""
+        },
+        {
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635716",
+          "title": ""
+        },
+        {
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635838",
+          "title": ""
+        },
+        {
+          "url": "https://news.jtbc.co.kr/article/NB12332692",
+          "title": ""
+        },
+        {
+          "url": "https://www.slist.kr/news/articleView.html?idxno=789189",
+          "title": ""
+        },
+        {
+          "url": "https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02007366645677864",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 15,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "337b65ea77e756",
       "title": "타이 응우옌: 지역 경찰이 주민들에게 결의안 57호를 전달합니다.",
@@ -1013,141 +1172,6 @@
         }
       ],
       "distinctSourceDomains": 11,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "d8d94ff707325b",
-      "title": "‘무빙’ 시즌2, 대본 리딩 영상 먼저 공개했다…2027년 예고, 날짜는 아직",
-      "category": "연예",
-      "region": "KO",
-      "researchedAt": "2026-12-07T01:19:25.728171+00:00",
-      "topic": "무빙 시즌2 대본 리딩 영상 공개 및 공개 일정",
-      "summary": "디즈니+ 오리지널 드라마 '무빙' 시즌2의 대본 리딩 영상이 2026년 5월 17일 공식 채널을 통해 공개되었으며, 공개 연도는 2027년으로 예정되어 있으나 구체적인 날짜는 아직 발표되지 않았습니다.",
-      "keyFacts": [
-        "2026년 5월 17일 디즈니+ 공식 채널을 통해 시즌2 대본 리딩 영상 공개",
-        "공개 연도는 2027년으로 예정, 구체적인 날짜는 미정",
-        "2026년 11월 18일 디즈니+ 미디어데이에서 시즌2 공개 연도 발표",
-        "류승룡 배우는 시즌2 촬영이 내년 4월까지 진행될 예정이며, 내후년 공개될 것으로 예상",
-        "시즌2 출연진으로 류승룡, 고윤정, 류혜영 등이 합류 예정"
-      ],
-      "openQuestions": [
-        "시즌2의 정확한 공개 날짜는 언제일까?",
-        "시즌2의 전체 출연진은 누구인가?",
-        "시즌2의 제작진은 누구인가?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://m.wikitree.co.kr/articles/1180810?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://ui-tricks.netlify.app/daumSearch/search?DA=DCC&nzq=2026%EB%85%84+12%EC%9B%94+7%EC%9D%BC+%EC%BC%80%EC%9D%B4%EB%B8%94+%EB%93%9C%EB%9D%BC%EB%A7%88+%ED%8E%B8%EC%84%B1%ED%91%9C&q=2027+%EB%93%9C%EB%9D%BC%EB%A7%88+%EB%AA%A9%EB%A1%9D&w=tot&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.fomos.kr/broadcast/article_view?bbs_id=3&indexno=2019651&lurl=%2Fbroadcast%2Farticle_list%3Fbbs_id%3D3%26fkey%3Dtitle%252Ccontents%252Cnick_name%26from_mobile%3D1%26fword%3D%26page%3D705&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://fr103.h-vspo.com/board_free/view/33247/offset/780/limit/20.cat?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://h-vspo.com/board_free/view/33247/offset/660/limit/20.cat?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://fr103.h-vspo.com/board_free/view/33247/offset/800/limit/20.cat?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://h-vspo.com/board_free/view/33247/offset/1080/limit/20.cat?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://entertainment.theplace.io.kr/moving-season2-release-schedule-filming/?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 10,
-      "status": "needs_human_review"
-    },
-    {
-      "candidateId": "709753d9ee0481",
-      "title": "안동시지역사회보장협의체, 경북 고독사․사회적 고립 예방 우수사례 공모전 ‘최우수상’ 수상",
-      "category": "시니어·복지",
-      "region": "KO",
-      "researchedAt": "2026-12-07T01:19:22.910156+00:00",
-      "topic": "안동시지역사회보장협의체, 경북 고독사․사회적 고립 예방 우수사례 공모전 ‘최우수상’ 수상",
-      "summary": "안동시지역사회보장협의체가 경상북도에서 주최한 고독사 및 사회적 고립 예방 우수사례 공모전에서 최우수상을 수상했습니다. 이 공모전은 지역사회 복지 향상을 위한 우수 사례를 발굴하고 공유하기 위해 개최되었습니다. 안동시지역사회보장협의체는 지역 주민들의 고독사 및 사회적 고립 문제를 예방하기 위한 다양한 프로그램과 활동을 통해 높은 평가를 받았습니다.",
-      "keyFacts": [
-        "안동시지역사회보장협의체, 경상북도 고독사 및 사회적 고립 예방 우수사례 공모전 최우수상 수상",
-        "공모전 목적: 지역사회 복지 향상을 위한 우수 사례 발굴 및 공유",
-        "안동시지역사회보장협의체, 지역 주민들의 고독사 및 사회적 고립 문제 예방을 위한 다양한 프로그램과 활동 수행"
-      ],
-      "openQuestions": [
-        "안동시지역사회보장협의체가 수행한 구체적인 프로그램과 활동은 무엇인가요?",
-        "공모전에서 최우수상을 수상한 다른 사례들은 어떤 것들이 있었나요?"
-      ],
-      "officialSourceSuggested": false,
-      "sources": [],
-      "distinctSourceDomains": 0,
-      "status": "insufficient_evidence"
-    },
-    {
-      "candidateId": "180dd9cd6e5d2e",
-      "title": "인터넷 이전설치 불가 시 위약금은? 기가요 등 통신 판매업계의 안내 과제",
-      "category": "생활 정보",
-      "region": "KO",
-      "researchedAt": "2026-12-07T01:19:18.877853+00:00",
-      "topic": "인터넷 이전설치 불가 시 위약금 관련 통신사 안내",
-      "summary": "이전설치가 불가능한 경우, 통신사들은 위약금 면제 또는 감면을 제공할 수 있습니다. 예를 들어, 건물주 반대로 서비스 제공이 불가할 경우 50%의 위약금을 감면하는 약관을 가진 통신사도 있습니다. ([kmcc.go.kr](https://www.kmcc.go.kr/download.do?fileSeq=61186&utm_source=openai#page=60)) 또한, 해외 이주나 장기 유학 등의 사유로 서비스 제공이 불가능한 경우에도 위약금 면제 대상이 될 수 있습니다. ([kmcc.go.kr](https://www.kmcc.go.kr/download.do?fileSeq=48425&utm_source=openai#page=65)) 그러나 이러한 면제나 감면은 통신사의 약관과 개별 상황에 따라 다를 수 있으므로, 정확한 정보는 해당 통신사와 직접 확인하는 것이 중요합니다.",
-      "keyFacts": [
-        "건물주 반대로 서비스 제공이 불가할 경우 50%의 위약금을 감면하는 약관을 가진 통신사도 있음.",
-        "해외 이주나 장기 유학 등의 사유로 서비스 제공이 불가능한 경우 위약금 면제 대상이 될 수 있음.",
-        "위약금 면제나 감면은 통신사의 약관과 개별 상황에 따라 다를 수 있음."
-      ],
-      "openQuestions": [
-        "각 통신사의 위약금 면제 및 감면 정책은 어떻게 다를까?",
-        "이전설치 불가 시 위약금 면제나 감면을 받기 위한 절차는 무엇인가?"
-      ],
-      "officialSourceSuggested": true,
-      "sources": [
-        {
-          "url": "https://www.eanews.kr/news/1068418?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.kdnp.org/news/890160?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.consumuch.com/news/articleView.html?idxno=71945&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.consumuch.com/news/articleView.html?idxno=77530&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://www.consumuch.com/news/articleView.html?idxno=70230&utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://albup.co.kr/lawyers/son-su-hyeok/articles/554/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://internettermsguide.com/faq/relocation-fee/?utm_source=openai",
-          "title": ""
-        },
-        {
-          "url": "https://internettermsguide.com/case/moving-lower-speed/?utm_source=openai",
-          "title": ""
-        }
-      ],
-      "distinctSourceDomains": 8,
       "status": "needs_human_review"
     }
   ]
