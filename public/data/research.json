@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T01:24:34.091223+00:00",
+  "updatedAt": "2026-12-16T01:17:52.006970+00:00",
   "maxDailyCalls": 3,
   "dailyAttempts": {
-    "2026-12-07": 3,
     "2026-12-08": 3,
     "2026-12-09": 3,
     "2026-12-10": 3,
@@ -11,10 +10,180 @@
     "2026-12-12": 3,
     "2026-12-13": 3,
     "2026-12-14": 3,
-    "2026-12-15": 3
+    "2026-12-15": 3,
+    "2026-12-16": 3
   },
   "note": "Public AI-assisted research leads; not verified facts, not automatic publication approval.",
   "entries": [
+    {
+      "candidateId": "e4dcc5537f1851",
+      "title": "[공식]2인조 컴백..뉴진스 'Ditto' 스포티파이 10억 스트리밍",
+      "category": "K-pop",
+      "region": "KO",
+      "researchedAt": "2026-12-16T01:17:43.409034+00:00",
+      "topic": "뉴진스 ‘Ditto’ 스포티파이 10억 스트리밍 및 2인 체제 컴백 보도",
+      "summary": "스타뉴스는 2026년 12월 15일 ‘Ditto’가 스포티파이 누적 10억 스트리밍을 넘었고, 뉴진스가 2인 체제로 컴백할 예정이라고 보도했다. 독립 보도도 스트리밍 돌파 소식을 전했으나, 스포티파이나 소속사의 직접 발표는 이번 검색에서 확인하지 못했다.",
+      "keyFacts": [
+        "코리아타임스는 2026년 12월 15일 ‘Ditto’가 스포티파이 10억 스트리밍을 돌파해 뉴진스의 두 번째 해당 곡이 됐다고 보도했다.",
+        "스타뉴스는 2026년 12월 15일 해린·혜인의 2인 체제 컴백을 예고하는 제목으로 보도했다.",
+        "‘2인조 컴백’은 스트리밍 성과와 별개의 활동 관련 주장으로, 해당 기사 제목만으로 세부 사항을 확정하기 어렵다."
+      ],
+      "openQuestions": [
+        "스포티파이 또는 어도어의 직접 발표·공식 자료가 있는가?",
+        "2인 체제 컴백의 구체적인 시기와 참여 멤버를 소속사가 공식 확인했는가?"
+      ],
+      "officialSourceSuggested": false,
+      "sources": [
+        {
+          "url": "https://www.starnewskorea.com/music/2026/12/15/2026121509031564708",
+          "title": ""
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261215/newjeans-scores-2nd-spotify-billion-stream-hit-with-ditto",
+          "title": ""
+        },
+        {
+          "url": "https://www.starnewskorea.com/entertainment/music",
+          "title": ""
+        },
+        {
+          "url": "https://sports.khan.co.kr/en/article/202612121032007",
+          "title": ""
+        },
+        {
+          "url": "https://www.starnewskorea.com/star/2026/12/12/2026121210085198854",
+          "title": ""
+        },
+        {
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/13/VRSNVXXIYBFZNLW4NQJ56EFROY/",
+          "title": ""
+        },
+        {
+          "url": "https://billboard.com.br/newjeans-ditto-1-bilhao-streams-spotify/",
+          "title": ""
+        },
+        {
+          "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=232420",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 16,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "39a7692b22eb02",
+      "title": "김천시 양금동 지역사회보장협의체, 저소득층의 따뜻한 겨울나기 지원",
+      "category": "시니어·복지",
+      "region": "KO",
+      "researchedAt": "2026-12-16T01:17:34.676683+00:00",
+      "topic": "김천시 양금동 지역사회보장협의체의 저소득층 겨울나기 지원",
+      "summary": "2026년 12월 15일 보도에 따르면 양금동 지역사회보장협의체가 ‘포근포근 온기나눔’ 행사를 열어 취약계층 26가구에 겨울 이불을 전달했다. 협의체 위원장이 이불 26채를 기증했고, 위원들이 대상 가구를 찾아 이불 전달과 안부 확인을 진행했다. 김천시 공식 원문은 검색에서 확인되지 않았다. ([pressian.com](https://www.pressian.com/pages/articles/2026121511595305037?utm_source=openai))",
+      "keyFacts": [
+        "보도일은 2026년 12월 15일이다. ([pressian.com](https://www.pressian.com/pages/articles/2026121511595305037?utm_source=openai))",
+        "양금동 지역사회보장협의체가 취약계층 26가구에 겨울 이불을 전달했다고 보도됐다. ([pressian.com](https://www.pressian.com/pages/articles/2026121511595305037?utm_source=openai))",
+        "협의체 위원장이 이불 26채를 기증했으며, 위원들은 가정을 방문해 이불을 전달하고 안부를 살폈다고 보도됐다. ([pressian.com](https://www.pressian.com/pages/articles/2026121511595305037?utm_source=openai))"
+      ],
+      "openQuestions": [
+        "김천시 또는 양금동 행정복지센터의 공식 보도자료에서 행사일과 지원 내용을 확인할 필요가 있다."
+      ],
+      "officialSourceSuggested": false,
+      "sources": [
+        {
+          "url": "https://gyeongnampost.com/region/gyeongbuk/%EA%B9%80%EC%B2%9C%EC%8B%9C",
+          "title": ""
+        },
+        {
+          "url": "https://www.koreanewsone.com/article/cmwbu3afm008g0974wz0ebl2y",
+          "title": ""
+        },
+        {
+          "url": "https://www.pressian.com/pages/nation-dk-list/m?page=4",
+          "title": ""
+        },
+        {
+          "url": "https://www.gc.go.kr/download/main/sub01/jaejung/20250828/01.pdf#page=216",
+          "title": ""
+        },
+        {
+          "url": "https://www.gc.go.kr/download/main/sub01/yesan/2026/28.pdf#page=15",
+          "title": ""
+        },
+        {
+          "url": "https://www.gc.go.kr/design/mayor/download/minseon8gi_detail/3-6.pdf#page=9",
+          "title": ""
+        },
+        {
+          "url": "https://www.gc.go.kr/design/mayor/download/minseon8gi_detail/3-6.pdf#page=3",
+          "title": ""
+        },
+        {
+          "url": "https://www.gc.go.kr/download/main/sub01/jaejung/20250828/05.pdf#page=29",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 8,
+      "status": "needs_human_review"
+    },
+    {
+      "candidateId": "6dd3622f61d6bf",
+      "title": "[달라지는 것] 전화 한 통이면 AI가 KTX 예매까지…국민 AI 시대 열린다",
+      "category": "생활 정보",
+      "region": "KO",
+      "researchedAt": "2026-12-16T01:17:15.510983+00:00",
+      "topic": "대국민 AI 서비스 ‘모두의 AI’ 출시와 KTX 예매 기능",
+      "summary": "정부와 SK텔레콤·카카오·KT가 추진한 ‘모두의 AI’가 2026년 12월 15일 서비스를 시작했다. 전화·문자·카카오톡·TV 등으로 AI를 이용하고 KTX 예매와 공공서비스 등을 지원한다는 계획이다. 다만 출시 첫날 일부 서비스에서 접속·검색 오류가 보도됐으며, 전화로 실제 예매가 가능한지 등 기능별 이용 범위와 안정성은 확인이 더 필요하다.",
+      "keyFacts": [
+        "과학기술정보통신부는 SK텔레콤의 ‘에이닷올’, 카카오의 ‘톡톡박사’, KT의 ‘이음큐브’를 12월 15일 오전 10시부터 이용할 수 있다고 안내했다.",
+        "정부 안내에 따르면 이용 채널은 앱·웹 외에 SKT·KT 전화·문자, 카카오톡, KT TV를 포함한다.",
+        "정부는 KTX 예매, 증명서 발급, 한글 문서 편집, 공공시설 예약 및 맞춤형 공공혜택 안내·신청 지원을 서비스 기능으로 소개했다.",
+        "코레일은 12월 2일 ‘모두의 AI’에 열차 승차권 예매 서비스를 제공한다고 발표했다.",
+        "연합뉴스는 출시 첫날 KT·카카오 서비스의 일시적 오류·검색 제한과 SKT 서비스의 접속 오류·답변 지연을 보도했다.",
+        "국민일보의 출시 당일 이용 사례에서는 카카오톡 ‘톡톡박사’의 KTX 예매가 가능했으나, 에이닷올은 전화로 예매를 진행하지 못했다고 보도했다."
+      ],
+      "openQuestions": [
+        "서비스별로 전화·문자만으로 KTX 승차권 검색부터 결제·발권까지 완료할 수 있는 범위는 무엇인가?",
+        "출시 첫날 발생한 오류 이후 서비스 안정성과 기능별 성공률이 어떻게 개선되는가?",
+        "AI가 예매·증명서 발급 등 민감한 업무를 실행할 때 이용자 확인, 본인 인증 및 개인정보 보호 절차는 어떻게 작동하는가?",
+        "무료 이용 범위와 향후 유지 조건은 무엇인가?"
+      ],
+      "officialSourceSuggested": true,
+      "sources": [
+        {
+          "url": "https://www.ibabynews.com/news/articleView.html?idxno=158288",
+          "title": ""
+        },
+        {
+          "url": "https://www.ikoreanspirit.com/news/articleView.html?idxno=88768",
+          "title": ""
+        },
+        {
+          "url": "https://www.hankyung.com/article/2026120253961",
+          "title": ""
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261214096300017?section=industry%2Ftechnology-science",
+          "title": ""
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=f4LCZ_YI4sA",
+          "title": ""
+        },
+        {
+          "url": "https://www.welfarenews.net/news/articleView.html?idxno=213536",
+          "title": ""
+        },
+        {
+          "url": "https://www.imaeil.com/page/view/2026121511224597193",
+          "title": ""
+        },
+        {
+          "url": "https://www.ibabynews.com/news/articleList.html?sc_serials=SRN6%2CSRN43%2CSRN33%2CSRN23%2CSRN46%2CSRN24",
+          "title": ""
+        }
+      ],
+      "distinctSourceDomains": 18,
+      "status": "needs_human_review"
+    },
     {
       "candidateId": "7e74928b09973e",
       "title": "BTS ARIRANG Kuala Lumpur: Night 2 Show Time, Setlist & LRT Guide – Jirasi.com",
