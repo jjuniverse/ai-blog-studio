@@ -9,3 +9,7 @@ out/
 # Cloudflare Worker local secrets
 .dev.vars*
 worker/.dev.vars*
+
+# Generated D1 deployment configuration
+worker/wrangler.creator.toml
+worker/.wrangler/

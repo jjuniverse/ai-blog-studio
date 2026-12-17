@@ -67,3 +67,7 @@ Manual testing: go to [Research top news candidates Actions](https://github.com/
 ## English image cards
 
 When the **Tistory · English** channel is selected, the three locally rendered PNG cards use English-only visible labels, headlines, categories, takeaways and captions. Korean Naver/Tistory cards remain unchanged. English card takeaways are parsed from the `Three Key Takeaways` section of the English draft. Review exported graphics and article claims before publishing.
+
+## AI Creator Studio v1 (renewal)
+
+The primary interface is being migrated to an authenticated, shared D1 content and job queue. The previous editor remains accessible at `/ai-blog-studio/legacy/`. See [Creator Studio installation and API contract](worker/CREATOR_STUDIO.md) for deployment prerequisites, agent permissions, workflow states and remaining integration limitations. No live D1 provisioning or AI scheduling is assumed.

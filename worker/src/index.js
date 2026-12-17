@@ -1,3 +1,4 @@
+import { creatorFetch } from "./creator.js";
 // Cloudflare Worker backend for Today Pick. Do NOT deploy without setting secrets.
 // No private data is written to the public GitHub repository.
 const ALLOWED_ORIGIN = "https://jjuniverse.github.io";
@@ -593,6 +594,7 @@ export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin");
     const url = new URL(request.url);
+    if (url.pathname.startsWith("/studio/v1/")) return creatorFetch(request, env);
     if (origin && origin !== ALLOWED_ORIGIN) return fail("Origin not allowed", 403);
     if (request.method === "OPTIONS") {
       if (origin !== ALLOWED_ORIGIN) return fail("Origin not allowed", 403);

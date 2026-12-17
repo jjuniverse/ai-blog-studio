@@ -1,6 +1,5 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
 
 function evidenceFixture(sources, facts) {
   const samples = [
@@ -21,8 +20,7 @@ function evidenceFixture(sources, facts) {
 const isResearch = options => JSON.parse(options.body).text.format.name === 'editorial_evidence';
 
 test('complete OpenAI response yields a research audit and draft without a scope error', async () => {
-  const source = await readFile(new URL('../src/index.js', import.meta.url), 'utf8');
-  const worker = (await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'))).default;
+  const worker = (await import('../src/index.js')).default;
   const originalFetch = globalThis.fetch;
   const title = 'Useful productivity news for users';
   const article = ['# Article', '## What happened', 'Detailed information '.repeat(70),
@@ -89,8 +87,7 @@ test('complete OpenAI response yields a research audit and draft without a scope
 });
 
 test('short imperfect articles remain visible for revision instead of becoming empty research briefs', async () => {
-  const source = await readFile(new URL('../src/index.js', import.meta.url), 'utf8');
-  const worker = (await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'))).default;
+  const worker = (await import('../src/index.js')).default;
   const originalFetch = globalThis.fetch;
   const body = '첫 문단은 중요한 사실을 설명해.\n\n## 조사 결과\n짧지만 사용자가 검수할 수 있는 본문이야.\n\n## 구체적 수치\n더 확인해야 할 수치가 있어.\n\n## 정리\n원문과 비교가 필요해. 신청 전에 필요한 조건을 정리하고, 소득과 재산 기준은 담당 기관의 최신 안내에서 확인해.';
   const sources = [
@@ -141,8 +138,7 @@ test('short imperfect articles remain visible for revision instead of becoming e
 });
 
 async function generatePensionDraft({ body, tistory = body, english = '', shortform = 'A short draft for review', requestedSources, retrievedSources, mode = 'article', channel = 'naver' }) {
-  const source = await readFile(new URL('../src/index.js', import.meta.url), 'utf8');
-  const worker = (await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'))).default;
+  const worker = (await import('../src/index.js')).default;
   const original = globalThis.fetch;
   const title = '기초연금 온라인 신청, 한층 더 간편하게 퀴즈 이벤트 실시';
   let requestCount = 0;
@@ -266,8 +262,7 @@ const outputText = text => ({type:'output_text',text});
 const assistantMessage = (content, more={}) => ({type:'message',role:'assistant',content,...more});
 
 async function generateFromResponsesShape(output, extra={}, opts={}) {
-  const source = await readFile(new URL('../src/index.js', import.meta.url), 'utf8');
-  const worker = (await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'))).default;
+  const worker = (await import('../src/index.js')).default;
   const original = globalThis.fetch;
   let calls=0;
   const requests = [];

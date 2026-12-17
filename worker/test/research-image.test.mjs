@@ -1,9 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
 
-const source = await readFile(new URL('../src/index.js', import.meta.url), 'utf8');
-const worker = (await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'))).default;
+const worker = (await import('../src/index.js')).default;
 const env = {
   OPENAI_API_KEY:'mock-key',
   STUDIO_PASSWORD:'a-password-long-enough',

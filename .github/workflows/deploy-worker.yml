@@ -34,17 +34,26 @@ jobs:
         uses: actions/checkout@v4
       - name: Validate Worker syntax
         run: node --check worker/src/index.js
-      - name: Test mocked generation response
-        run: node --test worker/test/*.test.mjs
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
+      - name: Test generation and creator queue
+        run: node --test worker/test/*.test.mjs
       - name: Install Worker deployment dependencies
         working-directory: worker
         run: npm install --no-audit --no-fund
+      - name: Prepare D1 configuration and migrate
+        working-directory: worker
+        env:
+          CREATOR_D1_DATABASE_ID: ${{ vars.CREATOR_D1_DATABASE_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          node scripts/configure-creator.mjs
+          npx wrangler d1 migrations apply CREATOR_DB --remote --config wrangler.creator.toml
       - name: Deploy todaypick-studio-api
         working-directory: worker
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npm run deploy
+        run: npx wrangler deploy --config wrangler.creator.toml
