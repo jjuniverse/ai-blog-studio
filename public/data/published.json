@@ -1,23 +1,28 @@
 {
-  "generatedAt": "2026-12-17T00:39:44.882369+00:00",
+  "generatedAt": "2026-12-17T06:31:49.795844+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-17T00:39:44.882369+00:00"
+      "lastSuccessAt": "2026-12-17T06:31:49.795844+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
-      "status": "error",
+      "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-16T18:24:16.612756+00:00",
-      "error": "URLError (RSS 조회 실패, 이전 기록 유지)"
+      "lastSuccessAt": "2026-12-17T06:31:49.795844+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "AI 비서 4종 비교｜뮤즈·버드·도트·피클, 어디까지 대신해줄까?",
+      "url": "https://blog.naver.com/todaypickkr/224520254176?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-17T05:29:21+00:00"
+    },
     {
       "channel": "naver",
       "title": "식단·운동 말고, 살 빠질 때 내가 챙긴 습관 4가지",
@@ -311,12 +316,6 @@
       "title": "2026 연말정산 막판 전략 — 미리보기 12월 18일 마감, 12월 31일 전에 해야 할 5가지",
       "url": "https://blog.naver.com/todaypickkr/224486947083?fromRss=true&trackingCode=rss",
       "publishedAt": "2026-11-22T04:10:27+00:00"
-    },
-    {
-      "channel": "naver",
-      "title": "월 소득 519만 원 미만이면 노령연금 전액 — 감액 폐지와 지난해 감액분 환급 정리",
-      "url": "https://blog.naver.com/todaypickkr/224486931673?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-22T03:53:50+00:00"
     },
     {
       "channel": "tistory",
