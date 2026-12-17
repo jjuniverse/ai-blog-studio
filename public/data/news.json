@@ -1,26 +1,58 @@
 {
-  "fetchedAt": "2026-12-16T18:24:16.467086+00:00",
+  "fetchedAt": "2026-12-17T00:39:44.735961+00:00",
   "source": "Google News RSS search",
   "sourceType": "headline_discovery_only",
   "collectionVersion": 3,
   "note": "Headlines are not verified facts. Verify official sources, article content and rights before publishing.",
   "categoryCounts": {
-    "연예/KO": 4,
-    "K-pop/KO": 9,
-    "IT·AI/KO": 2,
+    "연예/KO": 3,
+    "K-pop/KO": 7,
+    "IT·AI/KO": 3,
     "시니어·복지/KO": 28,
     "생활 정보/KO": 16,
-    "K-pop/EN": 5,
-    "K-드라마/EN": 3,
+    "K-pop/EN": 6,
+    "K-드라마/EN": 2,
     "AI·생산성/EN": 28
   },
   "retainedFromPrevious": 0,
   "items": [
     {
-      "title": "Google makes Gemini's computer use on Mac free and connects it to Apple Mail, Notes and Messages - OpenTools",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXhidFpaTzVxRHhOVFM3bTl5d2xtN3FDSHRBdm5lTFBzVUhyVHZnMUdtSEtqMWNXc1MxTEpxUXRUb2lyVlJxNG1JNTBMa2x0TFRDWmtRTkdfcDJXLWdRNldCLUJtREtScTRjNUl4MWYxcW5PZFJqT1BkOWZST3BuLU1kZ3JMdGMxWmxoQTczdld6ZDUzd2t5Wnh0VQ?oc=5",
-      "publisher": "OpenTools",
-      "publishedAt": "2026-12-16T18:16:51+00:00",
+      "title": "한국노인인력개발원-산림복지진흥원, 노인일자리 창출 업무협약 체결 - 복지타임즈",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Bd0hOOTcxVXFtcGliZi1uazhacHVxTGFiOFlnZGNvdnZWV3lhUnpBZnFoUUVYZ3ppeEpvbWIzV0lDaTREamxDQzdJZTBYS2MzY3h1clAtYnZZSU5KR2VkbWs5QVc2VFMyb2JF?oc=5",
+      "publisher": "복지타임즈",
+      "publishedAt": "2026-12-16T23:25:57+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "오마이뉴스 '이상한 나라의 문완나' 위한 복지 3법 발의됐다 - OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKb1dhckVSQ1Ffd2NCbVRNTGhXbF80MFhwdkNYWlBiRmFfLXR0TU9jOVdraC1sVWtTTXlpMGUxTlg0ZVpaNGRJNjBPRzFGclM5eXdJZVV6SmZuZURTQTFuMmNfS2hsRzZ0SE9RTE4zeE9pdjViakdB0gF0QVVfeXFMUFpjbVZFR2hwbkUwbHlBVmpNM1JCQW9wWi14SFJBaXVtemhFaE9BNUJTejluWm1KOWhCYmRSXzBfVHcxMFdCNk1Md284UUZxTkJzZnJfazY5dFgweXRvMEZiYmVWNG5vVVlzWC1lWW1hajhIN0I?oc=5",
+      "publisher": "OhmyNews",
+      "publishedAt": "2026-12-16T22:43:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "전남광주 남구, 내년 ‘어르신 일자리 8,071개’ 노후 뒷받침 > 뉴스 - 더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wQ1VJNFJlLVpEYUhLYkpoM0tPNkpoMmpMTTJWdWJmVHRhM0JEQlVlNU83VXR3Zkdld3VrOTJPWEZXVmdzUkR3dG9Lbw?oc=5",
+      "publisher": "더코리아",
+      "publishedAt": "2026-12-16T20:50:44+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "Google Unveils Gemini Live 1 and Duplex 1 for Real-Time Conversations - Blockchain News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XazhfSFVtWEtHMVlxbEJmbFFjNUFfaUQzazh0MU14TzYwc3FHSU9hY3FkVloxU0JhTVo5REdiem0yR1VGTDM2Ym1vSlhFZzhselVWVDFwdEFsVm5QZmVicUFjb0c5YWJzeHF4eXRjQUFHLTg?oc=5",
+      "publisher": "Blockchain News",
+      "publishedAt": "2026-12-16T19:23:00+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "Google Backs Down on Forced AI Overviews in Schools After FTC Deal - The Tech Buzz",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUxXcHo4R3ltLXZ1VlZQemlIWFZOUV9sYXc3SFM4aGI2UTB5TEc4Zlc4WjZ4ZXo0SWZuNUI4Y29PMFZZdWFSSzdnTFpLMEMzMXlwRjJrRGljc2ZrV1JzM3lfaEN1aE80eU5WYmZXOWpPbjJiUF9GMWNraC1wbnpzRERRU0NjOFg0OHBTX3RfZUlueU9iRWRXU2V4NWMxMHNn?oc=5",
+      "publisher": "The Tech Buzz",
+      "publishedAt": "2026-12-16T18:33:12+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -28,8 +60,24 @@
       "title": "Clinical AI Agents Need Constrained and Traceable Workflows - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXk4QjVGaGFkQkZpVzBFNGJWOUIzMlVmQWNvNjNLVWhIWVFVcWdOaUR3RVlxOUsycXN1cUZFdlpkdHhRNUhjcDBHYXZRWTg1VFpFNlVFMzVtazRGR2VVVVJZZHBqZ2FYTElIMDNGeHhJZEtuaG00RUE4RnIxZTFZNU5nUzlOZDUzamlzSA?oc=5",
       "publisher": "Bioengineer.org",
-      "publishedAt": "2026-12-16T18:16:14+00:00",
+      "publishedAt": "2026-12-16T18:16:23+00:00",
       "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "The Best Hotel Concierge Software in 2027: AI Concierges, Guest Apps and Desk Tools Compared - Hospitality Net",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUHNaQm5ReW11T2htbjMzUEpneUJ6MVNVZmhpM1p3c3plR2E4WTdoUC11Qm8tNzVITkNmVUpOMjR1eWZnVXhxWjExcFp3NjFoUzJDYkFLMGxUM2d3dGt0dHVQNU1jeWsza01fM2sxSmVMSnVGX2VSeC1YRFpxMkVwbldSNkFlc0ZQMkRXbHpOam04cTdIeURJR1JaUEZYeGdsWEJzQnZqRHp5VGpvdDNmVFh0U3lwNWFmeHJkbVZZRDhWZHV3RXNITGJnd3hGQS1CSUlyTGZZSQ?oc=5",
+      "publisher": "Hospitality Net",
+      "publishedAt": "2026-12-16T17:37:30+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "Where to Buy K-Pop Albums in India: 2026 Buyer’s Guide - TechnoSports Media Group",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTVrQjFxdU5lalVwOXE0Qk1kdEZaTVJzVXc1UWFsY2QwS3FfVmh5SG02aG82SjhUb2c2VGg2VHQ0VzV2dzJUbnY2SmF3ZmZ0ZDlhRDIxYmNLUkNQZ3ZlS3NIZk5QcldBZlcwaHVGbjlRN2VqN1VwOC04c0U4R1R0eS1VMzRlMDA?oc=5",
+      "publisher": "TechnoSports Media Group",
+      "publishedAt": "2026-12-16T17:26:46+00:00",
+      "category": "K-pop",
       "region": "EN"
     },
     {
@@ -73,20 +121,28 @@
       "region": "EN"
     },
     {
+      "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN2VuUUFKZFBKTHp0cFp4YmJhNC1qSVktVmh5V3NmdnB0azJON3diZE1wenpWTHBkai1PYm5jS21UUEppSm9RVDlpY2NqU0tmVVZ0SURVRVlaSmllcWhQYnVZZklXRGhpREJReTM1SmZpbFdlZzAzSWJUZFFWSGNaTDFHV01zbW9SdHZDTVp1el9uQkczU05TZ3M3am1UZ2pqajlXZDNaWEJUNk1adWQ4YnVQQmRYSlR1VkZuWW1YNVJfZjVQWmVZbEhyS2FkUVJxRUdpYUNmMjNPUU9PY2RPWDVha21xRGd3bnlWbG5n?oc=5",
+      "publisher": "StreetInsider",
+      "publishedAt": "2026-12-16T14:03:41+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "35년 간 304만 명 어르신 ‘점심 온정’ - 치의신보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vZ1RuWjdsUHNHNGpKejctWm9GWWdsOWc2ZGEwVDNROFJmQ2tPX2NoekdLSlhsYWlITGdHaUNrNDF5ejd2ZUhMeW5aMU9mVWZ4RkVtaGZHc0FHOElHcnEzRG5fRTNJUVl1?oc=5",
+      "publisher": "치의신보",
+      "publishedAt": "2026-12-16T12:07:50+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "\"이혜영, 40억 해명해\" 이상민에 저격당한 ‘남겨서’, 재방송 편성표서 빠졌다 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUjNQbHdDVWdDdlNWZmVXSHZ3aFNScW55cGlUNWgwS1hIWDRNajNBbUpGNlROWDdMZVNZcTRYd09uc3FWdktndzJlNlgwekZzZmptYlltRXBTeVk5N0h4LW4zRWFMS0szQlJUS2Z3RmZma24yTEZuMGdHdjBWTjFJSTdoR0N4T1MzZDF2V3ZYaw?oc=5",
       "publisher": "조선일보",
       "publishedAt": "2026-12-16T08:19:00+00:00",
       "category": "연예",
       "region": "KO"
-    },
-    {
-      "title": "How Canva Helps Businesses Grow: 10 Practical Ways to Improve Marketing, Branding and Productivity - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ON3Q2TUd5S2Z0VkN0dHA3NmRpSXFZbFJicU5hSzJWWkVnSW9lZ3hVNHNZd0NNZEhLMHE4aFl6QnBLcUxHS3lRY1VIdS1SSnRaTjdFZHNPZG0xa3hicnd0QmRSeVFKSGo2Q3ItdEZwTk5zYTFFeEpqRkx3?oc=5",
-      "publisher": "LiveChennai",
-      "publishedAt": "2026-12-16T08:14:21+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
     },
     {
       "title": "iOS 27.3 Is Out: What’s New and What It Means for You - hi-Tech.ua",
@@ -105,26 +161,10 @@
       "region": "KO"
     },
     {
-      "title": "무안군 청계면 복지기동대·지역사회보장협의체, 홀몸 어르신 가구 주거환경 개선 > 뉴스 - 더코리아",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UQUlFbnZmYUhHZUlZdkg5b2xfdVozclF2RmJodFBWdG85SFJEVS13VTNLWFI4VTFxSTZYWGdlSUk0ZVFneXI3ZV9hYw?oc=5",
-      "publisher": "더코리아",
-      "publishedAt": "2026-12-16T06:55:32+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "국가유공자를 위한 보훈의료복지 예산 최초 1조 원 돌파 - 전체 | 카드/한컷 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUXNmaFgtVHpraTZkbXY4U0JscDlLVGR3NVltYk9kYmV2Wjh6Ry1lWmVxcGJmQkZmRGRmYUQyeUZ2T2pEVTNQWjg0aTJwVXRTSWVJY1NfTmp4bFZNdHVRS0MtMjFucTBOUkRuaGlR?oc=5",
       "publisher": "대한민국 정책브리핑",
       "publishedAt": "2026-12-16T06:37:37+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "사단법인 사회복지법제학회, 2026 제7회 사회복지법제 연합포럼 - 법률신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1paEowakdIdGU1LTRVMFRzWi12RUs2TVZWWUdyWW1zOXlxSW1YUkNYbmI2NEpPOE9adUZud3huUVdIbGY4MXlhYzZSM1NNUnV1a3BkS3JqdXJkcmRtLUxiZUNEU2ZrUDE5RS0tdlFB0gFyQVVfeXFMUFVTdEctR0ZBaEJMemhjdjF4Q09fMW5RZHdRbGc2akpFWk5GdXBwbnpBTXhZYjRSLVZZMFA4U0o3NFJTUE12S2l2OE5FaFdhTVpkWWx5MUxpRldMaHIzdWI4NjBKVGRXRHBCMDVMZFRkcWdn?oc=5",
-      "publisher": "법률신문",
-      "publishedAt": "2026-12-16T06:10:41+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -145,26 +185,18 @@
       "region": "KO"
     },
     {
+      "title": "구독료 없는 전국민의 AI '모두의 AI' 출시 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qOXZGMnlnUWRBZ3UzU0VFM25MNGdvcjJlMFVBYmF3LWctdXBha21YR3JiNXUyQ2J6d3NHeFh4bi1zdE1Xa1hOQTVKM0hDNmR5R2VSeGh4SHJZdU10QTduTEJLS2FUQm5Fc0dHdkxn?oc=5",
+      "publisher": "대한민국 정책브리핑",
+      "publishedAt": "2026-12-16T03:51:19+00:00",
+      "category": "생활 정보",
+      "region": "KO"
+    },
+    {
       "title": "경기도·31개 시군, 의료급여 장기요양급여 국비 80% 부담 법 개정 촉구 - 대한경제",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4NnYxTVV3YjZOQlhRVzBGeVBPTHM0b3pZZGdZdU5uRDRydXc1alQwNExXc09SbjFNbk5SZmlPTWt5dDV0cVN3OGNPMGMyZHZVTFkyNjVocF81cExUaW0yQ1ZMaHFvcjRqeFpRM3A5QVFfZm8?oc=5",
       "publisher": "대한경제",
       "publishedAt": "2026-12-16T01:50:29+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "어르신 건강·취미 지원 '경북 경로당 행복선생님' 542명 활동 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XNWc5VmZfZGU0dVlQS0ducnJuUURySmhfR3k1R0FWY1p1ZlNtTWJfeDF5T0E5ZWtvN1NqSE5JLWpWYmhtcUhjWHdRUWt0bnBIQ0VBaDFwSmZISzDSAWBBVV95cUxNUWZab2RiMVZBNUtoSlVMZll5SDNaWlJwN2Q5bk9xRzE5OVpaSkVNVVEwV3JfLUo5dno1NXdaNU1wak03bzNXaVR2S3NqMkNGS1dQaXBHbnU4MlhzVFo1WFI?oc=5",
-      "publisher": "연합뉴스",
-      "publishedAt": "2026-12-16T01:43:35+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "풀무원, 한국노인인력개발원과 손잡고 ‘민간형 노인일자리’ 확대 나선다 - 서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UbUxJSzVDMkczZXUyeHBOX3JKdDZ2Zm1iOTJBR09PZHZ2WWpXd1hqTlpRRFhkd01LRGRldm5FSS02b1JmcE1NUEFxS2VKa2x1MDdyMWJHUzlSUFltQ1UzQzdod2g?oc=5",
-      "publisher": "서울경제TV",
-      "publishedAt": "2026-12-16T01:05:32+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -209,14 +241,6 @@
       "region": "EN"
     },
     {
-      "title": "Netflix releases new Narnia trailer with Meryl Streep’s Aslan - Softonic",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEV0ZUo4bmpNYjExZWg2QWZjNnRtcnpyZWVWZUt3bjg4Q0Fsc1djWG5obmpqWHFrSnJwT0NtdXBMVlBuXzBMQzhWQUlTOHRLYnR0TmJNcmM1N3dObWpKTlhOTGhzM2xKNl9SNWF1TjJKTC1HU1VkTU5YbGJiMXNyTElIQjFyNnRsazhTcnc5d0k1QXBObzhZUA?oc=5",
-      "publisher": "Softonic",
-      "publishedAt": "2026-12-15T15:50:36+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "나주시, 노인일자리 4737명 모집 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aVlc2Nld5WjRFZE9MUEFvR1RHYnJPM3RpUkswNHFnRnhMd0lSNWJBaGJ1VHl1TllFLTRGVTB1TDYxR0dhYU53LUN4eWNvQXN1amFUVXRMSU5KSFdnWW5ZNHZleWwxcEJPNmdTSXlsRQ?oc=5",
       "publisher": "전남일보|진일보",
@@ -249,6 +273,14 @@
       "region": "EN"
     },
     {
+      "title": "기초생활수급 4곳 중 3곳 ‘나홀로 가구’ - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fVU9nX2dyejVVcGcxU040cnFtb20yc3hjTXFWMG1rZTFNOEhzR3NsNjFqS1BnR2o1N0dmQ3pNSzFOM3FCNGZfa2ExNW9xejlUQUZiVTR4dnY?oc=5",
+      "publisher": "세계일보",
+      "publishedAt": "2026-12-15T12:22:04+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "HP Announces New AI Laptops, Workstations, Printers and Security Features at Amplify 2026 - Fossbytes",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVmhpb0NRaW5LdnFMcXM4Sk02a24tcTMwSDZEdHN5MDM0bzRUb1JNNzJlS1dGVHJ1MS03aXp2LWRKTjBRckFGRUY3NU5yYzNaRVJueVJ6cTFoWTNlQlhjZnBiMjRqNXFDNVpMc2lJcVJzSTdvMVAzUnRwclZnelJVUzRYellEd1BlSWlPd0ZrdHVLNnNCc1lPa1JYeUtGck1zTjVkVlNWNXN0RGdsdEJj?oc=5",
       "publisher": "Fossbytes",
@@ -277,14 +309,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95YnNsVlZ5TmxMUEtfSEhhTjN4VmtJODZhbENZMkh6NXhRUEFEbHZFTld6VVlJazNKQlFXM2hscjZOa1lpQ2RqVGFzSWVzS2tkUEo5TDJCZFl5ZEprUmNiQTNlMlRIc0I4?oc=5",
       "publisher": "아이티데일리",
       "publishedAt": "2026-12-15T07:55:28+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "[체험기] 실행력 떨어지는 '모두의 AI'···넘어야 할 산 많다 - 서울파이낸스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nTW51YVJ6YWYxQk9jM2JFNlRLOUNnX09KMjNlbE4xbUdBalRUWGRUbVdCc0w4aWFLc0tlWGUtZ2RYWG90VEliTGIzQm5CSTBZc0tVeDdrei1WaVpXdnNHTFdLem9TMDdUa2c?oc=5",
-      "publisher": "서울파이낸스",
-      "publishedAt": "2026-12-15T07:32:49+00:00",
       "category": "생활 정보",
       "region": "KO"
     },
@@ -329,20 +353,20 @@
       "region": "KO"
     },
     {
-      "title": "'모두의 AI' 출시…15일 부터 이용, 국민체험단 30일까지 운영 - 디지털포용뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fSGd5bDlFNFNEXy1lZlFxYXNTc0dTbUxCYUFLU0xkVUR3c3R4UGprR2p3TTNaNXFtVzczejVuZlM5NzZtY3RTSjhsbFJqZw?oc=5",
-      "publisher": "디지털포용뉴스",
-      "publishedAt": "2026-12-15T04:24:50+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
       "title": "'솔로라서2' 김지수·남유정, 일상 공개 - bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRXpZSkN6OVdRMkk3SUhDSDh2ZXlkdlVJalJrWTVtWmRuVXMyUVZMRTZ1Q2dtQ2E0WnRReElfMzcwSVRpOHUydUpLcUVJdnFNMDdoWUwwYko2YU5HOENvc0hwT0c?oc=5",
       "publisher": "bnt뉴스",
       "publishedAt": "2026-12-15T04:14:12+00:00",
       "category": "연예",
       "region": "KO"
+    },
+    {
+      "title": "OPPO’s ColorOS 17 Redefines Smart Phones: Fluid Animations, AI Photo Retouching, and Next-Gen Accessibility - nokiapoweruser.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdXNEUUo1Zk5CT3BINjZGRlBPb3BESnZUUFlDcmVtcFJPdWwybjNaaXJOUFlwREEtX0poYnFXcjZWY29WcXNteVlydWNPdzFuSzRyUnJYODZwZFB5b1o2dzFxdm1mT1c0WEpZSm9ZR0QtYUl4WGpmeXByRFRWUTlaSVowazJCZDMw?oc=5",
+      "publisher": "nokiapoweruser.com",
+      "publishedAt": "2026-12-15T04:08:19+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
     },
     {
       "title": "내년 1월부터 아동수당·부모급여 신청 서식 개편 - 간호사신문",
@@ -382,14 +406,6 @@
       "publisher": "CEONEWS",
       "publishedAt": "2026-12-15T01:32:00+00:00",
       "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "코스모로보틱스, 시니어 라이프 케어 전문기업 '미들턴'과 업무 협약 - 로봇신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBRTk5b2h0Z2FYUkJxMlMxeThkVEdMR1FrbnpwMllLamFDdEhCMnlTZURXS0I4NDVsLTkxaVFiS2JGelRXZ3RtZGZhMHNza3pOaHZMRUUzbnh0V2lhd1p4NWV2bmlYZTkzajlwRQ?oc=5",
-      "publisher": "로봇신문",
-      "publishedAt": "2026-12-15T01:31:33+00:00",
-      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -441,11 +457,27 @@
       "region": "KO"
     },
     {
+      "title": "'모두의 AI' 15일 출시…전화·카톡으로 무료 이용 - 캐어유 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Bd21Jb2dWQmFocXdBa0dScEYxZFVYSk5VbmREVkpQdVBIblRzUXhBaS1oNFYyNnFYZkRwT19VNU8zOC1mdlZiYjFlT1NDazV4Mk00NktNNUdYVUpVOGV6Zi1SQ3o1akJBZzNMcGFn?oc=5",
+      "publisher": "캐어유 뉴스",
+      "publishedAt": "2026-12-14T23:00:00+00:00",
+      "category": "생활 정보",
+      "region": "KO"
+    },
+    {
       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update - NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON3BVNkJfRzhjOFFmbTZCcmVNWjZqUUNQTkZlaWkxX2RoSE5mTEd6Y2xWT2prNktPQmdxSVlfcDdDaVp3VS1KWU1NVnoxbERXbjRMaXE4dldNei1FUzFBQ3pjRnZDbHZvemxIUVlBWjZMU2tXMGdJUE9MMUc1emRrcHhwTkZCZmdfMVoxRkRBeTVXak80NHhYbDhybGJJSTM2UUdMQ1RTRkhyNUVrcWYwcGlaWm8yUXl3NEM4X1dZY013cXlZNHVYWjJJOEIzTlJyRlNEUnQzVmUzdEhJWFE?oc=5",
       "publisher": "NewsBreak: Local News & Alerts",
       "publishedAt": "2026-12-14T20:25:54+00:00",
       "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "Top Tours Of 2026: No. 1, BTS - Pollstar News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DSF9kTk9UaUtHTFJFTXQ4c3NLVTF1WXFqZ1habmZ6bFBMUkQyaWxscWFuRWNKMmN4bTFjay0xc3RMUGxEZlREcXlaZHlxVlcwRW4yZWM1RW5PWmVuMzJVMmRmYXNEb20weVN0TEo0VTlKZw?oc=5",
+      "publisher": "Pollstar News",
+      "publishedAt": "2026-12-14T18:00:00+00:00",
+      "category": "K-pop",
       "region": "EN"
     },
     {
@@ -487,14 +519,6 @@
       "publishedAt": "2026-12-14T09:42:43+00:00",
       "category": "K-pop",
       "region": "EN"
-    },
-    {
-      "title": "전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyRUpJaEFwQ3V1a0pFWmxQU0MyMzNPRVc5bTQ0djZsVUhPTVFWSmZySlZhLVdqMFV4bGJuVU5aa3plcVJBQV9FOFhoYWZhdkVpb2ktUmRSRDNpeWhGM3NmZE05anVES3RtdmFBMQ?oc=5",
-      "publisher": "대한민국 정책브리핑",
-      "publishedAt": "2026-12-14T09:16:53+00:00",
-      "category": "생활 정보",
-      "region": "KO"
     },
     {
       "title": "[엔터, 지금 뉴시스] '첫 단독 콘서트 매진'…리센느, 인기 증명했네 - 뉴시스",
@@ -542,6 +566,14 @@
       "publisher": "헬로디디",
       "publishedAt": "2026-12-14T07:20:00+00:00",
       "category": "생활 정보",
+      "region": "KO"
+    },
+    {
+      "title": "울산 남구, '찾아가는 보건복지서비스' 2년 연속 우수 지자체 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qbGJyS1pYMldTdWp6NEtyMlhCQ2dGQ3p2SUtRdzlsRFJZY1pZT0pjckt5Tl9US2hkeVRlbmNTLUhnNmhqQVlWTkhMVHhtUHdKV0dmeWo4UENTajTSAWBBVV95cUxOVXFuZm9MYktKcU5BRDRhYlNmQTFhdGNpaUV5NE5oSXJBU3JhVDRJRmU3ekF4U2d4LUNuT0ZFb05xZktSTGFmYmdVcTNfNTlwZEpDNDZFajY1YU1SMUhEN0Y?oc=5",
+      "publisher": "연합뉴스",
+      "publishedAt": "2026-12-14T07:10:12+00:00",
+      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -601,6 +633,14 @@
       "region": "KO"
     },
     {
+      "title": "모두의 AI, 무료 서비스 3종 15일 동시 출시 - 토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yakxWbFdYcU1kbmtFRGZFbHB5RHNPdm04bjZIdEstWC1fcll1VTlTc1dNUTVxOGU1SGNISm5iRU1NSnFuYkpvb1Vab2hBYkZtVV92aE5B0gFWQVVfeXFMT3JqTFZsV1hxTWRua0VEZkVscHlEc092bThuNkh0Sy1YLV9yWXVVOVNzV01RNXE4ZTVIY0hKbmJFTU1KcW5iSm9vVVpvaEFiRm1VX3ZoTkE?oc=5",
+      "publisher": "토큰포스트",
+      "publishedAt": "2026-12-14T05:35:23+00:00",
+      "category": "생활 정보",
+      "region": "KO"
+    },
+    {
       "title": "SKT, 전화 한 통이면 AI가 ‘척척’…일상 파고드는 ‘에이닷올’ - 투데이신문",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HS2pLZGI2MUxfNkxzdlg4a2pMME1kMThtTkpxUVZPWVNMUEFiRmozY015eUQ2aGRWNXpTRkJtd0h2MHFSd2xYU3dBbm9ocHVub25QNU1kcUkySXNaT1pOSGRRSGRQdG1qQTNRUERBc9IBb0FVX3lxTE1HS2pLZGI2MUxfNkxzdlg4a2pMME1kMThtTkpxUVZPWVNMUEFiRmozY015eUQ2aGRWNXpTRkJtd0h2MHFSd2xYU3dBbm9ocHVub25QNU1kcUkySXNaT1pOSGRRSGRQdG1qQTNRUERBcw?oc=5",
       "publisher": "투데이신문",
@@ -633,14 +673,6 @@
       "region": "EN"
     },
     {
-      "title": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is. - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw?oc=5",
-      "publisher": "WSJ",
-      "publishedAt": "2026-12-14T02:01:35+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "“매일쓰는 카톡에서 바로쓰는 5,000만 국민 모두의 AI” 카카오 컨소시엄, ‘톡톡박사’ 출시 - 카카오",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NMGZyYklrcHozcmdEWDB0ZW1ST0JiNExyVlh0NllwMloyb3U0ZWIxVmNkbE1BZ1pDM3d5SXRfRzQ3bV83dW01dDFPeW9tVjVqYk1lS2t3?oc=5",
       "publisher": "카카오",
@@ -657,59 +689,19 @@
       "region": "EN"
     },
     {
-      "title": "쿠플, 리센느 서울 콘서트 ‘5분 매진’…단독 예매 도시 추가 - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCSTY0aEZDaDNoZUFVVkJBM2hITFRjUnNzLVpsdFVSNEdfb1YyT2l1VUJhLXlLeWpHTGdjVjZNaFh6NWZjX1UtbjFkdFRWYnQzOVF1LTNB?oc=5",
-      "publisher": "지디넷코리아",
-      "publishedAt": "2026-12-14T00:35:54+00:00",
-      "category": "K-pop",
-      "region": "KO"
-    },
-    {
-      "title": "다섯에서 둘로, 끝나지 않은 뉴진스의 분열…‘뉴진스다움’은 누가 완성할까 [돌파구] - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OYVdCV3N5X2VmNDJsRC1VV3EwdU1WemN2SEhiR2Jhb0V3Q3IwSERwRUsxbzZweFRLemxtUGZ1R2Z0VUJvcmZqWlVtVENhODVUcDVhaWRCNFU?oc=5",
-      "publisher": "매일경제",
-      "publishedAt": "2026-12-13T23:17:15+00:00",
-      "category": "K-pop",
-      "region": "KO"
-    },
-    {
-      "title": "현혹 공개일·몇부작? - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tZElvSmhibzA0ZnJnMGdBblpLczlTVjVRNlZEUEljV19oRnNhdk5tNTRkREFjb0NxX0lFUTM5YndQaDI1M05NYW9UZnByYWd4YURvVWl6dUFpTXpGM3pCeTJ4Zm8?oc=5",
-      "publisher": "bnt뉴스",
-      "publishedAt": "2026-12-13T23:11:51+00:00",
-      "category": "연예",
-      "region": "KO"
-    },
-    {
-      "title": "7 stops, 1 ultimate ARMY itinerary: Here’s how much BTS you can squeeze into a day in Singapore - The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbDNHS3JPTzhIaXlpQmR6SDJQcnlwbXF6a3hFZFZ6d3dFTmxPNERhclJfSkgwUHhtbHVnYjI2RE91Z0ZwOThkM3llbXVoc1M0NW1KMElnMzk1X3ZrbXlvNXdLeENnbjdaMV9STlRNdmgzNG1tdnpiZEgtOXFyYXlvMDZKX0ZJbkZIMk5pczBkQTlJU085WkpmZkhLcDladjNSU0k0M05odXgxOHpqT2d4RDVjWTg1aTZtbzNPaXJmOFhicjdZRHBWUG12bXFESDdDMkhBaXpqTQ?oc=5",
-      "publisher": "The Straits Times",
-      "publishedAt": "2026-12-13T22:55:00+00:00",
-      "category": "K-pop",
-      "region": "EN"
-    },
-    {
-      "title": "Upcoming K-drama 2027 lineup — top titles to look out for and where to watch them when they drop - Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMkxyVnY1dF9RbXZ3cy1oX0Z2V18xbnlVSDBvd0xUR3R3VTRxQ3poUEtKdGw3cE5ZY1JNZ2lxMEM5cVRoZnhHWmI5ODI2MVpvVl8xdzdVWnFtUzF5UUhuWV90REx4Y3ZxVTVxa3h1QUQyVGRzdmY5NmtORjl6QU03dEZIN0tCaGJVQk1qSng5ZUFFWUxuaGJxWU5hRG5ibElySHEwWkhn?oc=5",
-      "publisher": "Legit.ng",
-      "publishedAt": "2026-12-13T21:21:45+00:00",
-      "category": "K-드라마",
-      "region": "EN"
-    },
-    {
-      "title": "OpenTodo 1.20 adds voice notes and smarter task tools - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0hNUk9SOGh4RWlZd0d3NjdDUkFPNFVKRFRnb1RsV3hxOG0wVjAwdkdOZ1ltUjU0Wmt0cmpFNENiUHUxdjJhSkk0VXNSd1JuLUNLWExLVWl3TGk1TGtibzZNWFFrQzhJRV9EVmxYYXVGcFdBNXoyeXM1OFZhMHZXR3NST3FPSlF5OElCYzVGZnJvLTY4dGlHY1RfUlpOdUtZXzB6eUlXQlZtZXpObEo5aENBZzZNNnc4MHo0OXJB?oc=5",
-      "publisher": "KarloBag.eu",
-      "publishedAt": "2026-12-13T20:11:54+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "경기 박지현 광주시의원 “청년월세 지원 확대 앞두고 선제적 행정 대응해야” - 매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93RVJYbk9MYXc1OFljX0RIZUtEUF90NDVxZ1E4cDNOaXBfOVY0T0hPRUZfNkYwak5KV1VTelJOZDVidnh6eEJjRkM4NzdzU0FGNEZQeWYweE9SWWx1NFBqaXhhWjM?oc=5",
       "publisher": "매일일보",
       "publishedAt": "2026-12-13T13:50:53+00:00",
       "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "03화 AI로 툴을 만드는 시대, HR의 '정리정돈' - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0M21oRUl6N2lOenZ2RWJsbVpkeWpnX0NicGtmZm9hLUtkTEM4NGVBRlZHa3E1MkMybDFYQ0NRTWNubnNtZ0VGWXg0aw?oc=5",
+      "publisher": "브런치",
+      "publishedAt": "2026-12-13T13:00:14+00:00",
+      "category": "IT·AI",
       "region": "KO"
     },
     {
@@ -725,6 +717,14 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wckp3alhqVC1IUlpiUzFDSnlFcGlOWllSbGs2ekgza2FPYWNpSGVvQzhqNUJTWTl1RC1fQW1rQ29xbmNQZUNMVVZ5S2lBMmNQSEtIV0tXYkhKN3Z4WnZ2VWFaZC1yQQ?oc=5",
       "publisher": "shattered.io",
       "publishedAt": "2026-12-12T05:20:49+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "Appian Sees Strong AI Demand as Cloud Customers Expand Spending 20% - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ25nU3BLVldfLWhpYTVJeVFrX0Nhc3JlRVJiVi1RU0kyX0dXU3N0NmlRRnBLblV0bjdJODN5ckZZWncybXhsc3hkcjlzZmRHbzZncTlrOXdTdGVpM1pSRDZYQzNTTXNRaVpLd2lqYmNXUGRIYXlNZWQzTE1hVEw5T0dxa1BNOGdpQkRDMHFqYkdQRlp0WFRV?oc=5",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-12T00:12:00+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -757,22 +757,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaURRQ3c5Q0JhSUoyWVpQZ1loc2tKY0ZBeHA1V1ZzRDFqWDVTVldGTmhmaDdzS19qTEhBeDliVzBTSWwzSHZwdzdKYUdzaDlha0ItZXo3SEh5aFNLWW40ZzFQVkFNMlE1U0tYVnNkNjZzX2ZJN3pIOGFtUklDY0ZHUThmVFJ0V1ZQanFMa09hQ2ItYWQyZ05BTGU5TkFOdU9LS2FSMjdneG52MUthRWZOX3JPSWNFWUxPN1VlTDdwdFU?oc=5",
       "publisher": "CIO",
       "publishedAt": "2026-12-10T03:16:05+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "2027년 주거급여 신청 자격과 금액 | 1인 가구 월세 얼마 받나요? - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pc0tkNHF6anhQbmIzQ2d5ZndoXzRoWGdGR0lRNlJhbWNSS1VzbUJ0bWNzTnc0NkdybVZGNUxVVlFYeFpuM3p1Q0I0NkFYdlZZcVk1OGl2MVppTFVkdXZOUE1ucjhFWS1DSVE?oc=5",
-      "publisher": "KB Think",
-      "publishedAt": "2026-12-10T00:30:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "Salesforce (CRM) Unveiled Geminiforce For AI Workflows Across Enterprise Apps - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzJuRTRtckVqN3JlM21oelRFSkFGQzh1TE1xamFJTHc2czZoVFFKek1HWGdWU3ZqQk02ZVRoQ3FCY0lpOTc2OEFYYUNJYU1tYU9OU2MxZHpCa3JpWkh3d2g5ZkZiTGpBRFFRSVloV2FhZ0xhZFE0UmIyQnJSNDZWWTA4UG9wU1dGVU1URjhWRl9NX2FCWHJ5UkJmejRnVE5JVGdHUQ?oc=5",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-09T22:12:49+00:00",
       "category": "AI·생산성",
       "region": "EN"
     }
