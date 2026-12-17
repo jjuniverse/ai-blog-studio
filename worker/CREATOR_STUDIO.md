@@ -13,12 +13,11 @@
 
 ## 최초 설정 (Cloudflare 계정 관리자)
 
-1. 기존 Worker와 같은 계정에 D1 데이터베이스 `creator-studio` 생성:
-   `npx wrangler d1 create creator-studio` (worker 디렉터리, 인증된 wrangler 사용).
-2. 실제 database ID를 GitHub Settings → Secrets and variables → Actions → Variables 또는 production-worker 환경 변수의 `CREATOR_D1_DATABASE_ID`에 등록. DB ID는 비밀 키가 아니지만 실제 값을 추측하지 않는다.
+1. 배포 워크플로우는 기존 Cloudflare 계정에서 `creator-studio` D1을 찾아 재사용하며, 없으면 새로 생성합니다. 수동으로 만들려면 `npx wrangler d1 create creator-studio` (worker 디렉터리, 인증된 wrangler 사용).
+2. 특정 DB를 직접 지정하고 싶으면 실제 database ID를 GitHub Settings → Secrets and variables → Actions → Variables 또는 production-worker 환경 변수의 `CREATOR_D1_DATABASE_ID`에 등록. DB ID는 비밀 키가 아니지만 실제 값을 추측하지 않는다.
 3. 기존 Cloudflare API 토큰에 대상 Worker 배포 및 D1 마이그레이션 권한이 있는지 확인. 기존 Worker의 `STUDIO_PASSWORD`를 유지한다.
 4. 각 AI 별 독립된 32바이트 이상 무작위 토큰을 Cloudflare Worker Secrets로 등록: `DOT_TOKEN`, `BIRD_TOKEN`, `PICKLE_TOKEN`, `PUBLISHER_TOKEN`. 예: `openssl rand -hex 32`로 각각 생성, `wrangler secret put DOT_TOKEN`처럼 대화형으로 입력. 토큰을 공개 저장소, 원고, 작업 프롬프트 기록 등에 노출하지 않는다. 토큰 제공은 해당 도구의 안전한 비밀 저장 기능 확인 후 진행.
-5. 배포 워크플로우는 위 변수를 검사하고 마이그레이션 적용 후 Worker 배포. 변수 없으면 실패 처리해 기존 Worker를 덮어쓰지 않는다. PR 검토와 DB 생성 후 main 병합. 배포 완료 후 GitHub Pages 접속 및 새 공유 DB 로그인 확인.
+5. 배포 워크플로우는 DB ID를 지정하거나 이름으로 조회·생성한 후 마이그레이션을 적용하고 Worker를 배포합니다. D1 권한이 없으면 실패하며 기존 Worker를 덮어쓰지 않습니다. 배포 완료 후 GitHub Pages 접속 및 새 공유 DB 로그인 확인. 이전 편집기는 계속 /legacy/ 경로에서 사용 가능합니다.
 6. 에이전트 API 및 UI 테스트 후 각 도구의 실제 예약 실행(티티 07:00, 작업자 09:00 KST)과 외부 API 접근을 설정. 지원하지 않는 도구는 역할별 Studio 웹 UI에서 수동 처리. 아직 AI별 실제 예약·API 연결·SNS 발행 기능은 검증하지 않았다.
 
 로컬 테스트: `node --test worker/test/creator.test.mjs` (Node 24 권장). 로컬 D1 실습은 위 설정 스크립트에 실제 로컬 개발용 DB ID를 지정하고 `wrangler d1 migrations apply CREATOR_DB --local --config wrangler.creator.toml` 사용. 로컬 UI와 Worker를 연결할 때만 `STUDIO_DEV_ORIGIN`을 해당 localhost origin으로 설정 (production에서는 미설정 유지), Next.js `NEXT_PUBLIC_CREATOR_API`를 로컬 Worker 주소로 설정.
