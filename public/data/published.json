@@ -1,22 +1,29 @@
 {
-  "generatedAt": "2026-12-19T00:38:10.717432+00:00",
+  "generatedAt": "2026-12-19T06:29:24.729521+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-19T00:38:10.717432+00:00"
+      "lastSuccessAt": "2026-12-19T06:29:24.729521+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
-      "status": "ok",
+      "status": "error",
       "count": 10,
-      "lastSuccessAt": "2026-12-19T00:38:10.717432+00:00"
+      "lastSuccessAt": "2026-12-19T00:38:10.717432+00:00",
+      "error": "URLError (RSS 조회 실패, 이전 기록 유지)"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "뱅쇼 만드는 법｜와인 한 병으로 준비하는 홈파티 뱅쇼",
+      "url": "https://blog.naver.com/todaypickkr/224522792668?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-19T05:26:45+00:00"
+    },
     {
       "channel": "naver",
       "title": "AI 비서 4종 비교｜뮤즈·버드·도트·피클, 어디까지 대신해줄까?",
@@ -310,12 +317,6 @@
       "title": "겨울 고보습 바디케어 BEST 4 — 세타필 로션 12,360원부터 아토팜 스틱밤까지 실제 가격 비교",
       "url": "https://blog.naver.com/todaypickkr/224486967372?fromRss=true&trackingCode=rss",
       "publishedAt": "2026-11-22T04:31:44+00:00"
-    },
-    {
-      "channel": "naver",
-      "title": "2026 연말정산 막판 전략 — 미리보기 12월 18일 마감, 12월 31일 전에 해야 할 5가지",
-      "url": "https://blog.naver.com/todaypickkr/224486947083?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-22T04:10:27+00:00"
     },
     {
       "channel": "tistory",
