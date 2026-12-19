@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-19T06:29:24.729521+00:00",
+  "generatedAt": "2026-12-19T12:26:19.034603+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-19T06:29:24.729521+00:00"
+      "lastSuccessAt": "2026-12-19T12:26:19.034603+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
-      "status": "error",
+      "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-19T00:38:10.717432+00:00",
-      "error": "URLError (RSS 조회 실패, 이전 기록 유지)"
+      "lastSuccessAt": "2026-12-19T12:26:19.034603+00:00"
     }
   ],
   "posts": [
@@ -320,6 +319,12 @@
     },
     {
       "channel": "tistory",
+      "title": "뱅쇼 만드는 법｜와인 한 병으로 준비하는 홈파티 뱅쇼",
+      "url": "https://blog83848.tistory.com/96",
+      "publishedAt": "2026-12-19T05:38:56+00:00"
+    },
+    {
+      "channel": "tistory",
       "title": "4 Everyday Habits I Kept While Losing Weight (Beyond Diet and Exercise)",
       "url": "https://blog83848.tistory.com/95",
       "publishedAt": "2026-12-17T08:02:36+00:00"
@@ -371,12 +376,6 @@
       "title": "피부묘기증 원인·증상부터 약국 항히스타민제·피부과 치료·생활 관리까지",
       "url": "https://blog83848.tistory.com/87",
       "publishedAt": "2026-12-07T12:21:34+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "폰 물 빠졌을 때 소리 안 들릴 때 | 물 빼는 소리 원리와 아이폰·갤럭시 대처 순서",
-      "url": "https://blog83848.tistory.com/86",
-      "publishedAt": "2026-12-07T00:22:51+00:00"
     }
   ]
 }
