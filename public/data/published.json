@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-20T00:39:29.185816+00:00",
+  "generatedAt": "2026-12-20T06:31:29.843995+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-20T00:39:29.185816+00:00"
+      "lastSuccessAt": "2026-12-20T06:31:29.843995+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
-      "status": "error",
+      "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-19T18:24:54.612222+00:00",
-      "error": "URLError (RSS 조회 실패, 이전 기록 유지)"
+      "lastSuccessAt": "2026-12-20T06:31:29.843995+00:00"
     }
   ],
   "posts": [
