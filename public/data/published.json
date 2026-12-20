@@ -1,22 +1,28 @@
 {
-  "generatedAt": "2026-12-20T06:31:29.843995+00:00",
+  "generatedAt": "2026-12-20T12:26:53.696867+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-20T06:31:29.843995+00:00"
+      "lastSuccessAt": "2026-12-20T12:26:53.696867+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-20T06:31:29.843995+00:00"
+      "lastSuccessAt": "2026-12-20T12:26:53.696867+00:00"
     }
   ],
   "posts": [
+    {
+      "channel": "naver",
+      "title": "서울 크리스마스에 뭐 하지? 12월 25일 즐길 거리 4가지",
+      "url": "https://blog.naver.com/todaypickkr/224523985834?fromRss=true&trackingCode=rss",
+      "publishedAt": "2026-12-20T07:46:38+00:00"
+    },
     {
       "channel": "naver",
       "title": "뱅쇼 만드는 법｜와인 한 병으로 준비하는 홈파티 뱅쇼",
@@ -312,10 +318,10 @@
       "publishedAt": "2026-11-22T10:19:24+00:00"
     },
     {
-      "channel": "naver",
-      "title": "겨울 고보습 바디케어 BEST 4 — 세타필 로션 12,360원부터 아토팜 스틱밤까지 실제 가격 비교",
-      "url": "https://blog.naver.com/todaypickkr/224486967372?fromRss=true&trackingCode=rss",
-      "publishedAt": "2026-11-22T04:31:44+00:00"
+      "channel": "tistory",
+      "title": "서울 크리스마스에 뭐 하지? 12월 25일 즐길 거리 4가지",
+      "url": "https://blog83848.tistory.com/97",
+      "publishedAt": "2026-12-20T07:47:49+00:00"
     },
     {
       "channel": "tistory",
@@ -370,12 +376,6 @@
       "title": "아침 얼굴 붓기 빼는 법 — 5분 루틴과 전날 저녁 예방 습관",
       "url": "https://blog83848.tistory.com/88",
       "publishedAt": "2026-12-08T03:44:14+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "피부묘기증 원인·증상부터 약국 항히스타민제·피부과 치료·생활 관리까지",
-      "url": "https://blog83848.tistory.com/87",
-      "publishedAt": "2026-12-07T12:21:34+00:00"
     }
   ]
 }
