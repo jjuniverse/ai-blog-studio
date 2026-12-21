@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-20T18:26:53.571010+00:00",
+  "generatedAt": "2026-12-21T00:47:38.760131+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-20T18:26:53.571010+00:00"
+      "lastSuccessAt": "2026-12-21T00:47:38.760131+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
-      "status": "error",
+      "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-20T12:26:53.696867+00:00",
-      "error": "URLError (RSS 조회 실패, 이전 기록 유지)"
+      "lastSuccessAt": "2026-12-21T00:47:38.760131+00:00"
     }
   ],
   "posts": [
@@ -320,6 +319,12 @@
     },
     {
       "channel": "tistory",
+      "title": "휴대폰으로 종이 문서 PDF 만들기｜아이폰·안드로이드 여러 장 스캔",
+      "url": "https://blog83848.tistory.com/98",
+      "publishedAt": "2026-12-20T13:12:43+00:00"
+    },
+    {
+      "channel": "tistory",
       "title": "서울 크리스마스에 뭐 하지? 12월 25일 즐길 거리 4가지",
       "url": "https://blog83848.tistory.com/97",
       "publishedAt": "2026-12-20T07:47:49+00:00"
@@ -371,12 +376,6 @@
       "title": "올바른 자세 — 거북목·허리 통증 줄이는 앉는 자세와 모니터 높이",
       "url": "https://blog83848.tistory.com/89",
       "publishedAt": "2026-12-08T03:57:51+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "아침 얼굴 붓기 빼는 법 — 5분 루틴과 전날 저녁 예방 습관",
-      "url": "https://blog83848.tistory.com/88",
-      "publishedAt": "2026-12-08T03:44:14+00:00"
     }
   ]
 }
