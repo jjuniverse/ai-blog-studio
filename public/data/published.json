@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T06:33:16.663726+00:00",
+  "generatedAt": "2026-12-22T12:28:42.629649+00:00",
   "sources": [
     {
       "channel": "naver",
       "feedUrl": "https://rss.blog.naver.com/todaypickkr.xml",
       "status": "ok",
       "count": 50,
-      "lastSuccessAt": "2026-12-22T06:33:16.663726+00:00"
+      "lastSuccessAt": "2026-12-22T12:28:42.629649+00:00"
     },
     {
       "channel": "tistory",
       "feedUrl": "https://blog83848.tistory.com/rss",
       "status": "ok",
       "count": 10,
-      "lastSuccessAt": "2026-12-22T06:33:16.663726+00:00"
+      "lastSuccessAt": "2026-12-22T12:28:42.629649+00:00"
     }
   ],
   "posts": [
@@ -319,6 +319,12 @@
     },
     {
       "channel": "tistory",
+      "title": "수건 세탁 방법과 보관법｜새 수건 첫 세탁부터 욕실 수납까지",
+      "url": "https://blog83848.tistory.com/99",
+      "publishedAt": "2026-12-22T08:03:44+00:00"
+    },
+    {
+      "channel": "tistory",
       "title": "휴대폰으로 종이 문서 PDF 만들기｜아이폰·안드로이드 여러 장 스캔",
       "url": "https://blog83848.tistory.com/98",
       "publishedAt": "2026-12-20T13:12:43+00:00"
@@ -370,12 +376,6 @@
       "title": "헷갈리는 일상 문법·맞춤법 구별법 — 되·돼, 안·않, 로서·로써",
       "url": "https://blog83848.tistory.com/90",
       "publishedAt": "2026-12-09T01:01:27+00:00"
-    },
-    {
-      "channel": "tistory",
-      "title": "올바른 자세 — 거북목·허리 통증 줄이는 앉는 자세와 모니터 높이",
-      "url": "https://blog83848.tistory.com/89",
-      "publishedAt": "2026-12-08T03:57:51+00:00"
     }
   ]
 }
