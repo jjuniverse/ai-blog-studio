@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-23T00:40:38.245271+00:00",
+  "generatedAt": "2026-12-23T06:33:19.979535+00:00",
   "disclaimer": "Editorial-only heuristics; no measured traffic, revenue or factual verification. Promotional topics are excluded from recommendations.",
   "candidates": [
+    {
+      "id": "0d7586d386210d",
+      "title": "Lee Know's KNOW: First Solo Album Debut With Stray Kids",
+      "category": "K-pop",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Lee Know's KNOW: First Solo Album Debut With Stray Kids - KarloBag.eu",
+          "publisher": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkotR0FHb2UtT0hyenB4TDc3d3lTMm9tdVRQelNMeHk5elpXUzltekdJV0hpSmRla05HZTBPcWU5cTBSM1RqaExzT0E2WGpDNlBFa2E4aDNOeXBmTU5XVUt0TGtTSXIwREc0TDYwVGw1WFRkUUd1TlM4UXNHdWllSGhYelBwekhkT2dMb1ZJSUZvQ2FadDljSUc3b2hoSWhPRmg4aENwNlJvRDRQNXpLaUlydFloZFE?oc=5",
+          "publishedAt": "2026-12-23T04:18:18+00:00"
+        },
+        {
+          "title": "Stray Kids' Lee Know to release first solo album - Aju Press",
+          "publisher": "Aju Press",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jS1NXbFJYSjBrT3A3UGN6dW5NWmhqRGUzTW9DRVh0bGZ2R19obU5yblNpWlRjQzZ4LVpLUTRiS3NVaDBueTIxd3BaNVVodV9jVGRoOWl0QUZDLU0?oc=5",
+          "publishedAt": "2026-12-23T01:29:22+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 45,
+        "independentPublisherCount": 2,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "research_required",
+      "reasons": [
+        "복수 매체 헤드라인 확인: 원문 및 공식 발표 추가 검증 필요"
+      ]
+    },
     {
       "id": "aad4e55b6f84ca",
       "title": "드라마 해리포터, OTT 공개일 25일",
@@ -75,16 +111,22 @@
       ]
     },
     {
-      "id": "776735d35c5bfd",
-      "title": "서산시, 24시간 AI 민원 안내 서비스 개시…생활민원 실시간 안내",
+      "id": "610759d2edf4eb",
+      "title": "서산시, 21일부터 24시간 AI 민원 안내 챗봇 운영",
       "category": "생활 정보",
       "region": "KO",
       "headlines": [
         {
-          "title": "서산시, 24시간 AI 민원 안내 서비스 개시…생활민원 실시간 안내 - 뉴스티앤티",
-          "publisher": "뉴스티앤티",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFaWxqUnVhMURKd2lQVWFXLWozZlJYN1hPSEhydVNRTmtaSkVGWlhhTHZZNWtEMEk3emk1cVlxNFdFYXE2RnVVU1N4SEpIc0FKZ1VNNkFYVDFFQnU3eGhWRkF6TF9qdFB3eWc?oc=5",
-          "publishedAt": "2026-12-21T09:12:29+00:00"
+          "title": "서산시, 21일부터 24시간 AI 민원 안내 챗봇 운영 - 포인트데일리",
+          "publisher": "포인트데일리",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uMEdnZlRGTHJZNlVpcEt5UzdkZ2dKRVhLOVNRM2ttNWNiNks2bHozaGFudnRyUmJFd3phQXREVTRuRUxGbzU3NC1ZcVd1SVNVLXRfTl9qcWJ2YkRzS1BsWjhJVXhDQzFyREJscEFWYXPSAXRBVV95cUxOeW1xWUFrMkhpOG80WldMQ2k3UTRtNFdDSTZoNHBObWs2ZTRxTVQzQW5ac29aaFdsQmMzWXd5X1JqZE1yZFN5Vy1wbmZrYkYtaDZiMU92bDh5M1dSLUp3NEttMDVRclVaMnJ5Yzg3bWI4ei13aA?oc=5",
+          "publishedAt": "2026-12-21T06:29:56+00:00"
+        },
+        {
+          "title": "서산시, 24시간 AI 민원 안내 서비스 제공... 21일부터 운영 - 충청타임즈",
+          "publisher": "충청타임즈",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1McW9wSGdwUU5fenV5NFJrd3hIamM5U3V2UkIyQnVCMWM0VHhFNTFERWpmVlJfUDNIOTF3X20ySXRDOHdGWHVoeVR1VWhCOFhlREo4SVJCT0wtd2RjOEpnNVdzeUhXa2Vf?oc=5",
+          "publishedAt": "2026-12-21T02:46:00+00:00"
         },
         {
           "title": "서산시, 24시간 민원 안내 'AI 챗봇' 서비스 본격 운영 - 대전일보",
@@ -99,28 +141,28 @@
           "publishedAt": "2026-12-21T01:25:30+00:00"
         },
         {
-          "title": "서산시, AI 챗봇 민원 안내 서비스 개시 - 매일일보",
-          "publisher": "매일일보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LemlUbWFGRlhxbkNJQUU0REtVM0U4RmNVa1oxNE1yeUFGSWFKV05Xa08xZ3hsb1BTa2ZNa0VSTHFpQ1RCeGtyZjVjbjdXNGFoWW9xN2xzY1lheGpaaUhuejlVVWg?oc=5",
-          "publishedAt": "2026-12-21T01:09:13+00:00"
+          "title": "서산시, '시간 구애 없는 민원 안내'... 21일부터 자체 서버 AI 챗봇 운영 - 뉴스워커",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxMTlNdDZnZGlDVHFQMUpXMGN2QXd1WXFkMmE3MWVRNWZOX3FhV0FIUTljNGU3RV9Xc25VcE43c0hCWWtKMW9DOHh2eWlSei1KMlZNQXJnTzVNVWptZWxnNHdkbWliRkUzWE9qTHZTT1bSAXRBVV95cUxQTWdTRGptSHZuSzc4YzFWY19MOTJwb2VHMW9XeGZ0WVdYdU5qblF5Tk9hMTRuSTNNT3l4US1vZDl3THZxaWM0X1hBUlhfdEI4dmYwalpoaVhmQWFjZjlTUnVRMTEwVktSSFlqejBVLUNnZ1c1Tw?oc=5",
+          "publishedAt": "2026-12-21T01:10:00+00:00"
         },
         {
-          "title": "서산시, 24시간 AI 민원 안내 서비스 제공 - 글로벌뉴스통신GNA",
-          "publisher": "글로벌뉴스통신GNA",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LeTRON2ZCbEJVY21Dc29SMHc2Ym5rNW1VMXBfeHZ4VU1ScXduSzBoc1VEX1lkZlNlNzdTelVaM1plTlVPTEdHWE5GVFNJLXNSUWh0RFFaSE9tX0Z0azB0ZGhEWWl4TmlybXdTekh1cnF5M2ZH?oc=5",
-          "publishedAt": "2026-12-21T01:04:29+00:00"
-        },
-        {
-          "title": "서산시, AI민원 서비스 24시간 가동 - 로컬투데이",
-          "publisher": "로컬투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZTDJ4RmFVUFBOMjAzdDhHWFl6a0wwbmZjd2Z2bnMxbnBGZVhpSV9zYkVSMDYzS2FDODFpNjIxYlF3QU1XUVY1a3FsOU5YMmhBZ3lMLUJMLXFOdHctNFNZdWc2TlhMVlFwU0p4cVlqYUU?oc=5",
-          "publishedAt": "2026-12-21T00:40:37+00:00"
+          "title": "서산시, 24시간 AI 민원 안내 서비스 21일부터 운영 | 프린트 | CC 뉴데일리 - 뉴데일리 충청세종",
+          "publisher": "뉴데일리 충청세종",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tTTFyUnFrMk1ENDZaRU5VYTRDSGlSZzBjLUE4QkxrV3FjaUdwVGQydURhcEtsNWdwN2w0RjByM0Iyb1ppQUl0RF8zREdqcHIyRUgyTFdkQTBFdFFlZ2ZGRHpBSUdZUUZzWnRlMEF1QkRUejg?oc=5",
+          "publishedAt": "2026-12-21T00:35:25+00:00"
         },
         {
           "title": "서산시, 24시간 AI 챗봇 민원 안내 서비스 21일부터 운영 - 아시아투데이",
           "publisher": "아시아투데이",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16T0h4aWJzLVFVdTQwOHpsQzNvLTd4Ymc1NjZyUEZ5N3MzRzRFaTFrb0RKNXA3ZUV6Tmw1U3MwMWwtV1VBTGJHc1lNWUItWHlEalplMFBlbWp1MHRXQ1BRYk1mNEdSNkJQMll2Q1Nn?oc=5",
           "publishedAt": "2026-12-21T00:30:22+00:00"
+        },
+        {
+          "title": "서산시, 24시간 민원 안내 ‘AI 챗봇’ 가동…자체 서버로 보안 강화 - 글로벌이코노믹",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGVwR1oxTDQ3bldLRjhJcEhzUTE0NXBlbzljaENmZ0ZheUxCdTZVOTBVNzF4ZldSRTdvQjhkRFhpWHh6bm5wZlNtVVFwdzdLYUVpWGtCV0Q3aVFWRkpweGwza3hGU0ZudEsteW4xd0ROcVVFc0VlbWdGNURFS3NKcUxRVmI?oc=5",
+          "publishedAt": "2026-12-21T00:12:08+00:00"
         }
       ],
       "scores": {
@@ -128,7 +170,7 @@
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
         "coverageHeuristic": 75,
-        "independentPublisherCount": 7,
+        "independentPublisherCount": 8,
         "riskFlag": false,
         "promotionFlag": false,
         "measuredTraffic": null,
@@ -141,36 +183,30 @@
       ]
     },
     {
-      "id": "8704211742ecb7",
-      "title": "서산시, '시간 구애 없는 민원 안내'... 21일부터 자체 서버 AI 챗봇 운영",
-      "category": "생활 정보",
+      "id": "8384db3ad63782",
+      "title": "김천시, 2027 노인일자리 참여자 24일까지 모집",
+      "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "서산시, '시간 구애 없는 민원 안내'... 21일부터 자체 서버 AI 챗봇 운영 - 뉴스워커",
-          "publisher": "뉴스워커",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxMTlNdDZnZGlDVHFQMUpXMGN2QXd1WXFkMmE3MWVRNWZOX3FhV0FIUTljNGU3RV9Xc25VcE43c0hCWWtKMW9DOHh2eWlSei1KMlZNQXJnTzVNVWptZWxnNHdkbWliRkUzWE9qTHZTT1bSAXRBVV95cUxQTWdTRGptSHZuSzc4YzFWY19MOTJwb2VHMW9XeGZ0WVdYdU5qblF5Tk9hMTRuSTNNT3l4US1vZDl3THZxaWM0X1hBUlhfdEI4dmYwalpoaVhmQWFjZjlTUnVRMTEwVktSSFlqejBVLUNnZ1c1Tw?oc=5",
-          "publishedAt": "2026-12-21T01:10:00+00:00"
+          "title": "김천시, 2027 노인일자리 참여자 24일까지 모집 - Tbc.co.kr",
+          "publisher": "Tbc.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjdLZjhRekMzd3N2TWd2QXdTSnJpUzJYdVR1b296dGpQSF82ZmdyX3lJdUZMYzB3REY1Mll4aEFqcFhESVBQUXprdjBUdWhBMUN6VVJmbG9IRENnX24xZ2VaelRVNjE2ajFyZHZIQm0xeDVMY2gwcnVubmhhOE02X21UMTkydw?oc=5",
+          "publishedAt": "2026-12-18T08:00:00+00:00"
         },
         {
-          "title": "서산시, 24시간 AI 민원 챗봇 21일부터 운영…대형폐기물·여권·출산지원금까지 안내 - 아시아뉴스통신",
-          "publisher": "아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NWGxrTEVxSUlIMFhUNGRYOGxYZVJoN2txbndHNnJYVkRkMDhDS2lxcGpGR3FHOVlDbE5EN0VIc3NNMXdBTEVzVFlpc200S0NrUTFjWVhzTk9nVlRCUlpOVUxR?oc=5",
-          "publishedAt": "2026-12-21T00:59:23+00:00"
-        },
-        {
-          "title": "서산시, 24시간 AI 민원 안내 시대 열었다…21일부터 운영 - 뉴스1",
-          "publisher": "뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mNnVBcE5rR3pQUjZMajUwWkpGX0hFdTRCNXA2bDAxYlR5QXBTbmNTd3F5OVFPZ25WMmpFdWswMElrQ0ItRUVERkJ6eUlFQ3hLLWpyeTEyUnNLcDRJR3N3Mw?oc=5",
-          "publishedAt": "2026-12-20T23:35:45+00:00"
+          "title": "김천시, 2027년 노인일자리 참여자 모집기간 연장 - 데일리대구경북뉴스",
+          "publisher": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42cmxtb0M5Yk9McWJmVEt3dG5MSnBkelpvYV9TUm00OFhUdktXNjFnZHhfMFRVSl9kV2o3M1dKb09XREc4LXQzQXZKTGhwQkZBcjI3MXVCLXVEX0FGUGl5U3k5Vm84UQ?oc=5",
+          "publishedAt": "2026-12-18T02:57:01+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 34,
+        "editorialPriority": 28,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
-        "coverageHeuristic": 60,
-        "independentPublisherCount": 3,
+        "coverageHeuristic": 45,
+        "independentPublisherCount": 2,
         "riskFlag": false,
         "promotionFlag": false,
         "measuredTraffic": null,
@@ -183,82 +219,22 @@
       ]
     },
     {
-      "id": "02bbf9a0fa48c9",
-      "title": "'20세기 아이돌' 핑클, 21세기 컴백 대작전..'핑클컴퍼니' 내년 1월 첫 방송 [공식]",
+      "id": "ebe6792276a5db",
+      "title": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours!",
       "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "'20세기 아이돌' 핑클, 21세기 컴백 대작전..'핑클컴퍼니' 내년 1월 첫 방송 [공식] - OSEN",
-          "publisher": "OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EZE00MHhvR28td0xISGNxdm1iM2hhV3dSUElBNW5STDE4LXlMOEt2X2JGUEgxMUFfQnRhc1NYYW44RGZmWHo5Ml83V09CU2FvZXdUbg?oc=5",
-          "publishedAt": "2026-12-23T00:25:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "561d91b5cf4f9a",
-      "title": "[K-drama Wrap-up 2026] Biggest hits, surprises, misses",
-      "category": "K-드라마",
       "region": "EN",
       "headlines": [
         {
-          "title": "[K-drama Wrap-up 2026] Biggest hits, surprises, misses - The Korea Herald",
-          "publisher": "The Korea Herald",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LQ1NWZzRLZk5aYTJrVTV1X2ZFajVqenJRYjFYRVotSmhTdnJQNTFnVHBHZjlpY1ZGZ1RUOVRHRm1GYU5VVzhqNXl2ejFwc29iV2tGRG9mVQ?oc=5",
-          "publishedAt": "2026-12-23T00:00:00+00:00"
+          "title": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours! - Dojeon Media",
+          "publisher": "Dojeon Media",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUVHYk9iZmsxTmo4SWxhcDNrV1JvZTF5TWJrUXBacFdzcjR0M3FlQms5RlBlaGQ0WXlhVGJCWkhSZFNTNmZsam1HNW0zTTVsa3kybnhoYlp5RnFNdGxJTHRQeGx5bXVGV0tFcHRHbHZFRk9FcUJDTjhxaXZXRHZPTlVudGFELUVMckYyaTZCdkI2b2RJMTlzckJVWjgxSjZzNG5mTnpndDh0T3JwVG5lMFF1ckhXX0l5SU9wRnlPTjN1SWhQanZiZA?oc=5",
+          "publishedAt": "2026-12-23T05:00:22+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 22,
+        "editorialPriority": 24,
         "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "1c5aa804a38653",
-      "title": "의원님이 보우하사, 첫방송·출연진은",
-      "category": "연예",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "의원님이 보우하사, 첫방송·출연진은 - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14clRka0ZOV3VscFd2WEtieFFrQWFpNWdnQnA4dXY3OFJGMFc3Nnk3LVNkNGFQc3FrN1BFUlpBR2lMMC1tR21KdzcxX0RUbmFxSThKNk1tVTZHYkliU05pV01NTXg?oc=5",
-          "publishedAt": "2026-12-22T23:23:53+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
+        "shortformFitHeuristic": 38,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -315,6 +291,127 @@
           "publisher": "서울특별시",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0YU1LM1AtOUZITFBZcnlPQ2luaEhlMEpDaEw4M2tkenZPX1NZOGZSLWhTMkZZV1lYYzVGRy04aUZoNDFqVzlycUlsRkw2dEdlam1HOHc0UmQ?oc=5",
           "publishedAt": "2026-12-18T06:09:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 26,
+        "shortformFitHeuristic": 52,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "02bbf9a0fa48c9",
+      "title": "'20세기 아이돌' 핑클, 21세기 컴백 대작전..'핑클컴퍼니' 내년 1월 첫 방송 [공식]",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "'20세기 아이돌' 핑클, 21세기 컴백 대작전..'핑클컴퍼니' 내년 1월 첫 방송 [공식] - OSEN",
+          "publisher": "OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EZE00MHhvR28td0xISGNxdm1iM2hhV3dSUElBNW5STDE4LXlMOEt2X2JGUEgxMUFfQnRhc1NYYW44RGZmWHo5Ml83V09CU2FvZXdUbg?oc=5",
+          "publishedAt": "2026-12-23T00:25:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 60,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "1c5aa804a38653",
+      "title": "의원님이 보우하사, 첫방송·출연진은",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "의원님이 보우하사, 첫방송·출연진은 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14clRka0ZOV3VscFd2WEtieFFrQWFpNWdnQnA4dXY3OFJGMFc3Nnk3LVNkNGFQc3FrN1BFUlpBR2lMMC1tR21KdzcxX0RUbmFxSThKNk1tVTZHYkliU05pV01NTXg?oc=5",
+          "publishedAt": "2026-12-22T23:23:53+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 60,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "561d91b5cf4f9a",
+      "title": "[K-drama Wrap-up 2026] Biggest hits, surprises, misses",
+      "category": "K-드라마",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "[K-drama Wrap-up 2026] Biggest hits, surprises, misses - The Korea Herald",
+          "publisher": "The Korea Herald",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LQ1NWZzRLZk5aYTJrVTV1X2ZFajVqenJRYjFYRVotSmhTdnJQNTFnVHBHZjlpY1ZGZ1RUOVRHRm1GYU5VVzhqNXl2ejFwc29iV2tGRG9mVQ?oc=5",
+          "publishedAt": "2026-12-23T00:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "84042c75f2fb6e",
+      "title": "기가요 인터넷 TV 렌탈 결합 최대 78만원 혜택 상세 안내｜정수기·생활가전 렌탈 사은품 및 가입조건 비교",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "기가요 인터넷 TV 렌탈 결합 최대 78만원 혜택 상세 안내｜정수기·생활가전 렌탈 사은품 및 가입조건 비교 - 유스연합",
+          "publisher": "유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxWlpIQmRjYTMxMFhzVUs3VUJndXFjZmc5cHp2WV9XQ2ZOSGtUdl9XU2xzWjl5cW5oaDJ5Z1VkbDBHdE9SMk9RY2hUUUpWdGxkY1lV?oc=5",
+          "publishedAt": "2026-12-22T12:02:43+00:00"
         }
       ],
       "scores": {
@@ -396,22 +493,22 @@
       ]
     },
     {
-      "id": "0ba4d8ee671fda",
-      "title": "주민센터 사칭 보이스피싱, 릴레이 기관 사칭 수법과 예방법",
-      "category": "생활 정보",
-      "region": "KO",
+      "id": "cc02349a942d5f",
+      "title": "Best AI Contract Review Software in 2026 (Top-Rated Tools Reviewed & Compared)",
+      "category": "AI·생산성",
+      "region": "EN",
       "headlines": [
         {
-          "title": "주민센터 사칭 보이스피싱, 릴레이 기관 사칭 수법과 예방법 - KB Think",
-          "publisher": "KB Think",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OODBGa3FEZTltYV9JekM3VlZSNXZuMnBxY1ZvQVEwRzZJMVdtNHFsY1FwQWZYUC1WeHpRb1pycm42NmhXQklyUWhXbDQ3QUxlMVpsQjRvMlFrVWpVNDBnSXNsalpqRXhlN0REM1BqaWE?oc=5",
-          "publishedAt": "2026-12-17T02:00:00+00:00"
+          "title": "Best AI Contract Review Software in 2026 (Top-Rated Tools Reviewed & Compared) - Quasa.io",
+          "publisher": "Quasa.io",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0x4OTlJdUdlcXZJc0xDVmp4TkZrVDh6eUxNRUJPNHZYdEhacVBCSXNxUW1QTGFMZFVGeVVJdEFiWXk0WWVhRjZDTHpVdmpYWHVIN1VzMDJXa0lSUy1ndG1ZaXVYaURjZ3hocDJxTFBWcE5Qb1k0RVVrTHRibHhRaUxqbnBjUW1reUNMcFVJQkJwN2hGX3lGUjZEYkpxZEVyclRj?oc=5",
+          "publishedAt": "2026-12-16T11:30:57+00:00"
         }
       ],
       "scores": {
         "editorialPriority": 34,
-        "commercialFitHeuristic": 26,
-        "shortformFitHeuristic": 52,
+        "commercialFitHeuristic": 42,
+        "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -423,20 +520,81 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
+        "사용법·비교 등 정보 탐색 의도 단서",
+        "도구·생산성 관련 키워드"
       ]
     },
     {
-      "id": "4251ea7bed5259",
-      "title": "[공식]홍진영, 1년 6개월만 본업 컴백",
+      "id": "831d35490cbb24",
+      "title": "시흥시남부노인복지관, 더네이버스타운과 지역복지 증진 위한 업무협약 체결",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "시흥시남부노인복지관, 더네이버스타운과 지역복지 증진 위한 업무협약 체결 - 복지타임즈",
+          "publisher": "복지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BUjk3T2ZqZHJ4SjdEQnN3ZXdDcWVFVFFpTnBkN0Z1dk55ZzZOOU5KQkRrZjRicy1Nd3dMaW9yLWlxQVNhNjZMd0NJRjI3UWRGaG5HT3R3bndVUnkyS2JkeHdpMGREZTZWRXN3?oc=5",
+          "publishedAt": "2026-12-23T02:24:33+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "b7198636555541",
+      "title": "‘데뷔 30주년 앞둔’ 핑클, 22년 만에 정식 완전체 컴백…‘핑클컴퍼니’ 내년 1월 방송 [공식]",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "[공식]홍진영, 1년 6개월만 본업 컴백 - 스타뉴스",
-          "publisher": "스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94ZHR3RzV5R0dkNWlmNzRrUkFmc2xReVlWWlR2Q0ZnVHoySWx0bkhhMnJSdm5CYlppZGVQM2NYRjBIODNFU3U2S0txdTJqNHpnN0Q4LTJLUTBoRW1OVDBMMktfWUNvRDB2NVRORHRrMVBhZkV1?oc=5",
-          "publishedAt": "2026-12-21T00:04:03+00:00"
+          "title": "‘데뷔 30주년 앞둔’ 핑클, 22년 만에 정식 완전체 컴백…‘핑클컴퍼니’ 내년 1월 방송 [공식] - 매일경제",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSG4zdnNFUXFFYUU0aTFJaEx6Y21DV2hOa0tkUXNYRnctaTZtVmNpak5CLXJ2MmQ2VlpmRkc0RG5ydXZPb3RZUkJISVJIYlZ2ejBqZ3JoNTBlYlFPcm1sREtHcFlEZw?oc=5",
+          "publishedAt": "2026-12-23T00:17:45+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 60,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "9bb12861c50524",
+      "title": "환승연애5 공개일·출연진 공개",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "환승연애5 공개일·출연진 공개 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PV3JWLVdKYXlfMWJkSTdvanNiR05tVHVlRWd1dFBKNk55eTBoSXEtTUI3VG95YzduMmNESEdKOFByNGlXVWVkdlJFWXhCMWVzYnZlVFJSaEFvNk04MXpnRGNVMWk?oc=5",
+          "publishedAt": "2026-12-22T23:14:37+00:00"
         }
       ],
       "scores": {
@@ -487,52 +645,22 @@
       ]
     },
     {
-      "id": "85a1d6418fb542",
-      "title": "현혹 공개일·OTT·출연진은",
-      "category": "연예",
+      "id": "0ba4d8ee671fda",
+      "title": "주민센터 사칭 보이스피싱, 릴레이 기관 사칭 수법과 예방법",
+      "category": "생활 정보",
       "region": "KO",
       "headlines": [
         {
-          "title": "현혹 공개일·OTT·출연진은 - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pd3RTcUF2OENuU3BDTzUxd293a1ZSUUpwbXZYMGdGYWphbW5iVEU5b1ktYjdMaGRTSDh6TG83RF9qSmtRdHJhcV9RcVdEODNHM1Z4NWlaWnVMdk1iUE5NOUJsMTA?oc=5",
-          "publishedAt": "2026-12-22T23:15:56+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "cc02349a942d5f",
-      "title": "Best AI Contract Review Software in 2026 (Top-Rated Tools Reviewed & Compared)",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Best AI Contract Review Software in 2026 (Top-Rated Tools Reviewed & Compared) - Quasa.io",
-          "publisher": "Quasa.io",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0x4OTlJdUdlcXZJc0xDVmp4TkZrVDh6eUxNRUJPNHZYdEhacVBCSXNxUW1QTGFMZFVGeVVJdEFiWXk0WWVhRjZDTHpVdmpYWHVIN1VzMDJXa0lSUy1ndG1ZaXVYaURjZ3hocDJxTFBWcE5Qb1k0RVVrTHRibHhRaUxqbnBjUW1reUNMcFVJQkJwN2hGX3lGUjZEYkpxZEVyclRj?oc=5",
-          "publishedAt": "2026-12-16T11:30:57+00:00"
+          "title": "주민센터 사칭 보이스피싱, 릴레이 기관 사칭 수법과 예방법 - KB Think",
+          "publisher": "KB Think",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OODBGa3FEZTltYV9JekM3VlZSNXZuMnBxY1ZvQVEwRzZJMVdtNHFsY1FwQWZYUC1WeHpRb1pycm42NmhXQklyUWhXbDQ3QUxlMVpsQjRvMlFrVWpVNDBnSXNsalpqRXhlN0REM1BqaWE?oc=5",
+          "publishedAt": "2026-12-17T02:00:00+00:00"
         }
       ],
       "scores": {
         "editorialPriority": 34,
-        "commercialFitHeuristic": 42,
-        "shortformFitHeuristic": 30,
+        "commercialFitHeuristic": 26,
+        "shortformFitHeuristic": 52,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -544,38 +672,7 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "876584fea089a9",
-      "title": "강진군, 집배원이 어르신 돌봄 빈틈 잇는 '핫라인' 된다",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "강진군, 집배원이 어르신 돌봄 빈틈 잇는 '핫라인' 된다 - 전남일보|진일보",
-          "publisher": "전남일보|진일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRM3JKRWZHNlMxOVVONnFmS2Q4c194SGg2dGhDZDdaZnZNNzNJeVVaSFpocTdDa2JmSlZBY3pKZmxTbXg4Zjc0VUtvVmt3SjZXc2FjcnRsdTRIUk5VUkVZNTlvQ1BUSkh0VkFXM19Ddw?oc=5",
-          "publishedAt": "2026-12-22T15:30:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+        "사용법·비교 등 정보 탐색 의도 단서"
       ]
     },
     {
@@ -639,96 +736,6 @@
       ]
     },
     {
-      "id": "395c4b27890a2e",
-      "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문 - 장애인인식개선신문",
-          "publisher": "장애인인식개선신문",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9INThGSEJQSFJiUG5iVTVvOTY5NHRCZHhEeDcwblRsRFpiXzRJbkZGWFd0YWRTSG1xSEFnODB6S3VzYnfSAV9BVV95cUxNcWlOWWdlQ2hjZ3NWWUNqSkhnNl9EUFFHM3JITUVHNG1ocXJvU2ZZS2VuWm1KU0FkUGI1eEd3VDFDaFRHOF9tTVAzMi1Bazlrcy1DeVpWUWxmUjlXT0M0dw?oc=5",
-          "publishedAt": "2026-12-21T03:49:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "031f75e345284a",
-      "title": "[공식]'AAA 2관왕' 제베원, 내년 1월 18일 미니 7집 완전체 컴백",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "[공식]'AAA 2관왕' 제베원, 내년 1월 18일 미니 7집 완전체 컴백 - 스타뉴스",
-          "publisher": "스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YY1M4YXg3WE8weW1wRGxJejRLTEtoeXN1Rk5keWJRQWhPUWtxbENuLS1rQ0tfWng4Ymh3MXZuUzJ3dHBYcnRwSF9Lb3dzb2pNYTdBLXhTRE1NZmxSNGNiYU5HN3dsTXItS2ZzbU1XWmI2dENQ?oc=5",
-          "publishedAt": "2026-12-20T22:52:35+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "9bb12861c50524",
-      "title": "환승연애5 공개일·출연진 공개",
-      "category": "연예",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "환승연애5 공개일·출연진 공개 - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PV3JWLVdKYXlfMWJkSTdvanNiR05tVHVlRWd1dFBKNk55eTBoSXEtTUI3VG95YzduMmNESEdKOFByNGlXVWVkdlJFWXhCMWVzYnZlVFJSaEFvNk04MXpnRGNVMWk?oc=5",
-          "publishedAt": "2026-12-22T23:14:37+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
       "id": "7a77eead041775",
       "title": "vivo V80 Review: Camera, Battery and AI Features",
       "category": "AI·생산성",
@@ -760,16 +767,16 @@
       ]
     },
     {
-      "id": "e1a262610a2857",
-      "title": "산하기관 > 강남복지재단 > 재단소식 > 사진갤러리",
+      "id": "e14e9cc2f94e46",
+      "title": "주거복지 최일선…경기도, 31개 시군 전역에 주거복지센터 문 열었다!",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "산하기관 > 강남복지재단 > 재단소식 > 사진갤러리 - 강남구청",
-          "publisher": "강남구청",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FQ0Z1QlJEWGFaSUprRFkwVmtFMkFCT0xaaEVMNDRrTV8tZDA4NmFYY0poRUhyWXQwR2FTeFU0YU0taDVOWkNrN0RGZXNpUGpfWDBzcVlGd2xkYm16WWJoNjVyS1Y1STJQUDlkWlRIdF9JUkEwdkxzQzlwQTQ?oc=5",
-          "publishedAt": "2026-12-22T12:00:30+00:00"
+          "title": "주거복지 최일선…경기도, 31개 시군 전역에 주거복지센터 문 열었다! - 경기도뉴스포털",
+          "publisher": "경기도뉴스포털",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5FbnA0SV9nNUVkTmQ2RnBrR2xWOHpiYnNNTlpCM2tLcUxQdWJ4aXdnYjVCZlpIZm9uRFlla09oaFNLbXlVWGZTWUVtaUxzZWZpWTJxRmwtY2pEMW9OMTRFbHNNLTBwdVZ6ZHA0NkY1NkJfMWZFb1NkdVZFWndzTnNIYmNuR054YzRaU0UtODh5N29kcDd2UkIxNjFUWXlJU1d1R0QtV3JqMG1HMWpR?oc=5",
+          "publishedAt": "2026-12-23T02:04:00+00:00"
         }
       ],
       "scores": {
@@ -790,82 +797,22 @@
       ]
     },
     {
-      "id": "35fa51ccb6616f",
-      "title": "ZB1 to Make Full-Group Comeback on January 18, 2027...Fine-Dining Spoiler",
-      "category": "K-pop",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "ZB1 to Make Full-Group Comeback on January 18, 2027...Fine-Dining Spoiler - 스포츠조선",
-          "publisher": "스포츠조선",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYkFXc1NDQmhYWnNyOUE1MUw0b1FaRHlPMUk5Wk1IeDVIVW9Yak5QMXZDQ0NvVFd1Z1gyZDdDWDJ5VUxRbDZta3lIWVZPTTYwaUJMVTYydHZFU3NxY0J5Si1TR3ZHUFl5Zk1veU50ODZ3OENRSmdXNmxkTkhXOTVQR01Bbw?oc=5",
-          "publishedAt": "2026-12-20T22:40:16+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "b15cdd30add707",
-      "title": "서산시, 24시간 민원 안내 ‘AI 챗봇’ 가동…자체 서버로 보안 강화",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "서산시, 24시간 민원 안내 ‘AI 챗봇’ 가동…자체 서버로 보안 강화 - 글로벌이코노믹",
-          "publisher": "글로벌이코노믹",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGVwR1oxTDQ3bldLRjhJcEhzUTE0NXBlbzljaENmZ0ZheUxCdTZVOTBVNzF4ZldSRTdvQjhkRFhpWHh6bm5wZlNtVVFwdzdLYUVpWGtCV0Q3aVFWRkpweGwza3hGU0ZudEsteW4xd0ROcVVFc0VlbWdGNURFS3NKcUxRVmI?oc=5",
-          "publishedAt": "2026-12-21T00:12:08+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "2bdc76301df5ff",
-      "title": "2027년 상반기 1~3일 해외여행 항공권 검색 늘어…연말 여행·공연 동향",
+      "id": "4251ea7bed5259",
+      "title": "[공식]홍진영, 1년 6개월만 본업 컴백",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "2027년 상반기 1~3일 해외여행 항공권 검색 늘어…연말 여행·공연 동향 - 데일리팝",
-          "publisher": "데일리팝",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mc2stbGl1ZHJZcmlKbnE2dmZuSHZLWXN1c0NUVUM0a1QzS3A1WEx3Ukd3ekh3dUlqVTBHbmUtaVlSLUNiVklvU2lFWS1JcndDaU1OYWFSYWhqVjB3dmN3ODNmSi1QTy1G?oc=5",
-          "publishedAt": "2026-12-23T00:31:00+00:00"
+          "title": "[공식]홍진영, 1년 6개월만 본업 컴백 - 스타뉴스",
+          "publisher": "스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94ZHR3RzV5R0dkNWlmNzRrUkFmc2xReVlWWlR2Q0ZnVHoySWx0bkhhMnJSdm5CYlppZGVQM2NYRjBIODNFU3U2S0txdTJqNHpnN0Q4LTJLUTBoRW1OVDBMMktfWUNvRDB2NVRORHRrMVBhZkV1?oc=5",
+          "publishedAt": "2026-12-21T00:04:03+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 24,
+        "editorialPriority": 30,
         "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
+        "shortformFitHeuristic": 60,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -910,47 +857,16 @@
       ]
     },
     {
-      "id": "a9f9ab2756ab00",
-      "title": "Comparison of cone beam computed tomography measurements obtained after manual and AI-assisted head positioning and reconstruction",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Comparison of cone beam computed tomography measurements obtained after manual and AI-assisted head positioning and reconstruction - Bioengineer.org",
-          "publisher": "Bioengineer.org",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlJfWGVxMjNRRV9ZbWpTeDRhUFNSNVg3T1lDaHc3Qno2emQzWUk5cFhnRXE0NGdFUE9kR2lsRndtd29SLVBCT2dtRHdJTURsc0Y4THczZ1NYUE9faHNjNmIzNWJHYkdhMkVZREpDeUQ4bUltWDVKRzRrYjdkMDduZ2hXY2IzSlJBd2xrU0VmYTRuajBieHk0VGVxaW85bV9EeEMxWjFkaUJuUlhQVV83VGphVlBtNVBfU1FOOUN2Q1cwMlZISmN5bDlRWV9GeldfTENfRlZaOUF0MUFMMHdmaE5QV0kxRXlCX0Nj?oc=5",
-          "publishedAt": "2026-12-19T04:44:05+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 30,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
-      ]
-    },
-    {
-      "id": "566fca012d575e",
-      "title": "일제강점기~민주화…어르신 삶 속에 새겨진 현대사",
-      "category": "시니어·복지",
+      "id": "395c4b27890a2e",
+      "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문",
+      "category": "생활 정보",
       "region": "KO",
       "headlines": [
         {
-          "title": "일제강점기~민주화…어르신 삶 속에 새겨진 현대사 - 경향신문",
-          "publisher": "경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nOFc1Mk9JTWZzYXZ5SXo3Slkza004V1dPWHk3WEYtbXZBUjNaZzhvQmNyRVdaZ2xwUFdoMThhUWV1MS1TUW5yTkVTOWJobmFWZjg1SEQwSTFZZ9IBX0FVX3lxTFBjbjVCM0I3Y3ptU3VEaWFDZkk1TVBMdlZPU2dFeXVldWVCZTBpOTFXRGxHWmQzVjlGUnpnYS13bjMzM014LVdodlozMU9fdVR3dHFBQy1MSVl0X3lFZzN3?oc=5",
-          "publishedAt": "2026-12-22T11:20:00+00:00"
+          "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문 - 장애인인식개선신문",
+          "publisher": "장애인인식개선신문",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9INThGSEJQSFJiUG5iVTVvOTY5NHRCZHhEeDcwblRsRFpiXzRJbkZGWFd0YWRTSG1xSEFnODB6S3VzYnfSAV9BVV95cUxNcWlOWWdlQ2hjZ3NWWUNqSkhnNl9EUFFHM3JITUVHNG1ocXJvU2ZZS2VuWm1KU0FkUGI1eEd3VDFDaFRHOF9tTVAzMi1Bazlrcy1DeVpWUWxmUjlXT0M0dw?oc=5",
+          "publishedAt": "2026-12-21T03:49:00+00:00"
         }
       ],
       "scores": {
@@ -1001,16 +917,47 @@
       ]
     },
     {
-      "id": "78d41172534e0f",
-      "title": "고성능 AI 1년간 무료! '청년 AI 성장권' 50만 명 지원",
-      "category": "생활 정보",
+      "id": "a9f9ab2756ab00",
+      "title": "Comparison of cone beam computed tomography measurements obtained after manual and AI-assisted head positioning and reconstruction",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Comparison of cone beam computed tomography measurements obtained after manual and AI-assisted head positioning and reconstruction - Bioengineer.org",
+          "publisher": "Bioengineer.org",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlJfWGVxMjNRRV9ZbWpTeDRhUFNSNVg3T1lDaHc3Qno2emQzWUk5cFhnRXE0NGdFUE9kR2lsRndtd29SLVBCT2dtRHdJTURsc0Y4THczZ1NYUE9faHNjNmIzNWJHYkdhMkVZREpDeUQ4bUltWDVKRzRrYjdkMDduZ2hXY2IzSlJBd2xrU0VmYTRuajBieHk0VGVxaW85bV9EeEMxWjFkaUJuUlhQVV83VGphVlBtNVBfU1FOOUN2Q1cwMlZISmN5bDlRWV9GeldfTENfRlZaOUF0MUFMMHdmaE5QV0kxRXlCX0Nj?oc=5",
+          "publishedAt": "2026-12-19T04:44:05+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 30,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "f30554db157687",
+      "title": "부산자생한방병원 “어르신의 겨울에 온기를 더합니다” > 뉴스",
+      "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "고성능 AI 1년간 무료! '청년 AI 성장권' 50만 명 지원 - 서울특별시",
-          "publisher": "서울특별시",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xNXFCenduNlBLZUhGTm5tLThkU0ZmaWFiNXdNTmV0elhFaXc2VXVrQnVydTFZNTN1eUtlUDFDR3VranZZSFBLcjF6cHZSNGNtS0pRT2k1ZmU?oc=5",
-          "publishedAt": "2026-12-18T07:03:34+00:00"
+          "title": "부산자생한방병원 “어르신의 겨울에 온기를 더합니다” > 뉴스 - 한의신문",
+          "publisher": "한의신문",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JXzJjX045QmhaVkY4eFZicUJOVGVNU2Z5a1NFZ0JyYzA5RUgxYmFqNlVvNWlPdUlUNTROejJnS2E4U2RyZFBJWHBzaEZqS0dSWTh4ZVlTVEV2OXBYMmxqdDNzSHF0YlhaT0tFTlMwMmh1UQ?oc=5",
+          "publishedAt": "2026-12-23T01:59:00+00:00"
         }
       ],
       "scores": {
@@ -1031,16 +978,46 @@
       ]
     },
     {
-      "id": "bf454913d37113",
-      "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정",
+      "id": "031f75e345284a",
+      "title": "[공식]'AAA 2관왕' 제베원, 내년 1월 18일 미니 7집 완전체 컴백",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정 - 마이데일리",
-          "publisher": "마이데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9STmZ5Y0JNd19JSXJmNE00bjN4N2ttcF81VkZLMVY3dmtfSXJEOE40dkpDd016YzdCUW50NDg2NGdHZXZjWDNRQ1d5TlZ5YWYxWVdGdkgyekZiZmNVaXNrcnJnQjFUdw?oc=5",
-          "publishedAt": "2026-12-23T00:07:43+00:00"
+          "title": "[공식]'AAA 2관왕' 제베원, 내년 1월 18일 미니 7집 완전체 컴백 - 스타뉴스",
+          "publisher": "스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YY1M4YXg3WE8weW1wRGxJejRLTEtoeXN1Rk5keWJRQWhPUWtxbENuLS1rQ0tfWng4Ymh3MXZuUzJ3dHBYcnRwSF9Lb3dzb2pNYTdBLXhTRE1NZmxSNGNiYU5HN3dsTXItS2ZzbU1XWmI2dENQ?oc=5",
+          "publishedAt": "2026-12-20T22:52:35+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 60,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "7194bf81d84ad4",
+      "title": "윤계상 추자현 부부 확정",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "윤계상 추자현 부부 확정 - 톱스타뉴스",
+          "publisher": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mX201SmhFbkVpUW5GcVlfY1AyUndwSTl5Q01pd3Z3SThZbER6QjJZcHBlZmxMVE5aUUNYWWNBaE10a2FsZmh0eUhISkd2QUFoTWNPODVIUVZwOERvOFdZNmlxRWYtY0ZUNWRUWmpYc0FJUQ?oc=5",
+          "publishedAt": "2026-12-23T02:12:59+00:00"
         }
       ],
       "scores": {
@@ -1061,22 +1038,22 @@
       ]
     },
     {
-      "id": "989a32e6e955f8",
-      "title": "SBS 밴드왕…방청·참가자·출연진?",
-      "category": "연예",
+      "id": "1072a020494d50",
+      "title": "서산시, AI 챗봇 민원 안내 서비스 개시",
+      "category": "생활 정보",
       "region": "KO",
       "headlines": [
         {
-          "title": "SBS 밴드왕…방청·참가자·출연진? - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YeWx0bExmb1Y1WmI4TkE2dUVfWTlZR3h3dGduWnBYZEZucFV0eGg3SW5NZUhVTXlDUkEzLTk1cDBxLVBpbVpIRTNrQmJsdktYY0RqS1JuOXUxUlNEYnFsVkhfNlU?oc=5",
-          "publishedAt": "2026-12-22T13:58:58+00:00"
+          "title": "서산시, AI 챗봇 민원 안내 서비스 개시 - 매일일보",
+          "publisher": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LemlUbWFGRlhxbkNJQUU0REtVM0U4RmNVa1oxNE1yeUFGSWFKV05Xa08xZ3hsb1BTa2ZNa0VSTHFpQ1RCeGtyZjVjbjdXNGFoWW9xN2xzY1lheGpaaUhuejlVVWg?oc=5",
+          "publishedAt": "2026-12-21T01:09:13+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 30,
+        "editorialPriority": 22,
         "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
+        "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -1122,22 +1099,384 @@
       ]
     },
     {
-      "id": "d3639152e6fbc2",
-      "title": "추미애, 여주 햇빛소득마을·안성의료복지협동조합 찾아 “사회연대경제 모범사례. 확산에 노력하겠다”",
+      "id": "c0cc71ad1431a2",
+      "title": "영양군, 영양사회복지재단설립 기본계획 연구용역 최종보고회 개최",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "추미애, 여주 햇빛소득마을·안성의료복지협동조합 찾아 “사회연대경제 모범사례. 확산에 노력하겠다” - 경기도뉴스포털",
-          "publisher": "경기도뉴스포털",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWlxRVpOMWdZd1lNTHJ4T0dHbUdlalZfb0h6aTlOcFA0R1F4Z2lNbXJnRmdwLWpuMnRiSVVwRjRYTm1tN1JxU0dzMDIxT2tsUzJNa3M3WFBmVWlhandWcFdoUXd0YVE2Z0QzaUV5SVJNWDZDa01GeUdfSVBhWTFFUjVBVDI?oc=5",
-          "publishedAt": "2026-12-22T07:29:42+00:00"
+          "title": "영양군, 영양사회복지재단설립 기본계획 연구용역 최종보고회 개최 - 데일리대구경북뉴스",
+          "publisher": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1aVZhSFBUQkZSc280dFY5OUw2RTVuRno4Y3VyNkExUlpsZXp3Y2RFZHItUUV2bkxnZzN0VEhjb0xJS2ZGNUhWemZEaHhhZ1BwZFNXVllRVHVycnNueVQxQl9LNEJsdw?oc=5",
+          "publishedAt": "2026-12-23T01:00:55+00:00"
         }
       ],
       "scores": {
         "editorialPriority": 22,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "4163decda1cb8a",
+      "title": "핑클이 돌아온다…'핑클컴퍼니', 1월 15일 첫방송 [공식]",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "핑클이 돌아온다…'핑클컴퍼니', 1월 15일 첫방송 [공식] - www.xportsnews.com",
+          "publisher": "www.xportsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRZEZfTkNsTTJBUXNBQU1mNjhUc2x1WEVpdF94MHA2ek1GU0J4Y2pqeE5hMlhEZWxwdDVUVmJzTU1FRDMtSGpjYjY1d2RIMXN6UmQ0Qg?oc=5",
+          "publishedAt": "2026-12-23T02:13:15+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "f1a4b895c874d2",
+      "title": "가족관계증명서 106회 줄거리·예고",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "가족관계증명서 106회 줄거리·예고 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sVW43X2NvQVhEaHc1dFpKTjhMbnJPLVEzVFYtb0RPU3VaaHMxWE9hVFFjWTdmVl9OdXRoZ1Ntbjc2M2FQV2RFWmpDbjM1MkZfOW5oaHJfR2s2ZTFVbjY3NUxJcV8?oc=5",
+          "publishedAt": "2026-12-23T02:11:04+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "9291ca25d91782",
+      "title": "서산시, AI민원 서비스 24시간 가동",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "서산시, AI민원 서비스 24시간 가동 - 로컬투데이",
+          "publisher": "로컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZTDJ4RmFVUFBOMjAzdDhHWFl6a0wwbmZjd2Z2bnMxbnBGZVhpSV9zYkVSMDYzS2FDODFpNjIxYlF3QU1XUVY1a3FsOU5YMmhBZ3lMLUJMLXFOdHctNFNZdWc2TlhMVlFwU0p4cVlqYUU?oc=5",
+          "publishedAt": "2026-12-21T00:40:37+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "ab641bad1cdf4b",
+      "title": "Compare Top 11 Alternatives to AutoSys",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Compare Top 11 Alternatives to AutoSys - AIMultiple",
+          "publisher": "AIMultiple",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TWkRWbno5Z0JubVhBRWYxQVhTX0lnWHBSNGF4ZzRmaUh1a0tPSVQ5YTlyRkpqeFRjMlRmWjhYbHFDQ1pYLXB0OHpnTUFneGY4dFAtaUhB?oc=5",
+          "publishedAt": "2026-12-16T08:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 30,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "876584fea089a9",
+      "title": "강진군, 집배원이 어르신 돌봄 빈틈 잇는 '핫라인' 된다",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "강진군, 집배원이 어르신 돌봄 빈틈 잇는 '핫라인' 된다 - 전남일보|진일보",
+          "publisher": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRM3JKRWZHNlMxOVVONnFmS2Q4c194SGg2dGhDZDdaZnZNNzNJeVVaSFpocTdDa2JmSlZBY3pKZmxTbXg4Zjc0VUtvVmt3SjZXc2FjcnRsdTRIUk5VUkVZNTlvQ1BUSkh0VkFXM19Ddw?oc=5",
+          "publishedAt": "2026-12-22T15:30:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "2bdc76301df5ff",
+      "title": "2027년 상반기 1~3일 해외여행 항공권 검색 늘어…연말 여행·공연 동향",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "2027년 상반기 1~3일 해외여행 항공권 검색 늘어…연말 여행·공연 동향 - 데일리팝",
+          "publisher": "데일리팝",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mc2stbGl1ZHJZcmlKbnE2dmZuSHZLWXN1c0NUVUM0a1QzS3A1WEx3Ukd3ekh3dUlqVTBHbmUtaVlSLUNiVklvU2lFWS1JcndDaU1OYWFSYWhqVjB3dmN3ODNmSi1QTy1G?oc=5",
+          "publishedAt": "2026-12-23T00:31:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "fe7cc46c98e2cb",
+      "title": "안재현, 드라마 복귀 근황",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "안재현, 드라마 복귀 근황 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QY295OWlJcy1GQS1hSzZ1V29senlPeXZvYWJoZkh5MUVhWUNQdDhJeHFBaEhDU05mRzNBQm1oMW5PUWdGc0hJbmJTMEU4dG1wQUFtdThRV2NBbnpISTJuR1FGeDQ?oc=5",
+          "publishedAt": "2026-12-23T01:34:05+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "78d41172534e0f",
+      "title": "고성능 AI 1년간 무료! '청년 AI 성장권' 50만 명 지원",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "고성능 AI 1년간 무료! '청년 AI 성장권' 50만 명 지원 - 서울특별시",
+          "publisher": "서울특별시",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xNXFCenduNlBLZUhGTm5tLThkU0ZmaWFiNXdNTmV0elhFaXc2VXVrQnVydTFZNTN1eUtlUDFDR3VranZZSFBLcjF6cHZSNGNtS0pRT2k1ZmU?oc=5",
+          "publishedAt": "2026-12-18T07:03:34+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "c1fd5dab0a79b7",
+      "title": "CISA Adds 2 Exploited Flaws: ServiceNow AI and Apple iOS",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "CISA Adds 2 Exploited Flaws: ServiceNow AI and Apple iOS - shattered.io",
+          "publisher": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUg5MEwxNGlTVF96d2ZwNE9zSlRNNnljNGJ2VHBqb0VCUUxpVTJ4UVM3UzFDV2pTT1Z3S2JLM2lrNlItWWF1c3FsNVYtVkpjWmxadmtoT1ZSZkRvejJZWWd0Nk00QTFfZ3dXcnZxYXpzVUpEX0pDMFNOcHBieVVxZ1pwTXNJX1Uwb0cxQ3ZENU44TE1IWGhsdS0zcFhhSWozMW9Qag?oc=5",
+          "publishedAt": "2026-12-23T04:00:48+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "e1a262610a2857",
+      "title": "산하기관 > 강남복지재단 > 재단소식 > 사진갤러리",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "산하기관 > 강남복지재단 > 재단소식 > 사진갤러리 - 강남구청",
+          "publisher": "강남구청",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FQ0Z1QlJEWGFaSUprRFkwVmtFMkFCT0xaaEVMNDRrTV8tZDA4NmFYY0poRUhyWXQwR2FTeFU0YU0taDVOWkNrN0RGZXNpUGpfWDBzcVlGd2xkYm16WWJoNjVyS1Y1STJQUDlkWlRIdF9JUkEwdkxzQzlwQTQ?oc=5",
+          "publishedAt": "2026-12-22T12:00:30+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "bf454913d37113",
+      "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정 - 마이데일리",
+          "publisher": "마이데일리",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CSkhlRlZYZlhRaWdhb043VHlwVHJJWjhwaHBiUXBLSTg2eG56dVVrRG9OQ2ZUZ0NQTWZvRktZWWdza051MjBOTm5wN2M0TktzN1NmX2NCYzF4d3YzQVozcg?oc=5",
+          "publishedAt": "2026-12-23T00:07:43+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "4d97f1da113ed2",
+      "title": "영화 해리포터, 1-5편 쿠팡플레이 인기작 탑20 동시 진입",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "영화 해리포터, 1-5편 쿠팡플레이 인기작 탑20 동시 진입 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBReDUyY1RfWnBET1B3eWdPRWw3Q0xaQ2xtdmJPanlnVHpMSC1nVkh2VllhZ2d5WU1OM1RJZVRxeVBkMWQyOHBkLWlhNmhGeWdheXNsS2xMZzd3MzVGalppWTRuamw?oc=5",
+          "publishedAt": "2026-12-23T01:22:23+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -1162,6 +1501,67 @@
           "publisher": "이택스뉴스",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tNmNWbkNjSUtIVm9XX3A2T1RLSlI1OWFPdk9UZFhFMXVOZGFjRVhjMC1fNXhneDRCOVd6TzVFNkZTczBZMUQ0bDREVzk0a1NOaFZwLW51aTItNFhIak9zdDRCbE9lbWNVRXc?oc=5",
           "publishedAt": "2026-12-17T00:20:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "29036f9d63906b",
+      "title": "Salesforce vs. Adobe: Which AI Software Stock Has the Edge?",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Salesforce vs. Adobe: Which AI Software Stock Has the Edge? - TradingView",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWNEbFlpbHlNb09mdVhWZmNOU0pTaXJ5S0p2YURVY3VrM1VBVVNtdV9RRUZfWWJ5MlB1ZmlaV3N0MUM4VjBCelA2MnpaaENpRVYyclZHQXZOR1RBd2ZpUVNVcFlZa21WZGZreVRLUVRNaVFtLURQVk0tdkpoMk5kWDdwOWVheUJpYkFjTUVkVUdld3ZSOVRleHN3TWF1QUFGd0xsSXpWcS1VVktEUWFVQWNB?oc=5",
+          "publishedAt": "2026-12-22T12:47:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "566fca012d575e",
+      "title": "일제강점기~민주화…어르신 삶 속에 새겨진 현대사",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "일제강점기~민주화…어르신 삶 속에 새겨진 현대사 - 경향신문",
+          "publisher": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nOFc1Mk9JTWZzYXZ5SXo3Slkza004V1dPWHk3WEYtbXZBUjNaZzhvQmNyRVdaZ2xwUFdoMThhUWV1MS1TUW5yTkVTOWJobmFWZjg1SEQwSTFZZ9IBX0FVX3lxTFBjbjVCM0I3Y3ptU3VEaWFDZkk1TVBMdlZPU2dFeXVldWVCZTBpOTFXRGxHWmQzVjlGUnpnYS13bjMzM014LVdodlozMU9fdVR3dHFBQy1MSVl0X3lFZzN3?oc=5",
+          "publishedAt": "2026-12-22T11:20:00+00:00"
         }
       ],
       "scores": {
@@ -1212,16 +1612,16 @@
       ]
     },
     {
-      "id": "b7977557a36257",
-      "title": "흑백요리사3 백종원, 복귀 근황",
+      "id": "b113ab9e1746c3",
+      "title": "크래시2 결말…시즌3?",
       "category": "연예",
       "region": "KO",
       "headlines": [
         {
-          "title": "흑백요리사3 백종원, 복귀 근황 - bnt뉴스",
+          "title": "크래시2 결말…시즌3? - bnt뉴스",
           "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raWpqamQxTk5zOWtldllZb1lmSnVHU0xQZ05uOWVtblRYc3BNbGdTTE8wZnEwWEJBdXJqaVF6RmNwYnkyM2ctSGJOQ1NDMk0zdFhWSkZXWXgtTVZRNlFFRThKbDQ?oc=5",
-          "publishedAt": "2026-12-22T12:18:48+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mX3FWZWt0cnQ0d25ZU2hOTzkzR2hwaGZsOFkwa0ctNHB4bFhPaVFLaWx0bHpQN2tGMlctQ1diWnRITFpRanhpRGRyazg0ZW42VzlUMVd4a1lJcVNoQU1SclVJQnY?oc=5",
+          "publishedAt": "2026-12-23T01:17:32+00:00"
         }
       ],
       "scores": {
@@ -1242,21 +1642,21 @@
       ]
     },
     {
-      "id": "ab641bad1cdf4b",
-      "title": "Compare Top 11 Alternatives to AutoSys",
+      "id": "a6dc004d9ce6d0",
+      "title": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide. | via ANC 24/7\n\nLink to the full story",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Compare Top 11 Alternatives to AutoSys - AIMultiple",
-          "publisher": "AIMultiple",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TWkRWbno5Z0JubVhBRWYxQVhTX0lnWHBSNGF4ZzRmaUh1a0tPSVQ5YTlyRkpqeFRjMlRmWjhYbHFDQ1pYLXB0OHpnTUFneGY4dFAtaUhB?oc=5",
-          "publishedAt": "2026-12-16T08:00:00+00:00"
+          "title": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide. | via ANC 24/7\n\nLink to the full story",
+          "publisher": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNS1aeDlOTUdRVExFb0c5U243S2w0aFB3RzJ3SzlIV3IzbjNCV2VaWjN1RDJ3UURUR2dHck1KS2tHY09fYUxjc3ZmR0VLZWJqZmZOZGtOdkowd2MwYVljVWRWdjlEaE9yOVYtWFpCMzlHSlFOYWJxMnJobDdhUUJvVFpEVnhxQnQyc056Q2FBT29qV0s1ZFNqMlJEZDBCM1lnaklQc1VsTGxlZmh3aC1oUjV1N3ZocXNxTTF2czlxVjFXRElzWkpjNEVsd0Q1ek9mNkpfUjBkcWY?oc=5",
+          "publishedAt": "2026-12-21T13:03:02+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 30,
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
         "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
@@ -1269,7 +1669,7 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
+        "도구·생산성 관련 키워드"
       ]
     },
     {
@@ -1333,228 +1733,16 @@
       ]
     },
     {
-      "id": "76e6fa7fbb41b1",
-      "title": "내 새끼의 연애3, 승훈·혜인 의문의 우편물",
+      "id": "e20343a40a9c89",
+      "title": "'스마일 클리닉' 크리스마스 소원권 쟁탈전",
       "category": "연예",
       "region": "KO",
       "headlines": [
         {
-          "title": "내 새끼의 연애3, 승훈·혜인 의문의 우편물 - bnt뉴스",
+          "title": "'스마일 클리닉' 크리스마스 소원권 쟁탈전 - bnt뉴스",
           "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WWTJ6bGpOZW4zSG0zMTN0aHVzM3hKNm82bldlYTMwYTZKOGZNUkdxaVd1dEpidGdRb3pWUl9kSmtnNDRwc0xSemp4VGVrWmVQUm11R2h2TWxDaTA2Mzd0SnZhTE0?oc=5",
-          "publishedAt": "2026-12-21T04:15:23+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "29036f9d63906b",
-      "title": "Salesforce vs. Adobe: Which AI Software Stock Has the Edge?",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Salesforce vs. Adobe: Which AI Software Stock Has the Edge? - TradingView",
-          "publisher": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWNEbFlpbHlNb09mdVhWZmNOU0pTaXJ5S0p2YURVY3VrM1VBVVNtdV9RRUZfWWJ5MlB1ZmlaV3N0MUM4VjBCelA2MnpaaENpRVYyclZHQXZOR1RBd2ZpUVNVcFlZa21WZGZreVRLUVRNaVFtLURQVk0tdkpoMk5kWDdwOWVheUJpYkFjTUVkVUdld3ZSOVRleHN3TWF1QUFGd0xsSXpWcS1VVktEUWFVQWNB?oc=5",
-          "publishedAt": "2026-12-22T12:47:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "c03aa8ffbef19e",
-      "title": "거동 불편 장기요양 어르신, 이제 집에서 재활하세요!",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "거동 불편 장기요양 어르신, 이제 집에서 재활하세요! - 경기도뉴스포털",
-          "publisher": "경기도뉴스포털",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUNjWS1Razlvc2VvNVRXSUpfVUdyc2hFaGNmUHhQMzVTUEh5M0ZQbVVjbDB5c1pOUHRDeTJ0bmwyLVprYktGMkNnMjNkdlhVcnhINW1YVk03ZVJFcThobzM5dENia0RORGppeWdjVHBuOEhlb3RxeUhLX0RwZEhiUW1Rd1paS1pjdW56LXMwN2M5T1NpYldSU2dGRFhvMGhhdHRSWU13dEE4b0d4YVNZ?oc=5",
-          "publishedAt": "2026-12-22T05:18:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "77e33dbe017618",
-      "title": "\"사람이 만만해?\"…이영지→박보검·박규리까지, ★들 암표상 공개 저격 [종합]",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "\"사람이 만만해?\"…이영지→박보검·박규리까지, ★들 암표상 공개 저격 [종합] - MHN스포츠",
-          "publisher": "MHN스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FVDJldHFOcldWX2k5eFZrdENYSXJpdmhuV1FoOGpvVDZJZlRSU2YzMU5Hd1JfMFVkb3JjNDRiaEpSVGgtcWF6Qmw0VER2eFlvNUJncEdWR29UcFNQNzRlQWRRWQ?oc=5",
-          "publishedAt": "2026-12-20T02:11:37+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "6eab6de105dcc1",
-      "title": "너의 그라운드, 몇부작·OTT는…해외 독점 공개",
-      "category": "연예",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "너의 그라운드, 몇부작·OTT는…해외 독점 공개 - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00aWFVN1dHMjM3a2VzY1pHSFVKT0NKSHVrZnJLTDNYTnRacGZmT2ZjWlFRWk9YZkxGSXYxV3VqcHVjMFV3R2lDc2xlMEZ2aEZ5azR1M3JJaG85Z1BoRTdDMVdnM0o?oc=5",
-          "publishedAt": "2026-12-20T23:34:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "a6dc004d9ce6d0",
-      "title": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide. | via ANC 24/7\n\nLink to the full story",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide. | via ANC 24/7\n\nLink to the full story",
-          "publisher": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNS1aeDlOTUdRVExFb0c5U243S2w0aFB3RzJ3SzlIV3IzbjNCV2VaWjN1RDJ3UURUR2dHck1KS2tHY09fYUxjc3ZmR0VLZWJqZmZOZGtOdkowd2MwYVljVWRWdjlEaE9yOVYtWFpCMzlHSlFOYWJxMnJobDdhUUJvVFpEVnhxQnQyc056Q2FBT29qV0s1ZFNqMlJEZDBCM1lnaklQc1VsTGxlZmh3aC1oUjV1N3ZocXNxTTF2czlxVjFXRElzWkpjNEVsd0Q1ek9mNkpfUjBkcWY?oc=5",
-          "publishedAt": "2026-12-21T13:03:02+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "042fe84f9a9d3d",
-      "title": "의료·돌봄 연계 강화…내년 장기요양보험료 5.78% 인상",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "의료·돌봄 연계 강화…내년 장기요양보험료 5.78% 인상 - 메디칼타임즈",
-          "publisher": "메디칼타임즈",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QYlpZc3U5dnhmTzJJWFJLV0kwbi12Mlhrekl6WjJNLXk2YVpVLXh0Q0VjTWhmRG5DcVZfV2RsTnBCSlVQWi0wQ2ZZYU8zbkRRLXZUUDJmMkZQcE5iXzRqcVhQUmdsSUhmV0hxQVduX3E?oc=5",
-          "publishedAt": "2026-12-22T05:00:02+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "d08364a599fe92",
-      "title": "문별, 신곡 겨울이 오면 티저 공개",
-      "category": "연예",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "문별, 신곡 겨울이 오면 티저 공개 - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81TjM2aEhPeUw3bVFfU3pSUC1fZkR0N0NJbWFkRkNZN1NpdzFxNzMzVm1EX24zbmk3aEg1NGpZbHFDQW5tVTVBNzBzYjJsOWFlZnFQbHlpaDhKMkppVWkwZFM5OWM?oc=5",
-          "publishedAt": "2026-12-20T22:04:44+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84N09DUnR6RXlfSGJodEtDVVU4XzZPT2tFQ1RJa3EwX21LdkozOHdCd0JZR0tGbmpKeDBDNVpMWlV5ckFKTU1QOWxrVlVmbTNDbjZYYzJFem4ybWpmZXhKdGhNcko?oc=5",
+          "publishedAt": "2026-12-23T01:10:01+00:00"
         }
       ],
       "scores": {
@@ -1606,6 +1794,188 @@
       ]
     },
     {
+      "id": "c03aa8ffbef19e",
+      "title": "거동 불편 장기요양 어르신, 이제 집에서 재활하세요!",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "거동 불편 장기요양 어르신, 이제 집에서 재활하세요! - 경기도뉴스포털",
+          "publisher": "경기도뉴스포털",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUNjWS1Razlvc2VvNVRXSUpfVUdyc2hFaGNmUHhQMzVTUEh5M0ZQbVVjbDB5c1pOUHRDeTJ0bmwyLVprYktGMkNnMjNkdlhVcnhINW1YVk03ZVJFcThobzM5dENia0RORGppeWdjVHBuOEhlb3RxeUhLX0RwZEhiUW1Rd1paS1pjdW56LXMwN2M5T1NpYldSU2dGRFhvMGhhdHRSWU13dEE4b0d4YVNZ?oc=5",
+          "publishedAt": "2026-12-22T05:18:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "ffd7d14a96caf1",
+      "title": "뮤지컬 '기억을 넘어 너에게 갈게' 임찬민·이한별 등 13인 캐스팅 공개",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "뮤지컬 '기억을 넘어 너에게 갈게' 임찬민·이한별 등 13인 캐스팅 공개 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYbkd0UERWOFctNnBHRlp3MTZIVl9za2djbEtkTnE0c05hYXNPdVNnUTJ6eU5WMHlmenRZM1NHblZWNzEtTUJ5Q1Q0WXBiOC1LQnhfTG04dFlTa0owSm1nR2dlNXQ?oc=5",
+          "publishedAt": "2026-12-23T01:07:01+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "8dd335cdb4633d",
+      "title": "Workstorm - Secure Enterprise Workflow Software",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Workstorm - Secure Enterprise Workflow Software - yespress.io",
+          "publisher": "yespress.io",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBEQjFwb2pfSURqVlJHQW9RdkZsWHVqM1RtS1dTdnBCcG91TFNrcFZvU3V1N19rU09jdEVucE1BbE1oX3M?oc=5",
+          "publishedAt": "2026-12-21T06:41:18+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "042fe84f9a9d3d",
+      "title": "의료·돌봄 연계 강화…내년 장기요양보험료 5.78% 인상",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "의료·돌봄 연계 강화…내년 장기요양보험료 5.78% 인상 - 메디칼타임즈",
+          "publisher": "메디칼타임즈",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QYlpZc3U5dnhmTzJJWFJLV0kwbi12Mlhrekl6WjJNLXk2YVpVLXh0Q0VjTWhmRG5DcVZfV2RsTnBCSlVQWi0wQ2ZZYU8zbkRRLXZUUDJmMkZQcE5iXzRqcVhQUmdsSUhmV0hxQVduX3E?oc=5",
+          "publishedAt": "2026-12-22T05:00:02+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "b7977557a36257",
+      "title": "흑백요리사3 백종원, 복귀 근황",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "흑백요리사3 백종원, 복귀 근황 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raWpqamQxTk5zOWtldllZb1lmSnVHU0xQZ05uOWVtblRYc3BNbGdTTE8wZnEwWEJBdXJqaVF6RmNwYnkyM2ctSGJOQ1NDMk0zdFhWSkZXWXgtTVZRNlFFRThKbDQ?oc=5",
+          "publishedAt": "2026-12-22T12:18:48+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "77ec07f797b76f",
+      "title": "Best HR Software for US Companies in 2027: 11 Platforms Compared",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Best HR Software for US Companies in 2027: 11 Platforms Compared - SitePoint",
+          "publisher": "SitePoint",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aSTZFNFpFb3dUOW5mWExUX2Q0M0EwcVByS0hyOXR1czRPaTJ2ZUpQWl8wOVZVcHlubmUtdUNYLWJfWm5CS1FIcGxZb3AtbEtWM1pCcENPV1pMTlVoLUs2ZVdIQQ?oc=5",
+          "publishedAt": "2026-12-20T00:53:46+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 24,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
       "id": "a322e55d70f53b",
       "title": "내년 장기요양보험료율 0.9994% 확정, 복지부 “재원 확보 차원”",
       "category": "시니어·복지",
@@ -1636,16 +2006,46 @@
       ]
     },
     {
-      "id": "8dd335cdb4633d",
-      "title": "Workstorm - Secure Enterprise Workflow Software",
+      "id": "5974700ffb2511",
+      "title": "신의구슬 OTT는? 안보현 액션 호평",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "신의구슬 OTT는? 안보현 액션 호평 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmekFoQUZqVG1xWTl6dmEzOWQtMDhzWEdiRkZKRERZM2FGWFZYQUdocFdENHkwdHFzbldIb2UtV1RkbEdaSWdKanNXM0hIUGF4NjFaNE9Kekk2NFlGallXczZwNlo?oc=5",
+          "publishedAt": "2026-12-21T23:34:36+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "70970882d81527",
+      "title": "FRGT Launches Fr8Assistant and MCP Server for AI Workflows",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Workstorm - Secure Enterprise Workflow Software - yespress.io",
-          "publisher": "yespress.io",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBEQjFwb2pfSURqVlJHQW9RdkZsWHVqM1RtS1dTdnBCcG91TFNrcFZvU3V1N19rU09jdEVucE1BbE1oX3M?oc=5",
-          "publishedAt": "2026-12-21T06:41:18+00:00"
+          "title": "FRGT Launches Fr8Assistant and MCP Server for AI Workflows - GuruFocus",
+          "publisher": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2NxSkhiUTB4QnNySEx4SDJUU0VjbDktanRXZ3VhTlI5ekNNdEktd25tSEktOWU4Wnpfc2s2Uy02aDNGdW4tazVQNC1UUHlLZ201SW82VnE3MlozQktPX21zWXk3dXlOWTNtNlU3Vnp1SElOMVY0MnY4RnB5SEhxcWs2LVBWUkhxTkZBbG1lUnZGcHZ5MGdJMTk5MHMwQQ?oc=5",
+          "publishedAt": "2026-12-18T15:10:32+00:00"
         }
       ],
       "scores": {
@@ -1697,53 +2097,22 @@
       ]
     },
     {
-      "id": "376c36e9dd39ed",
-      "title": "Cross-App Dictation Tools: Anthropic Adds Quick Write Feature to Claude Desktop",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Cross-App Dictation Tools: Anthropic Adds Quick Write Feature to Claude Desktop - Trend Hunter",
-          "publisher": "Trend Hunter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5udXh3cTVOY191V0FVT1ZhblEzRHpiS2dSMklERUxlb2NCT2NIcGl1SlVlN0cxWFdCYllRNjRrX3BHOHlyS0h1MWxnSjdiTWFiUHgwS2QzOW1LdUJDRHhIZHd5bUFPa1U0TGI0Yg?oc=5",
-          "publishedAt": "2026-12-20T19:40:15+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "ffba18c5c6c12d",
-      "title": "포항시, 2027년 달라지는 복지제도…시민 체감형 복지 지원 강화",
-      "category": "시니어·복지",
+      "id": "76e6fa7fbb41b1",
+      "title": "내 새끼의 연애3, 승훈·혜인 의문의 우편물",
+      "category": "연예",
       "region": "KO",
       "headlines": [
         {
-          "title": "포항시, 2027년 달라지는 복지제도…시민 체감형 복지 지원 강화 - 데일리대구경북뉴스",
-          "publisher": "데일리대구경북뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aQmZQaVV1SGdmV25LOER0bkticmI2c3VHS1pmdzNoY3BmcmtrOHlRX3pZbXFCazZJTmdGQ1lIRFBTdjVyZjE1c0k1eTlRdm50Tm0wQmNtczFCWHZ4M0FQb2tlQlBJUQ?oc=5",
-          "publishedAt": "2026-12-22T02:38:30+00:00"
+          "title": "내 새끼의 연애3, 승훈·혜인 의문의 우편물 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WWTJ6bGpOZW4zSG0zMTN0aHVzM3hKNm82bldlYTMwYTZKOGZNUkdxaVd1dEpidGdRb3pWUl9kSmtnNDRwc0xSemp4VGVrWmVQUm11R2h2TWxDaTA2Mzd0SnZhTE0?oc=5",
+          "publishedAt": "2026-12-21T04:15:23+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 22,
+        "editorialPriority": 24,
         "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
+        "shortformFitHeuristic": 38,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -1758,16 +2127,16 @@
       ]
     },
     {
-      "id": "8b39573936cec4",
-      "title": "How Canva Helps Businesses Grow: 10 Practical Ways to Improve Marketing, Branding and Productivity",
+      "id": "fef157e61dbe6b",
+      "title": "Best app to fix blurry videos, restore old photos, upscale and enhance to 4K or 10K quality",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "How Canva Helps Businesses Grow: 10 Practical Ways to Improve Marketing, Branding and Productivity - LiveChennai",
-          "publisher": "LiveChennai",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SSHp2Tkg3eFFtQWlhamVtb1g5Q3lxM3RIcHY4ZTFsd1B3TTJ4STdRc0Nud3N3VzBzdUhhSEJ0Wmh1dmRLQU1jUk0xazNpdTFQLUlTZXlFZHBFOTZBMVFVdlJqRUg2clZxcFRCMTZMazNyUQ?oc=5",
-          "publishedAt": "2026-12-20T04:11:59+00:00"
+          "title": "Best app to fix blurry videos, restore old photos, upscale and enhance to 4K or 10K quality - AppleInsider",
+          "publisher": "AppleInsider",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRUFjLVZ0S1FWaHItdXlwY3lIZjR5bDlNZ3hVaVB1UEV4VFByRDA4em5Yb24ydDRoaFNxd1R0XzF6V1VESWZkUzdSR1ZpZC1BTTJKZUtxUExpeHd0aTNVUzJkWGtHRjd0WkhlY1RwazZLd0JVYWxSZlpaVzIwMFNONlUtc1RncUpzd0Z6dmFhdWdiQmV6U3A2QV84SGx6U0xaWEhMaXlUVWVTMnNVbFhkdjhmSGRjRklBTDB1NDdHUmxwc3A2aVR3S3JnZ1o?oc=5",
+          "publishedAt": "2026-12-17T14:03:00+00:00"
         }
       ],
       "scores": {
@@ -1819,21 +2188,51 @@
       ]
     },
     {
-      "id": "f7da796320ac1a",
-      "title": "Apple walks back release of AI tools that record public conversations",
+      "id": "8a52c47bda2056",
+      "title": "성시경의 고막남친, 임영웅 예고",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "성시경의 고막남친, 임영웅 예고 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92TlNLbjYteVI5TW93WXB0V09JaGJILUFqMFdWc1lzZWdJenJzWDRTSHlDSVJYdTVSa2o5d0d1UTBhdmRMNzZPRWJwa0M3cURlQnlSY0ZXZzFUSm5FaFl1VzNQNHQ?oc=5",
+          "publishedAt": "2026-12-21T00:57:37+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "b330e176b1474e",
+      "title": "Microsoft Copilot Gets Two New Claude AI Models With Work IQ Integration",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Apple walks back release of AI tools that record public conversations - The Star",
-          "publisher": "The Star",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazhxX2V3bHdaQllUWWlRSjlJdVlldUhQYUNzaVBpZUQ1ZXV5a0ptUDJtTFNvNW9rWW92M1IzdW4yMWpVcUpqUk5keEFOUXgzUG5va1E5NmdVY0xqdnJtbU4zdFQ2ODhBeFVGYXMzSUFpX1F2a3AtbzFlYUNNX29Scnprc0o4cDZ6OHl5ZXFkMUtZc0VSRWtjVHdsYnpWS0Z3SWFDYmNrdER3MExGM3Fpem1XQU9CcGhvRmV4NW9Rdw?oc=5",
-          "publishedAt": "2026-12-20T02:00:00+00:00"
+          "title": "Microsoft Copilot Gets Two New Claude AI Models With Work IQ Integration - WinCentral",
+          "publisher": "WinCentral",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRX2N2Y3otN2Z0WmJkaXJfUVRsaWVvb1EzVHZwWWFhODFJcERBdFVYaWQ4WUI5YVZDM3hpYXVwSTRxckRSbWhJdmtHRU1xblV3MG5VYkRJaFV1enVmaDVwMGVSUHdqNGpuWUVkTHozODVZTC1tVWNyQXBudw?oc=5",
+          "publishedAt": "2026-12-23T03:57:36+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
         "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
@@ -1845,21 +2244,20 @@
       },
       "status": "needs_sources",
       "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
       ]
     },
     {
-      "id": "35b7175e4f9d3d",
-      "title": "[2027 경제정책] 첫째 출산에 1천만원…소득하위 30% 기초연금 추가지원",
+      "id": "9ce5ddbfc7f56b",
+      "title": "[2027 경제정책] 청년 월세 지원 문턱 낮춘다...239만명에 일자리·훈련 기회",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "[2027 경제정책] 첫째 출산에 1천만원…소득하위 30% 기초연금 추가지원 - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wOG5YUkkyYnBjc1NDX3BTLU1XUWV0dllMZnJIX0hoRW1jUmxKcjZoSC1EMDNXM0dxZUpzUTJXanQ4NGg2Y1RFdWxWVXZoR1NEd050Rmp6RE9zQ1XSAWBBVV95cUxOaS1reEppa3hMcmNJNVRaQ0pqc0gzQmVDcHhJaXl2clZUZS1NeVRTLVNpT2d5UlI5aXFwXzA0VHBkT296WGNsZ0E0OV81SXRaT1NuOUVuT2h2UEtVQ1hyMTU?oc=5",
-          "publishedAt": "2026-12-22T01:32:56+00:00"
+          "title": "[2027 경제정책] 청년 월세 지원 문턱 낮춘다...239만명에 일자리·훈련 기회 - 뉴스핌",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lemh1UThqd0FfbHJqNGJCbFVmQl82T1JxSHU3azdhN0NaQ0xTcHRlTXk5ak1BRC03YVZ3LUxEUFV6NU01NUc0V3A5WUtGc2U5WTNNQ3NMVHFudXZT?oc=5",
+          "publishedAt": "2026-12-22T01:29:00+00:00"
         }
       ],
       "scores": {
@@ -1880,21 +2278,51 @@
       ]
     },
     {
-      "id": "fef157e61dbe6b",
-      "title": "Best app to fix blurry videos, restore old photos, upscale and enhance to 4K or 10K quality",
+      "id": "6eab6de105dcc1",
+      "title": "너의 그라운드, 몇부작·OTT는…해외 독점 공개",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "너의 그라운드, 몇부작·OTT는…해외 독점 공개 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00aWFVN1dHMjM3a2VzY1pHSFVKT0NKSHVrZnJLTDNYTnRacGZmT2ZjWlFRWk9YZkxGSXYxV3VqcHVjMFV3R2lDc2xlMEZ2aEZ5azR1M3JJaG85Z1BoRTdDMVdnM0o?oc=5",
+          "publishedAt": "2026-12-20T23:34:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "3276628f580b5b",
+      "title": "Lithography Laser Data Now Reaches Fault Detection: Gigaphoton Fabscape Lacks Per-Shot Capture",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Best app to fix blurry videos, restore old photos, upscale and enhance to 4K or 10K quality - AppleInsider",
-          "publisher": "AppleInsider",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRUFjLVZ0S1FWaHItdXlwY3lIZjR5bDlNZ3hVaVB1UEV4VFByRDA4em5Yb24ydDRoaFNxd1R0XzF6V1VESWZkUzdSR1ZpZC1BTTJKZUtxUExpeHd0aTNVUzJkWGtHRjd0WkhlY1RwazZLd0JVYWxSZlpaVzIwMFNONlUtc1RncUpzd0Z6dmFhdWdiQmV6U3A2QV84SGx6U0xaWEhMaXlUVWVTMnNVbFhkdjhmSGRjRklBTDB1NDdHUmxwc3A2aVR3S3JnZ1o?oc=5",
-          "publishedAt": "2026-12-17T14:03:00+00:00"
+          "title": "Lithography Laser Data Now Reaches Fault Detection: Gigaphoton Fabscape Lacks Per-Shot Capture - Tech Times",
+          "publisher": "Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmRUUnlmYnhYSGQtVXJRRDF0cDRMdFFOY1lWQlpQdEFwMmlMc0RfWDZiellGTFhrcWFJUGVieHFNd2VUM2ZQQlFYRTZHWkFnVnpmeERBc2ZnaVZFcklEZ040cmJMX1JzNE5EN012R3ROR1g4TnRkX0ZZXzJtZEJjekRzOVVMVFdkTHFGWGZldlAxV3hxUFJ2X2wyWDdDVlZoYTJFTFJCbjN3OGZ4LXQyWGpPYUpEUWRfTnhtdjZaVTdVY3hDQVdzVS1XMWdWVlkzbHhZTXdkblk5YlpodURhbU93?oc=5",
+          "publishedAt": "2026-12-23T01:59:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
         "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
@@ -1906,21 +2334,20 @@
       },
       "status": "needs_sources",
       "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
       ]
     },
     {
-      "id": "9ce5ddbfc7f56b",
-      "title": "[2027 경제정책] 청년 월세 지원 문턱 낮춘다...239만명에 일자리·훈련 기회",
+      "id": "e40cf9ef5e6fa4",
+      "title": "홍성군, 올해 복지행정 '6관왕' 쾌거",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "[2027 경제정책] 청년 월세 지원 문턱 낮춘다...239만명에 일자리·훈련 기회 - 뉴스핌",
-          "publisher": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lemh1UThqd0FfbHJqNGJCbFVmQl82T1JxSHU3azdhN0NaQ0xTcHRlTXk5ak1BRC03YVZ3LUxEUFV6NU01NUc0V3A5WUtGc2U5WTNNQ3NMVHFudXZT?oc=5",
-          "publishedAt": "2026-12-22T01:29:00+00:00"
+          "title": "홍성군, 올해 복지행정 '6관왕' 쾌거 - 뉴데일리 충청세종",
+          "publisher": "뉴데일리 충청세종",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ1dBVVRfWmlJTTZlNnk2X3lZc2trQjZ0WlZQVHpmSDNkN0FJM0lkZ1FLQ0NxdEtoUUd2Skl0bTd4QzhteHM3T0lhZFRJSUxEWTQtaE1ZUnRDU3dHazgzNzBhUkNUVW1Ya3dPV0R1SkpPNUVoRk1SSWx30gF_QVVfeXFMTW5mTnFkNFJXNE9jNnRQWGxzOXdKLThpdGdjUG5ubjVmN0M3N1l5YmN1cm82N00zV25VdnN6UHlUajdFMnR5WU84N1U3TUJwcGVwdERNb0p3MVJ4MWJ1bEgxX1NFVlJMeGFBVWpTTlVfZkxNNVREZmRiWjVWSDd3UQ?oc=5",
+          "publishedAt": "2026-12-22T00:30:36+00:00"
         }
       ],
       "scores": {
@@ -1971,16 +2398,16 @@
       ]
     },
     {
-      "id": "2aa6db7fd1ed53",
-      "title": "[김수형의 시니어비즈니스 이야기117] 통합돌봄의 새로운 가능성, 비접촉 AI 센서가 지역사회 돌봄을 바꾼다",
+      "id": "8f583b48608d57",
+      "title": "장애인연금 4100만원 미지급…거제시 “내년 1월 합산 지급”",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "[김수형의 시니어비즈니스 이야기117] 통합돌봄의 새로운 가능성, 비접촉 AI 센서가 지역사회 돌봄을 바꾼다 - 아웃소싱타임스",
-          "publisher": "아웃소싱타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iS3I0STJTSWQxa3Q0UFJGeEJJZWZmM0lyMHN5TkdvX0JlVVRqem1WSmptUlAxTFVhMmc3VWNYRGstOXVPcWxPZlpUVmplaEh6NzE5TUJTblhWaTN5a2FCcjJpWnlvc2R3YzhHR2ZaYkZhZw?oc=5",
-          "publishedAt": "2026-12-21T21:00:00+00:00"
+          "title": "장애인연금 4100만원 미지급…거제시 “내년 1월 합산 지급” - 거제신문",
+          "publisher": "거제신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuZFlFY0VTY2dTNl96N2FNZUtRTXRRalNSa1Vmc3hIMFJ1b29JVnJyZjJhaXE2NnlJQTFVVFBIbnhmakJUOTUtUXZyalkzZndTMVYtQ1hWOHAzOHVFNEY3OGo0endTQlJUSWtkZm9n?oc=5",
+          "publishedAt": "2026-12-21T08:14:25+00:00"
         }
       ],
       "scores": {
@@ -2031,16 +2458,16 @@
       ]
     },
     {
-      "id": "e3ed59c5ae94f6",
-      "title": "광양시지역사회보장협의체, 이웃 돌본 한 해 돌아보고 내년 복지 방향 모색 > 뉴스",
+      "id": "a2fa14b4c4f044",
+      "title": "대출 거절된 취약계층에 복지서비스 안내…금융사 95곳 참여",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "광양시지역사회보장협의체, 이웃 돌본 한 해 돌아보고 내년 복지 방향 모색 > 뉴스 - 더코리아",
-          "publisher": "더코리아",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4T1ZJQzhjdHRrWXcwMDl1SXNfOUVranJMMjNMTWN4ZzVRZ05IVlRlOEVaQk5tOFJucUFPUDFuS1JncG85YTV4Z1p4NA?oc=5",
-          "publishedAt": "2026-12-21T20:16:39+00:00"
+          "title": "대출 거절된 취약계층에 복지서비스 안내…금융사 95곳 참여 - 연합뉴스",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQkNUaGJZbGN5OTA4SUVUZy1tRE9jUUZrX294eVpTWjFWVUxTc1o4Y21ndnVzUktGT0Q2S3EzZUExZHJ1ZlBnTldUUEhtWFN4dFlFWGEwODg2UHPSAWBBVV95cUxPY01VR3JSMEpsWXZBNFprT0hBTmc3dllrOFpxeEVyeVZkMko1Y1F3QS10UTNqWmdBSXBsREtINEI2U3gxOERtSlRiZ0xpSy1XUjEzSFVzdmNLb2VNY0dTYXo?oc=5",
+          "publishedAt": "2026-12-21T03:00:18+00:00"
         }
       ],
       "scores": {
@@ -2091,16 +2518,16 @@
       ]
     },
     {
-      "id": "a2fa14b4c4f044",
-      "title": "대출 거절된 취약계층에 복지서비스 안내…금융사 95곳 참여",
+      "id": "7695781ef779f2",
+      "title": "\"서류 떼어 '가난 증명' 끝\"…내년부터 아동수당·기초연금 '자동 복지' 시대",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "대출 거절된 취약계층에 복지서비스 안내…금융사 95곳 참여 - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQkNUaGJZbGN5OTA4SUVUZy1tRE9jUUZrX294eVpTWjFWVUxTc1o4Y21ndnVzUktGT0Q2S3EzZUExZHJ1ZlBnTldUUEhtWFN4dFlFWGEwODg2UHPSAWBBVV95cUxPY01VR3JSMEpsWXZBNFprT0hBTmc3dllrOFpxeEVyeVZkMko1Y1F3QS10UTNqWmdBSXBsREtINEI2U3gxOERtSlRiZ0xpSy1XUjEzSFVzdmNLb2VNY0dTYXo?oc=5",
-          "publishedAt": "2026-12-21T03:00:18+00:00"
+          "title": "\"서류 떼어 '가난 증명' 끝\"…내년부터 아동수당·기초연금 '자동 복지' 시대 - 뉴시스",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XREJBZ3ZLTGM2ajlVYy1SVlltVlZvQWFieGZnQ0RKakRXNThuQmpPNWFUeG9jZ0xXYzFLQ19yR3BjTVFjTEtZZkdsRVlfa1l1MHRXLWNvc0g4UHV2Tm1ISdIBeEFVX3lxTE1VbnlzUkt2ZklxbnlJR3hTQmc1SWZpZUQ2R1l4RVR5NUtMb0hHbFp4QkIwMnF2U1drWTZiMkR2dWVZRFpPZGFONDhBUThPa0NKZzRlN2FvTUVaSUZYc1hQd2d4V3RNdE1PVnRObU5GX0doU3dNWXJRMA?oc=5",
+          "publishedAt": "2026-12-20T15:00:00+00:00"
         }
       ],
       "scores": {
@@ -2151,16 +2578,16 @@
       ]
     },
     {
-      "id": "3dc9f2495e3e07",
-      "title": "고령군 지역사회보장협의체, 연말 맞이 맞춤형 선물 포장·전달 추진",
+      "id": "e3012087dfd723",
+      "title": "대구시, 내년 주거급여 444억원 증액",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "고령군 지역사회보장협의체, 연말 맞이 맞춤형 선물 포장·전달 추진 - 데일리대구경북뉴스",
-          "publisher": "데일리대구경북뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iMmZnam5CajlvTTZOUGJ2YlVyWnZJR0RVcDRrVjh2dThzYTF4WXFyeGV6S3lhbkpJNFlhYzNKUG41bk5YeFJqOHJrZThqWjZmZGJQTXNDVUwydF95MlZxMVB5T2hUUQ?oc=5",
-          "publishedAt": "2026-12-21T02:12:48+00:00"
+          "title": "대구시, 내년 주거급여 444억원 증액 - 경북신문",
+          "publisher": "경북신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80UFR0T185WWRHMkNsY3k0cVdZd19HX1JHTFQ5TllaOUtZUjQ2VGJzLXVlQlgyaDAtUlBZbXpDTHQyY0tNNndJZDhxbEVnMkdHay1SdFVYVW8?oc=5",
+          "publishedAt": "2026-12-20T06:34:33+00:00"
         }
       ],
       "scores": {
@@ -2211,16 +2638,16 @@
       ]
     },
     {
-      "id": "a239404be6440c",
-      "title": "대구, 내년도 주거급여 예산 444억원↑···저소득층 주거 안정 강화",
+      "id": "26ec1451b4f610",
+      "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "대구, 내년도 주거급여 예산 444억원↑···저소득층 주거 안정 강화 - 경향신문",
-          "publisher": "경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmTTlSWGNqOTM5WHNXMy1xQXlVb2xZNW9BT0FBNmxGMzFvOGowOF9jaktTZ1VxcTI2a0RHY2RzQmNEd29qeFVmOGl1bERLUUFwSGg4UjNvNElQVjg4elh30gFfQVVfeXFMUGZNOVJYY2o5MzlYc1czLXFBeVVvbFk1b0FPQUE2bEYzMW84ajA4X2NqS1NnVXFxMjZrREdjZHNCY0R3b2p4VWY4aXVsREtRQXBIaDhSM280SVBWODh6WHc?oc=5",
-          "publishedAt": "2026-12-21T02:12:00+00:00"
+          "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마 - 연합뉴스",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52bzYzV1JkWHh5MDVvM0ItalZNcVdlWG9uZ0hESzlkcElMT25PRzV0NW9yMEhlb1FIa1V3U2dKdFFFQllhX0FZcTJfOF9UTUUtcm9DVHNJdmNWQVk?oc=5",
+          "publishedAt": "2026-12-19T20:43:11+00:00"
         }
       ],
       "scores": {
@@ -2271,16 +2698,16 @@
       ]
     },
     {
-      "id": "7695781ef779f2",
-      "title": "\"서류 떼어 '가난 증명' 끝\"…내년부터 아동수당·기초연금 '자동 복지' 시대",
+      "id": "0f090381058ef4",
+      "title": "노인장기요양기관 운영 현황 및 정책적 시사점",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "\"서류 떼어 '가난 증명' 끝\"…내년부터 아동수당·기초연금 '자동 복지' 시대 - 뉴시스",
-          "publisher": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XREJBZ3ZLTGM2ajlVYy1SVlltVlZvQWFieGZnQ0RKakRXNThuQmpPNWFUeG9jZ0xXYzFLQ19yR3BjTVFjTEtZZkdsRVlfa1l1MHRXLWNvc0g4UHV2Tm1ISdIBeEFVX3lxTE1VbnlzUkt2ZklxbnlJR3hTQmc1SWZpZUQ2R1l4RVR5NUtMb0hHbFp4QkIwMnF2U1drWTZiMkR2dWVZRFpPZGFONDhBUThPa0NKZzRlN2FvTUVaSUZYc1hQd2d4V3RNdE1PVnRObU5GX0doU3dNWXJRMA?oc=5",
-          "publishedAt": "2026-12-20T15:00:00+00:00"
+          "title": "노인장기요양기관 운영 현황 및 정책적 시사점 - KDI 경제교육정보센터",
+          "publisher": "KDI 경제교육정보센터",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTc2M3hXRmNwUUFRc2dUbzl6UGZaWTN0R2hYQUxTcVlqN1ZkWUsxZDFJa2hZSzVsa0EydV9tQ2JUVzBLY2FFanRNM3FCM1BLYk45WWZHM2JtelJYVUtZTjRnNGdfWmhSLUJyQWpZQkVKYjZiYTNWWE1qU0hmSllsTUpn?oc=5",
+          "publishedAt": "2026-12-19T08:01:03+00:00"
         }
       ],
       "scores": {
@@ -2331,16 +2758,16 @@
       ]
     },
     {
-      "id": "e3012087dfd723",
-      "title": "대구시, 내년 주거급여 444억원 증액",
+      "id": "0f1aaef4698400",
+      "title": "돈 가뭄 인천 미추홀구, 청년 주거급여 부담 5배 ‘껑충’… 복지재정 비상",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "대구시, 내년 주거급여 444억원 증액 - 경북신문",
-          "publisher": "경북신문",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80UFR0T185WWRHMkNsY3k0cVdZd19HX1JHTFQ5TllaOUtZUjQ2VGJzLXVlQlgyaDAtUlBZbXpDTHQyY0tNNndJZDhxbEVnMkdHay1SdFVYVW8?oc=5",
-          "publishedAt": "2026-12-20T06:34:33+00:00"
+          "title": "돈 가뭄 인천 미추홀구, 청년 주거급여 부담 5배 ‘껑충’… 복지재정 비상 - 기호일보",
+          "publisher": "기호일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tRzhkTTloMGJGRmNZUm5haXltTDE0ay0ycnE4TVFWWVNTRXotSVg0eTZqLW1RNl81MXNVeUljejcyNkt5WVp6R3M4RnZJUFBzMmFpb05FdDdZWFV4ZFhGb1hDZFh2azhmVHl6ODBqTQ?oc=5",
+          "publishedAt": "2026-12-17T08:59:00+00:00"
         }
       ],
       "scores": {
@@ -2391,76 +2818,16 @@
       ]
     },
     {
-      "id": "26ec1451b4f610",
-      "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마",
+      "id": "1a44e838c99910",
+      "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마 - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52bzYzV1JkWHh5MDVvM0ItalZNcVdlWG9uZ0hESzlkcElMT25PRzV0NW9yMEhlb1FIa1V3U2dKdFFFQllhX0FZcTJfOF9UTUUtcm9DVHNJdmNWQVk?oc=5",
-          "publishedAt": "2026-12-19T20:43:11+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "bc040a0d270662",
-      "title": "Affordable AI with Catnip | Powerful AI Without the Premium Price Tag",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Affordable AI with Catnip | Powerful AI Without the Premium Price Tag - Facebook",
-          "publisher": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUx6eU9lVXVBOGFpOWplbUlrbjRveldWRnJTOWpQQjVCaVNLMmlNLVRfWGNkWV9xVzNmYVQ1ZU1KWFlscjlrWVNLRHVXa2tiMEtodFM0bFVwVFpfRkc0M2FHNjVBTEpDREVPNnc2ejNWSW5oUXg0azJvOUxYajJUT08tNGxCaWNLQVlVdWppN0dFa1VYNXBpbFo2bWpUVlFoYUVBSHpoRHJNalJGQkd5ZXBVVjdLU2k5dmZuRHV0dHBKclFRR2pGakZQenY1ekVo?oc=5",
-          "publishedAt": "2026-12-21T07:07:47+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 12,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "0f090381058ef4",
-      "title": "노인장기요양기관 운영 현황 및 정책적 시사점",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "노인장기요양기관 운영 현황 및 정책적 시사점 - KDI 경제교육정보센터",
-          "publisher": "KDI 경제교육정보센터",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTc2M3hXRmNwUUFRc2dUbzl6UGZaWTN0R2hYQUxTcVlqN1ZkWUsxZDFJa2hZSzVsa0EydV9tQ2JUVzBLY2FFanRNM3FCM1BLYk45WWZHM2JtelJYVUtZTjRnNGdfWmhSLUJyQWpZQkVKYjZiYTNWWE1qU0hmSllsTUpn?oc=5",
-          "publishedAt": "2026-12-19T08:01:03+00:00"
+          "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상 - 대한민국 정책브리핑",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NGN2MG5PaU5fUHN5RGJQUS1qNldKbmZRNkZod3prS0ZSNEVXQ1V0NWtveEJTZVNxQlNQZVhGNExjQjFCYmtMRG0zcDBlOHcyWXZBd3AtY3V6eTdKM2RuQklmeW5qVDRNaDNCZg?oc=5",
+          "publishedAt": "2026-12-17T06:48:31+00:00"
         }
       ],
       "scores": {
@@ -2511,186 +2878,6 @@
       ]
     },
     {
-      "id": "8384db3ad63782",
-      "title": "김천시, 2027 노인일자리 참여자 24일까지 모집",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "김천시, 2027 노인일자리 참여자 24일까지 모집 - Tbc.co.kr",
-          "publisher": "Tbc.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjdLZjhRekMzd3N2TWd2QXdTSnJpUzJYdVR1b296dGpQSF82ZmdyX3lJdUZMYzB3REY1Mll4aEFqcFhESVBQUXprdjBUdWhBMUN6VVJmbG9IRENnX24xZ2VaelRVNjE2ajFyZHZIQm0xeDVMY2gwcnVubmhhOE02X21UMTkydw?oc=5",
-          "publishedAt": "2026-12-18T08:00:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "02d0d187058864",
-      "title": "Microsoft AI Work Report Weighs Five Concerns",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Microsoft AI Work Report Weighs Five Concerns - remio",
-          "publisher": "remio",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWU2UXNTN3dzVHgzSHJ0a0dIUVhtMTI5UUpQMF8xakJSVEdrZ01VanBteWhiZWdvMDFUN3ZwOU5TVnE3RjRDdktfbk10UDVKZUh0QzgwUnk5VVVMY0pKU3NqZVdmSzFoeE1KTG11QWRSc2hCMDdQX2xxVGVhU0ZEaw?oc=5",
-          "publishedAt": "2026-12-19T03:59:03+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 12,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "0f1aaef4698400",
-      "title": "돈 가뭄 인천 미추홀구, 청년 주거급여 부담 5배 ‘껑충’… 복지재정 비상",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "돈 가뭄 인천 미추홀구, 청년 주거급여 부담 5배 ‘껑충’… 복지재정 비상 - 기호일보",
-          "publisher": "기호일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tRzhkTTloMGJGRmNZUm5haXltTDE0ay0ycnE4TVFWWVNTRXotSVg0eTZqLW1RNl81MXNVeUljejcyNkt5WVp6R3M4RnZJUFBzMmFpb05FdDdZWFV4ZFhGb1hDZFh2azhmVHl6ODBqTQ?oc=5",
-          "publishedAt": "2026-12-17T08:59:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "9b2d5fa830d271",
-      "title": "GPT-6.3 Astra vs Gemini 4 Neon: Which AI Model Is Better?",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "GPT-6.3 Astra vs Gemini 4 Neon: Which AI Model Is Better? - Emergent",
-          "publisher": "Emergent",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqRktkd09RdURpclp1R1dqR1R6aTZKLW1ha00tbW0wYWd5aVlzaG02TXNJcDU0OGNQbDlZT250QUswNmZvaVp0MnNOZm5KZDVrUG51REdRYWM1SG53SWFCdTdCcnVUeWc?oc=5",
-          "publishedAt": "2026-12-18T11:07:32+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 12,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "1a44e838c99910",
-      "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상 - 대한민국 정책브리핑",
-          "publisher": "대한민국 정책브리핑",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NGN2MG5PaU5fUHN5RGJQUS1qNldKbmZRNkZod3prS0ZSNEVXQ1V0NWtveEJTZVNxQlNQZVhGNExjQjFCYmtMRG0zcDBlOHcyWXZBd3AtY3V6eTdKM2RuQklmeW5qVDRNaDNCZg?oc=5",
-          "publishedAt": "2026-12-17T06:48:31+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "86cdb625a2b4e2",
-      "title": "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance for Advanced, AI-Powered Imaging",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance for Advanced, AI-Powered Imaging - HIT Consultant",
-          "publisher": "HIT Consultant",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGFQU3NBWm1EdWZ6MVFNalVaRExHYUtKVW5CeTVLMGVyNE1FY3d3bEVVT1VPVy1yUTZfMXZkWGRLTF85c3FMVWVmaHhkbWhFbFJ2VUQyNWJoNmV0MkJYeEh6QmVvZkZQV2ZpeGdvMkdodnNIeDlHNVdZck1WQ2tPYXNrVmp4NV9OMk5BMWhUWXZNNnhwLWZ0WWVScEQ3aDNHWFljSmhRTlk1Qlk?oc=5",
-          "publishedAt": "2026-12-17T19:51:04+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 12,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
       "id": "c5f84eed8bd658",
       "title": "권익위 \"국적취득 늦어진 다문화자녀, 아동수당 소급 거부 부당\"",
       "category": "시니어·복지",
@@ -2721,16 +2908,16 @@
       ]
     },
     {
-      "id": "7f12496486a8c9",
-      "title": "Investors Eye Robotics, AI Agents: 21 Startups to Watch",
+      "id": "de2492ee8a9051",
+      "title": "Samsung One UI 9.5 Features Tracker: 250+ New Features, Galaxy AI Upgrades and Hidden Changes",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Investors Eye Robotics, AI Agents: 21 Startups to Watch - shattered.io",
-          "publisher": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOWVBa2d5a3FvQ3NSc2xkcGxlT1pOUUVyM0JILXNpQ3lyX2dwRVNlbjdqak5nVnc1aXAzN3EyME5BaEkwTTd1NTlyVnU1MlZ3NlVndmtRRXliZ2NCdnl2b0xvVGVReG5VR2lCOU1Hb01zSDVsTG55SEk5a0Q3OUlxemEwcmQwM2ZTQkE?oc=5",
-          "publishedAt": "2026-12-16T02:01:49+00:00"
+          "title": "Samsung One UI 9.5 Features Tracker: 250+ New Features, Galaxy AI Upgrades and Hidden Changes - Nokiapoweruser",
+          "publisher": "Nokiapoweruser",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlo5bU5YX3ZJdzNHVUstZWktVzl2VGJIYTQyRHlQZklXQ2w5anZHTW1IYWx1ZmdkVHlFem45YVBuY2QySTJrZEcxV0RteXR5SlVaOXpqdHJKRVo1VEhtaGxseVl1S1VXNWlNSm16bWx2RjlNWjM3YVVyMWlWSGQxc1FKZw?oc=5",
+          "publishedAt": "2026-12-20T07:26:56+00:00"
         }
       ],
       "scores": {
@@ -2781,33 +2968,63 @@
       ]
     },
     {
-      "id": "d3ad1d6cfe76bc",
-      "title": "방송인 박정숙, 김민종과의 열애설 해명",
-      "category": "연예",
-      "region": "KO",
+      "id": "02d0d187058864",
+      "title": "Microsoft AI Work Report Weighs Five Concerns",
+      "category": "AI·생산성",
+      "region": "EN",
       "headlines": [
         {
-          "title": "방송인 박정숙, 김민종과의 열애설 해명 - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBb1dSU0h6UGdRclRuc3FVQUxSUGU3S3hnSThvQU4xVjBMNEdUQTFtb3pyMnhqMVJwTFBnVHFWWEtXQkRqd0tkSmRpYXVyNGJ4SXpuWDVzY3BFT1gxckh1b0RCaW4?oc=5",
-          "publishedAt": "2026-12-21T08:00:00+00:00"
+          "title": "Microsoft AI Work Report Weighs Five Concerns - remio",
+          "publisher": "remio",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWU2UXNTN3dzVHgzSHJ0a0dIUVhtMTI5UUpQMF8xakJSVEdrZ01VanBteWhiZWdvMDFUN3ZwOU5TVnE3RjRDdktfbk10UDVKZUh0QzgwUnk5VVVMY0pKU3NqZVdmSzFoeE1KTG11QWRSc2hCMDdQX2xxVGVhU0ZEaw?oc=5",
+          "publishedAt": "2026-12-19T03:59:03+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 0,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
-        "riskFlag": true,
+        "riskFlag": false,
         "promotionFlag": false,
         "measuredTraffic": null,
         "estimatedRevenue": null,
         "evidenceLevel": "headlines_only"
       },
-      "status": "sensitive_review",
+      "status": "needs_sources",
       "reasons": [
-        "사생활·논란 등 민감 이슈: 자동 추천 제외"
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "5125a8379ab65c",
+      "title": "25 best AI business ideas to start in 2026",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "25 best AI business ideas to start in 2026 - Hostinger",
+          "publisher": "Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WeWItZWhZb19rbWxFNzlPOGl2ZTBQZFI0MHp0Sk11bTNFSzZtZDdyUWt3cmZhY0NzZjZKanRGSEdMSXhQZjhYVXVEaTI4MUQ2VV9sS2x5dGxBZnBocGNTQy1YeUJ5ak5F?oc=5",
+          "publishedAt": "2026-12-16T08:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
       ]
     },
     {
