@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-25T12:28:30.771811+00:00",
+  "generatedAt": "2026-12-25T18:26:19.405008+00:00",
   "disclaimer": "Editorial-only heuristics; no measured traffic, revenue or factual verification. Promotional topics are excluded from recommendations.",
   "candidates": [
+    {
+      "id": "da6b1e2550bae7",
+      "title": "‘지옥에서 온 판사2’ 박신혜 돌아온다…김건우 새 파트너로 합류, 3년 만의 귀환",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "‘지옥에서 온 판사2’ 박신혜 돌아온다…김건우 새 파트너로 합류, 3년 만의 귀환 - 위키트리",
+          "publisher": "위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Z29VbTE3VE1SdC04MWd6S2NubkhxbXFWbTFacTVWei11bTFFcVp2MnF1TGx4VXhjZGNGMFN0TlFZMjFiTFZIOVpOWWFvM1FuUUJfcTRB?oc=5",
+          "publishedAt": "2026-12-25T13:09:00+00:00"
+        },
+        {
+          "title": "‘지옥에서 온 판사2’ 박신혜-김건우 출연 - 톱스타뉴스",
+          "publisher": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YYTVyeHIxRndTaS1yZjVMUzBqNDRVdlBrM0czZlVEVGZsd0VSdlJJQXRJU2NTeUpZNkVrTGMyMWNsOVRKZkFmcEpiOFU0NWxQVFMyWkVTbWMyRklOVE81ZC1kc1p4eWRLYjlnc0xTTk5CZw?oc=5",
+          "publishedAt": "2026-12-24T01:29:19+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 45,
+        "independentPublisherCount": 2,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "research_required",
+      "reasons": [
+        "복수 매체 헤드라인 확인: 원문 및 공식 발표 추가 검증 필요"
+      ]
+    },
     {
       "id": "0d7586d386210d",
       "title": "Lee Know's KNOW: First Solo Album Debut With Stray Kids",
@@ -144,7 +180,7 @@
           "title": "BTS 2026 Year in Review: ‘ARIRANG,’ Major Milestones & A Record-Breaking World Tour - Dojeon Media",
           "publisher": "Dojeon Media",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ1diZmpkNTYzNkhIbjhTdkp6LXRFUlBWQmROc2VjTE9zZWFIRVBHZVZReDFUcmxna2ZGZ0NtSy0ycWR2VXFMLVN2MEd0SlNCWTJQVHk3TXV6cUMyV0FwOXlWZ3daeEhnVTZqMHNwOHVRQ1hRMDVmaEcxZVZuR0hLOWY4eDIwRG1IYTFZUkdHYUpRelE2MTRLaTh0VVNwQ2F6OWU2MUVCRzN1dXoxUW9Z?oc=5",
-          "publishedAt": "2026-12-25T12:00:20+00:00"
+          "publishedAt": "2026-12-25T18:00:20+00:00"
         }
       ],
       "scores": {
@@ -163,6 +199,36 @@
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
         "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "33aa8cadf62716",
+      "title": "\"20세기 아이돌의 21세기 컴백\"…핑클 '셀프 컴백' 대작전, 1월 15일 첫방 [공식]",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "\"20세기 아이돌의 21세기 컴백\"…핑클 '셀프 컴백' 대작전, 1월 15일 첫방 [공식] - 스포츠조선",
+          "publisher": "스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNclVWN216ZzdsRkNVdmI2Y0toQXZDbFBlVVFKaTZTMlRxT1ZVM0hFWnR1dk5USzBJQU4xenVuNUxiRkc4a3RQY3ZwSWVuWjl2UVBBQV92YVlzRlhrLWptekEtVWxHRFdvaGZGczQ1bGdiN1pHVGhxWExQcGh6MlBuX09Ya1M?oc=5",
+          "publishedAt": "2026-12-23T08:48:57+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 60,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
       ]
     },
     {
@@ -196,22 +262,22 @@
       ]
     },
     {
-      "id": "0575495a928328",
-      "title": "Productive vs WorkflowMAX - 2026 Comparison",
+      "id": "a2ea1740198d88",
+      "title": "Gemini Gems Gone? Where They Went and How to Find Them",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Productive vs WorkflowMAX - 2026 Comparison - Software Advice",
-          "publisher": "Software Advice",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPblVxYk1vZEUtbzN4WVZKT2NCZXBndmtBRmtkWTVZR0Y5TlltRzVFRURsWS1BY3BKVzd4cnJ3SHZibHhrNHpiQVdwcmF4NXVlaHh1NC01WkdDelE3NkFjUHNjYkZ1dEtVWG1vUVBtS0EtdXhTWUdyU0RzZE12SGlpQUNnV0JTQlZRdlJYNA?oc=5",
-          "publishedAt": "2026-12-22T08:00:00+00:00"
+          "title": "Gemini Gems Gone? Where They Went and How to Find Them - Fello AI",
+          "publisher": "Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OWmVJOGZGcHNxRFBvSWJJQlU3aEMxRkpvOXhkRXpkZERxTi13SzVILW9GcTQzU3dUa3FFX05wbEVEM0d6TWxV?oc=5",
+          "publishedAt": "2026-12-24T08:00:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 42,
-        "shortformFitHeuristic": 30,
+        "editorialPriority": 36,
+        "commercialFitHeuristic": 30,
+        "shortformFitHeuristic": 52,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -223,57 +289,26 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서",
-        "도구·생산성 관련 키워드"
+        "사용법·비교 등 정보 탐색 의도 단서"
       ]
     },
     {
-      "id": "8b25b4554f11cb",
-      "title": "서울시복지재단, 고독사 위험 은둔·거부가구 지원지침서 발간",
+      "id": "3dedcdbf4a9138",
+      "title": "의왕시, 지역사회보장협의체 2026년 활동보고회 개최 > 뉴스",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "서울시복지재단, 고독사 위험 은둔·거부가구 지원지침서 발간 - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rSFNBRGRQajdkLWtlQkZ2MmtoQ1haaDU1V3NGM0JBNnNKeHFtRVBGYThXNjZvMW5ZbVd5RlpLcGU3TTZYU2EwYlI3Z1RKa1laZkliUHRmVUEtRUh6dXZQUtIBYEFVX3lxTE1rSFNBRGRQajdkLWtlQkZ2MmtoQ1haaDU1V3NGM0JBNnNKeHFtRVBGYThXNjZvMW5ZbVd5RlpLcGU3TTZYU2EwYlI3Z1RKa1laZkliUHRmVUEtRUh6dXZQUg?oc=5",
-          "publishedAt": "2026-12-25T02:15:01+00:00"
+          "title": "의왕시, 지역사회보장협의체 2026년 활동보고회 개최 > 뉴스 - 더코리아",
+          "publisher": "더코리아",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CYjdWUWFfM2tKTWloWHFPY3RyLWc2WVVncll5azZ3OWZNaVVROUdRUWZjc3FsVkRNc3RtT2VORl9rUW44WERxeW1pNA?oc=5",
+          "publishedAt": "2026-12-25T03:29:04+00:00"
         }
       ],
       "scores": {
         "editorialPriority": 22,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "33aa8cadf62716",
-      "title": "\"20세기 아이돌의 21세기 컴백\"…핑클 '셀프 컴백' 대작전, 1월 15일 첫방 [공식]",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "\"20세기 아이돌의 21세기 컴백\"…핑클 '셀프 컴백' 대작전, 1월 15일 첫방 [공식] - 스포츠조선",
-          "publisher": "스포츠조선",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNclVWN216ZzdsRkNVdmI2Y0toQXZDbFBlVVFKaTZTMlRxT1ZVM0hFWnR1dk5USzBJQU4xenVuNUxiRkc4a3RQY3ZwSWVuWjl2UVBBQV92YVlzRlhrLWptekEtVWxHRFdvaGZGczQ1bGdiN1pHVGhxWExQcGh6MlBuX09Ya1M?oc=5",
-          "publishedAt": "2026-12-23T08:48:57+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -381,22 +416,53 @@
       ]
     },
     {
-      "id": "8eb5c5557b603d",
-      "title": "AI Music, BTS' Return and the Biggest K-pop Trends of 2026",
+      "id": "019f98bad720d5",
+      "title": "IShowSpeed Makes Surprise Appearance to Kick Off BTS' Final Singapore Arirang Show",
       "category": "K-pop",
       "region": "EN",
       "headlines": [
         {
-          "title": "AI Music, BTS' Return and the Biggest K-pop Trends of 2026 - International Business Times, Singapore Edition",
-          "publisher": "International Business Times, Singapore Edition",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEZKY3NrRXV3ZEhnajVvT0YzbFVWS2Q1YzdEVk56Vzk1UHN3ZDg2Q1RmN19aUEM0dnN1SEhqN0RBRWxLWU5IaU56bG5nMmhBelV5Wi1ZMF9iN1g5SWdQRXdiQVlVSHZodWpIQW8yT2pVaENRSWRrWHNfZWhmYUFXUy0tV2VQb3NUa0k5MFBHXzFRWGJmMHIzYlU1NTVzR2FybE5FOFFNbzhOeEJYT0RVLVUzZjVtLThWd3c?oc=5",
-          "publishedAt": "2026-12-25T08:19:01+00:00"
+          "title": "IShowSpeed Makes Surprise Appearance to Kick Off BTS' Final Singapore Arirang Show - NewsBreak: Local News & Alerts",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQktmRl9oNHd6YzlHMFRlZkcxZE5QSURBQ2p5bjdNVmd0WVg1cV9YNjZsd1AwNTZBOC1SUVVXX3RKazdXLTFHNU81SmdReHVoa3V2UTEyV3MyV0otWkE3b0tYTlctU004OFk3aTZVMy1hcEFGNzVOZkpWWHRBTFJ4Qk1pYkZpZ1cyQWJZUzM4c0E5VXU0UkdsR2tVMThMMHRhWjJrRWFONUNUN3VsTzhZMUdodkctTS1xTkVwaGpzbzR5X3lRMGxHVGl3MFRNeFJ6OUJOQmh3?oc=5",
+          "publishedAt": "2026-12-22T19:03:11+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
+        "editorialPriority": 28,
+        "commercialFitHeuristic": 20,
         "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "도구·생산성 관련 키워드"
+      ]
+    },
+    {
+      "id": "ce00b93b40cca3",
+      "title": "\"미모가 그대로잖아\" 핑클 22년만 완전체 컴백 리얼리티 나온다(핑클컴퍼니)",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "\"미모가 그대로잖아\" 핑클 22년만 완전체 컴백 리얼리티 나온다(핑클컴퍼니) - 네이트",
+          "publisher": "네이트",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xakJnTmxrM0pFZzFFbFhuRnVnQXNqaHY4LUJfcnlrb3NoRTVWQkF5a1VPLU1HQ2Z3S1kyMzlHOFoycDZJMXFnY3ZsUTcwVWpGQ2tZ?oc=5",
+          "publishedAt": "2026-12-23T00:45:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 60,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -419,7 +485,7 @@
         {
           "title": "류현진X이대호 출격 '런닝맨', 10분 확대 편성(공식) - 조이뉴스24",
           "publisher": "조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85c0VDOUgxTGNERENqWG5iY3hFT0dYSWttUTdHY1cyN0N2ZDVUc1ZsQUlNc2xEaTNWOXE2QjluSlVkajVhZXVCSg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhRHI1THd5bEktVXkydmU2YWxaeng0cnU1VjdvelNKQlI1Ymp2SFVza0xhcnJwTkNFMWk0NThlelhsSkdmZ0w0OV9STWtCZFU?oc=5",
           "publishedAt": "2026-12-25T08:17:00+00:00"
         }
       ],
@@ -441,21 +507,21 @@
       ]
     },
     {
-      "id": "b2d51d5708b5dd",
-      "title": "Claude Code vs Cursor vs Copilot: The 2026 Developer Comparison",
+      "id": "0575495a928328",
+      "title": "Productive vs WorkflowMAX - 2026 Comparison",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Claude Code vs Cursor vs Copilot: The 2026 Developer Comparison - SitePoint",
-          "publisher": "SitePoint",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkM2bzhMUmFsd0l3VGF2ck5kQ1RwRVR3ODBoUTcxQ2JJQkFMVVlXa1JZM3FlSkpiOXdxTGZ3UEdERm0zLUdfQUZuYTYxSFdKSkpQbWRCVTU2bGFDWDdjeENCbkJ1d0FVc0hCUGM2NXZxcHNETWpFMUlPLWZZNTF2S2JzaFJsdUxJNXgxOEkybEFWVXc?oc=5",
-          "publishedAt": "2026-12-22T21:16:55+00:00"
+          "title": "Productive vs WorkflowMAX - 2026 Comparison - Software Advice",
+          "publisher": "Software Advice",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPblVxYk1vZEUtbzN4WVZKT2NCZXBndmtBRmtkWTVZR0Y5TlltRzVFRURsWS1BY3BKVzd4cnJ3SHZibHhrNHpiQVdwcmF4NXVlaHh1NC01WkdDelE3NkFjUHNjYkZ1dEtVWG1vUVBtS0EtdXhTWUdyU0RzZE12SGlpQUNnV0JTQlZRdlJYNA?oc=5",
+          "publishedAt": "2026-12-22T08:00:00+00:00"
         }
       ],
       "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 30,
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 42,
         "shortformFitHeuristic": 30,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
@@ -468,56 +534,27 @@
       "status": "needs_sources",
       "reasons": [
         "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
+        "사용법·비교 등 정보 탐색 의도 단서",
+        "도구·생산성 관련 키워드"
       ]
     },
     {
-      "id": "88c966b7b767b3",
-      "title": "복지 사각지대 밝힌 33명과 3개 시군, 경기도 표창 > 뉴스",
+      "id": "8b25b4554f11cb",
+      "title": "서울시복지재단, 고독사 위험 은둔·거부가구 지원지침서 발간",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "복지 사각지대 밝힌 33명과 3개 시군, 경기도 표창 > 뉴스 - 더코리아",
-          "publisher": "더코리아",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzLVpYUVQzZWg4c3BwY1dKekNHNDVTLTl6TFM0czk0VlF2V1BETU5fdjZNX3Z5Q25nNzNXeE5HZnloeWt0VThaakU3Zw?oc=5",
-          "publishedAt": "2026-12-25T00:44:15+00:00"
+          "title": "서울시복지재단, 고독사 위험 은둔·거부가구 지원지침서 발간 - 연합뉴스",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rSFNBRGRQajdkLWtlQkZ2MmtoQ1haaDU1V3NGM0JBNnNKeHFtRVBGYThXNjZvMW5ZbVd5RlpLcGU3TTZYU2EwYlI3Z1RKa1laZkliUHRmVUEtRUh6dXZQUtIBYEFVX3lxTE1rSFNBRGRQajdkLWtlQkZ2MmtoQ1haaDU1V3NGM0JBNnNKeHFtRVBGYThXNjZvMW5ZbVd5RlpLcGU3TTZYU2EwYlI3Z1RKa1laZkliUHRmVUEtRUh6dXZQUg?oc=5",
+          "publishedAt": "2026-12-25T02:15:01+00:00"
         }
       ],
       "scores": {
         "editorialPriority": 22,
         "commercialFitHeuristic": 8,
         "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "ce00b93b40cca3",
-      "title": "\"미모가 그대로잖아\" 핑클 22년만 완전체 컴백 리얼리티 나온다(핑클컴퍼니)",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "\"미모가 그대로잖아\" 핑클 22년만 완전체 컴백 리얼리티 나온다(핑클컴퍼니) - 네이트",
-          "publisher": "네이트",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xakJnTmxrM0pFZzFFbFhuRnVnQXNqaHY4LUJfcnlrb3NoRTVWQkF5a1VPLU1HQ2Z3S1kyMzlHOFoycDZJMXFnY3ZsUTcwVWpGQ2tZ?oc=5",
-          "publishedAt": "2026-12-23T00:45:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
         "coverageHeuristic": 30,
         "independentPublisherCount": 1,
         "riskFlag": false,
@@ -653,6 +690,36 @@
       ]
     },
     {
+      "id": "b7198636555541",
+      "title": "‘데뷔 30주년 앞둔’ 핑클, 22년 만에 정식 완전체 컴백…‘핑클컴퍼니’ 내년 1월 방송 [공식]",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "‘데뷔 30주년 앞둔’ 핑클, 22년 만에 정식 완전체 컴백…‘핑클컴퍼니’ 내년 1월 방송 [공식] - 매일경제",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSG4zdnNFUXFFYUU0aTFJaEx6Y21DV2hOa0tkUXNYRnctaTZtVmNpak5CLXJ2MmQ2VlpmRkc0RG5ydXZPb3RZUkJISVJIYlZ2ejBqZ3JoNTBlYlFPcm1sREtHcFlEZw?oc=5",
+          "publishedAt": "2026-12-23T00:17:45+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 60,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
       "id": "ab206aebfbc5c5",
       "title": "‘아는 형님’ 연말 휴방, ‘이혼숙려캠프 핫 클립 6회’ 대체…AI 특집 1월 2일 방송",
       "category": "연예",
@@ -663,6 +730,188 @@
           "publisher": "https://www.diarypoint.com/",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CMkpiVGZGejJfS1o1c2dpeklyVnQtT1liWDBVNmZEaHE1QWtlZ3hUNlhRaTlWelNhUUxfRF85OGdsNzM2eDBoUUQ3UHhhZzhZZkhVaHFqTmRsazRFSXhVNHd1TDJsaVZRaHQ4?oc=5",
           "publishedAt": "2026-12-25T05:41:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "b2d51d5708b5dd",
+      "title": "Claude Code vs Cursor vs Copilot: The 2026 Developer Comparison",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "Claude Code vs Cursor vs Copilot: The 2026 Developer Comparison - SitePoint",
+          "publisher": "SitePoint",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkM2bzhMUmFsd0l3VGF2ck5kQ1RwRVR3ODBoUTcxQ2JJQkFMVVlXa1JZM3FlSkpiOXdxTGZ3UEdERm0zLUdfQUZuYTYxSFdKSkpQbWRCVTU2bGFDWDdjeENCbkJ1d0FVc0hCUGM2NXZxcHNETWpFMUlPLWZZNTF2S2JzaFJsdUxJNXgxOEkybEFWVXc?oc=5",
+          "publishedAt": "2026-12-22T21:16:55+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 30,
+        "commercialFitHeuristic": 30,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "c2d64313b741a8",
+      "title": "제주시, 올해 복지예산 1조196억 원 투입...생애주기별 맞춤형 복지 강화",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "제주시, 올해 복지예산 1조196억 원 투입...생애주기별 맞춤형 복지 강화 - 헤드라인제주",
+          "publisher": "헤드라인제주",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MVi1ZZ21YX1NGdjQxUXhKeVVmRjZNdFMtdlVzMF9hYmY1STFmSC1LX054SVpLc2J4LWtQZVU4Rm14LUtIYnZmRDVLam05aHY5dHhZLW5aRTFVZDh3RXdSVHdCR0lwbUdHaFhfd0dZeUpkSkk?oc=5",
+          "publishedAt": "2026-12-25T00:10:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "84042c75f2fb6e",
+      "title": "기가요 인터넷 TV 렌탈 결합 최대 78만원 혜택 상세 안내｜정수기·생활가전 렌탈 사은품 및 가입조건 비교",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "기가요 인터넷 TV 렌탈 결합 최대 78만원 혜택 상세 안내｜정수기·생활가전 렌탈 사은품 및 가입조건 비교 - 유스연합",
+          "publisher": "유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxWlpIQmRjYTMxMFhzVUs3VUJndXFjZmc5cHp2WV9XQ2ZOSGtUdl9XU2xzWjl5cW5oaDJ5Z1VkbDBHdE9SMk9RY2hUUUpWdGxkY1lV?oc=5",
+          "publishedAt": "2026-12-22T12:02:43+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 34,
+        "commercialFitHeuristic": 26,
+        "shortformFitHeuristic": 52,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족",
+        "사용법·비교 등 정보 탐색 의도 단서"
+      ]
+    },
+    {
+      "id": "be20ff430e01c0",
+      "title": "6 stories that will shape K-pop in 2026",
+      "category": "K-pop",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "6 stories that will shape K-pop in 2026 - Vietnam.vn",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LbGY5WFVtT1FxVXR1YmREUm1KSEVpR2wtRklWbjRkb1EtU1R4cmIzSkJWTmVyMHNSM0FhVGZWSldpRmtUQWg2aDhyV0pja01qb3I1cjFxeXktbnllNjl3dmdpN0RrYjFJSmU3c3BTR2l5emE2ckhROA?oc=5",
+          "publishedAt": "2026-12-24T05:45:36+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "bcf06454c42c4e",
+      "title": "전국의 팬들이 'Say Hi 2027' 티켓 구출에 나섰습니다.",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "전국의 팬들이 'Say Hi 2027' 티켓 구출에 나섰습니다. - Vietnam.vn",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SLUVDWFJNUVhSdUVzejRpTXIwQ0pHMnJGbnRudlZrQWxpLVN3NmdoR2liX3pTUkFsSWYyT0h3SFdBYTBQZm1fLTg3TU5SeV9oZThJSzMzT1lzYmRudlNBVkJjcnlwaDV6Uk9FM2llay1WbndEV3NpTDBSTQ?oc=5",
+          "publishedAt": "2026-12-25T11:22:09+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "befa3c4a063436",
+      "title": "‘아는 형님’ 26일 결방, 올해는 여기까지…557회 AI 이야기 1월 2일로",
+      "category": "연예",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "‘아는 형님’ 26일 결방, 올해는 여기까지…557회 AI 이야기 1월 2일로 - 위키트리",
+          "publisher": "위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nTnF5OXZOR3FVeHVKWTFrX0h0cGt1WTJHeXhLX1Brb3EtVnNEM3lWR21oc1pSNVoxYnFSS1RUVGhEMjdCek85c0JwTlRhMVVsUEYtd3h3?oc=5",
+          "publishedAt": "2026-12-25T04:46:00+00:00"
         }
       ],
       "scores": {
@@ -744,46 +993,16 @@
       ]
     },
     {
-      "id": "b7198636555541",
-      "title": "‘데뷔 30주년 앞둔’ 핑클, 22년 만에 정식 완전체 컴백…‘핑클컴퍼니’ 내년 1월 방송 [공식]",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "‘데뷔 30주년 앞둔’ 핑클, 22년 만에 정식 완전체 컴백…‘핑클컴퍼니’ 내년 1월 방송 [공식] - 매일경제",
-          "publisher": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSG4zdnNFUXFFYUU0aTFJaEx6Y21DV2hOa0tkUXNYRnctaTZtVmNpak5CLXJ2MmQ2VlpmRkc0RG5ydXZPb3RZUkJISVJIYlZ2ejBqZ3JoNTBlYlFPcm1sREtHcFlEZw?oc=5",
-          "publishedAt": "2026-12-23T00:17:45+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 30,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 60,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "84042c75f2fb6e",
-      "title": "기가요 인터넷 TV 렌탈 결합 최대 78만원 혜택 상세 안내｜정수기·생활가전 렌탈 사은품 및 가입조건 비교",
+      "id": "4a11643b2844e6",
+      "title": "기가요 지인 소개 4만원 상품권 지급조건 및 신청 방법｜인터넷가입 친구 추천 혜택 안내",
       "category": "생활 정보",
       "region": "KO",
       "headlines": [
         {
-          "title": "기가요 인터넷 TV 렌탈 결합 최대 78만원 혜택 상세 안내｜정수기·생활가전 렌탈 사은품 및 가입조건 비교 - 유스연합",
+          "title": "기가요 지인 소개 4만원 상품권 지급조건 및 신청 방법｜인터넷가입 친구 추천 혜택 안내 - 유스연합",
           "publisher": "유스연합",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxWlpIQmRjYTMxMFhzVUs3VUJndXFjZmc5cHp2WV9XQ2ZOSGtUdl9XU2xzWjl5cW5oaDJ5Z1VkbDBHdE9SMk9RY2hUUUpWdGxkY1lV?oc=5",
-          "publishedAt": "2026-12-22T12:02:43+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zRHNCZjFOQUJEVDgtWVJldmI1UFp1SXpKbVE1Qm1uT09vTDNibG8xY0d0LVNqSzRSaHd1cHJpNzdXaTZOYUQzbFZYT09SOUp2amFj?oc=5",
+          "publishedAt": "2026-12-22T02:07:05+00:00"
         }
       ],
       "scores": {
@@ -805,46 +1024,16 @@
       ]
     },
     {
-      "id": "39ffbdb71faffb",
-      "title": "The 10 Best K-Dramas of 2026",
-      "category": "K-드라마",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "The 10 Best K-Dramas of 2026 - Time Magazine",
-          "publisher": "Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNlF0N3ZQOXZOaFFsZTlyd0djTmNSOTRiN25JQkg2V21fRlRhVTJUQjJHRXdwSmtNWGtLR1E4ZDhmX0wzNk9KUGRJZzVacG1HTUM1OFVHLWlBYm5yajljTXU3UmdsbGt6Q0pZRFRmUDBBb0NjVGJDUHR3?oc=5",
-          "publishedAt": "2026-12-22T13:00:03+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "be20ff430e01c0",
-      "title": "6 stories that will shape K-pop in 2026",
+      "id": "ebe6792276a5db",
+      "title": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours!",
       "category": "K-pop",
       "region": "EN",
       "headlines": [
         {
-          "title": "6 stories that will shape K-pop in 2026 - Vietnam.vn",
-          "publisher": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LbGY5WFVtT1FxVXR1YmREUm1KSEVpR2wtRklWbjRkb1EtU1R4cmIzSkJWTmVyMHNSM0FhVGZWSldpRmtUQWg2aDhyV0pja01qb3I1cjFxeXktbnllNjl3dmdpN0RrYjFJSmU3c3BTR2l5emE2ckhROA?oc=5",
-          "publishedAt": "2026-12-24T05:45:36+00:00"
+          "title": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours! - Dojeon Media",
+          "publisher": "Dojeon Media",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUVHYk9iZmsxTmo4SWxhcDNrV1JvZTF5TWJrUXBacFdzcjR0M3FlQms5RlBlaGQ0WXlhVGJCWkhSZFNTNmZsam1HNW0zTTVsa3kybnhoYlp5RnFNdGxJTHRQeGx5bXVGV0tFcHRHbHZFRk9FcUJDTjhxaXZXRHZPTlVudGFELUVMckYyaTZCdkI2b2RJMTlzckJVWjgxSjZzNG5mTnpndDh0T3JwVG5lMFF1ckhXX0l5SU9wRnlPTjN1SWhQanZiZA?oc=5",
+          "publishedAt": "2026-12-23T05:02:27+00:00"
         }
       ],
       "scores": {
@@ -865,16 +1054,46 @@
       ]
     },
     {
-      "id": "befa3c4a063436",
-      "title": "‘아는 형님’ 26일 결방, 올해는 여기까지…557회 AI 이야기 1월 2일로",
+      "id": "14d75f4736d3ba",
+      "title": "전국투어 박서진, 콘서트 개최",
+      "category": "K-pop",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "전국투어 박서진, 콘서트 개최 - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJQmhMeU5xM2s5Z2s4RlZtaFpwSHNBMzgzOERnWXVHMEQwanc2aWRnaVFwUlNZSGw2bEN3UC1IYWlTLV92LVkwSm55RjVuTnRMeW56UzJrTmE1SUV0dmJjUGpxSTI?oc=5",
+          "publishedAt": "2026-12-24T15:07:42+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 38,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "f5a99001c7d30a",
+      "title": "해리포터 드라마 공개일·몇부작·쿠팡플레이 보는 법",
       "category": "연예",
       "region": "KO",
       "headlines": [
         {
-          "title": "‘아는 형님’ 26일 결방, 올해는 여기까지…557회 AI 이야기 1월 2일로 - 위키트리",
-          "publisher": "위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nTnF5OXZOR3FVeHVKWTFrX0h0cGt1WTJHeXhLX1Brb3EtVnNEM3lWR21oc1pSNVoxYnFSS1RUVGhEMjdCek85c0JwTlRhMVVsUEYtd3h3?oc=5",
-          "publishedAt": "2026-12-25T04:46:00+00:00"
+          "title": "해리포터 드라마 공개일·몇부작·쿠팡플레이 보는 법 - GamsGo",
+          "publisher": "GamsGo",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LcldhWUh0ckZaczhFcTNpQ0tmblJqVFhJSjlnem80QmFlbnhrNEtJTmFxSGJpNDdTenYxWDc3Z054UmFHckJuNGVELXRXYk9lVDlRV1ZSOW81RFVsTTkxX0NuSkt3WjM2NXVJNmNtRGpXLU0?oc=5",
+          "publishedAt": "2026-12-25T02:45:53+00:00"
         }
       ],
       "scores": {
@@ -956,46 +1175,16 @@
       ]
     },
     {
-      "id": "14d75f4736d3ba",
-      "title": "전국투어 박서진, 콘서트 개최",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "전국투어 박서진, 콘서트 개최 - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJQmhMeU5xM2s5Z2s4RlZtaFpwSHNBMzgzOERnWXVHMEQwanc2aWRnaVFwUlNZSGw2bEN3UC1IYWlTLV92LVkwSm55RjVuTnRMeW56UzJrTmE1SUV0dmJjUGpxSTI?oc=5",
-          "publishedAt": "2026-12-24T15:07:42+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
       "id": "348503f3c3665d",
       "title": "기가요 인터넷가입 고객 불만 접수 및 처리 절차｜요금·사은품·설치·계약 관련 고객 불편 해결 방법 총정리",
       "category": "생활 정보",
       "region": "KO",
       "headlines": [
         {
-          "title": "기가요 인터넷가입 고객 불만 접수 및 처리 절차｜요금·사은품·설치·계약 관련 고객 불편 해결 방법 총정리 - CCBS뉴스",
-          "publisher": "CCBS뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KbUNlaGE2ZlhoZnhxQ3N1cEd4S0tQcW15enJlNmFheFV1T051aWYzSUtyT1l6NUNNWmpMZXB5aThYMlFVUTBfWnJ4RVRUTm8?oc=5",
-          "publishedAt": "2026-12-22T11:51:10+00:00"
+          "title": "기가요 인터넷가입 고객 불만 접수 및 처리 절차｜요금·사은품·설치·계약 관련 고객 불편 해결 방법 총정리 - 뉴스N연합",
+          "publisher": "뉴스N연합",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9teUgzeTJOZ0ZLWXZYUGV3QkQtdG0ydDhqdUFONEVwaDZYaWZNZVdUWlJydzhLN3NucmpRQ2hmNnQzby1DRlMwbXRNOXdhenc?oc=5",
+          "publishedAt": "2026-12-21T08:00:00+00:00"
         }
       ],
       "scores": {
@@ -1017,16 +1206,16 @@
       ]
     },
     {
-      "id": "ebe6792276a5db",
-      "title": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours!",
+      "id": "08bb706a7ffa7c",
+      "title": "유튜브가 키운 아이돌, 유튜브를 잠시 멈췄다",
       "category": "K-pop",
-      "region": "EN",
+      "region": "KO",
       "headlines": [
         {
-          "title": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours! - Dojeon Media",
-          "publisher": "Dojeon Media",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUVHYk9iZmsxTmo4SWxhcDNrV1JvZTF5TWJrUXBacFdzcjR0M3FlQms5RlBlaGQ0WXlhVGJCWkhSZFNTNmZsam1HNW0zTTVsa3kybnhoYlp5RnFNdGxJTHRQeGx5bXVGV0tFcHRHbHZFRk9FcUJDTjhxaXZXRHZPTlVudGFELUVMckYyaTZCdkI2b2RJMTlzckJVWjgxSjZzNG5mTnpndDh0T3JwVG5lMFF1ckhXX0l5SU9wRnlPTjN1SWhQanZiZA?oc=5",
-          "publishedAt": "2026-12-23T05:02:27+00:00"
+          "title": "유튜브가 키운 아이돌, 유튜브를 잠시 멈췄다 - 울산저널i",
+          "publisher": "울산저널i",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yX21CdnZrMThkNHBVNTdCXzRUS0RiTUNVal9YY3dYbEVEX2ZBTzhWYU94MjByanRPLXFON0szeGlZZ3NOVUx6QWphMUpYcWY0WXNqeU9MaGNieWRlejBETDdtT0ZWSFZFQnAtNVYyT2NKcG8?oc=5",
+          "publishedAt": "2026-12-24T15:00:51+00:00"
         }
       ],
       "scores": {
@@ -1047,16 +1236,16 @@
       ]
     },
     {
-      "id": "f5a99001c7d30a",
-      "title": "해리포터 드라마 공개일·몇부작·쿠팡플레이 보는 법",
+      "id": "4033ff54cf0ceb",
+      "title": "너의 그라운드, 등장인물 관계도…몇부작?",
       "category": "연예",
       "region": "KO",
       "headlines": [
         {
-          "title": "해리포터 드라마 공개일·몇부작·쿠팡플레이 보는 법 - GamsGo",
-          "publisher": "GamsGo",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LcldhWUh0ckZaczhFcTNpQ0tmblJqVFhJSjlnem80QmFlbnhrNEtJTmFxSGJpNDdTenYxWDc3Z054UmFHckJuNGVELXRXYk9lVDlRV1ZSOW81RFVsTTkxX0NuSkt3WjM2NXVJNmNtRGpXLU0?oc=5",
-          "publishedAt": "2026-12-25T02:45:53+00:00"
+          "title": "너의 그라운드, 등장인물 관계도…몇부작? - bnt뉴스",
+          "publisher": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SX18tdks5ZmtwSl85RklfNGZfUFZqNkFKVWRpcU9jRnA3OGo1MDI1bGNTV3FwbU5QOGpEaXc4aGk1dzNGd3RBcF9ZUGJkeE05empkdDExTEVsdHQyVHpVdEFPZzA?oc=5",
+          "publishedAt": "2026-12-24T23:33:01+00:00"
         }
       ],
       "scores": {
@@ -1138,16 +1327,46 @@
       ]
     },
     {
-      "id": "08bb706a7ffa7c",
-      "title": "유튜브가 키운 아이돌, 유튜브를 잠시 멈췄다",
+      "id": "a2d499b602ce4d",
+      "title": "고양시, 고유가 피해지원금 집행 우수 지자체 선정… 특별교부세 5,000만 원 확보",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "고양시, 고유가 피해지원금 집행 우수 지자체 선정… 특별교부세 5,000만 원 확보 - 중부시사신문",
+          "publisher": "중부시사신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBneTFoYmZZang0aFNKcm9ldWQyTVljS2tUdERhY21PUmNrdVVMSlVrTXNsNVB4djBucEdRRGdsMmE4QkxqU1ZyLXFqZzREMEhEUjhubk9NclVDMVEwdjdPdlM0Yw?oc=5",
+          "publishedAt": "2026-12-24T06:10:24+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "4163decda1cb8a",
+      "title": "핑클이 돌아온다…'핑클컴퍼니', 1월 15일 첫방송 [공식]",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "유튜브가 키운 아이돌, 유튜브를 잠시 멈췄다 - 울산저널i",
-          "publisher": "울산저널i",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yX21CdnZrMThkNHBVNTdCXzRUS0RiTUNVal9YY3dYbEVEX2ZBTzhWYU94MjByanRPLXFON0szeGlZZ3NOVUx6QWphMUpYcWY0WXNqeU9MaGNieWRlejBETDdtT0ZWSFZFQnAtNVYyT2NKcG8?oc=5",
-          "publishedAt": "2026-12-24T15:00:51+00:00"
+          "title": "핑클이 돌아온다…'핑클컴퍼니', 1월 15일 첫방송 [공식] - www.xportsnews.com",
+          "publisher": "www.xportsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRZEZfTkNsTTJBUXNBQU1mNjhUc2x1WEVpdF94MHA2ek1GU0J4Y2pqeE5hMlhEZWxwdDVUVmJzTU1FRDMtSGpjYjY1d2RIMXN6UmQ0Qg?oc=5",
+          "publishedAt": "2026-12-23T02:13:15+00:00"
         }
       ],
       "scores": {
@@ -1168,47 +1387,16 @@
       ]
     },
     {
-      "id": "4a11643b2844e6",
-      "title": "기가요 지인 소개 4만원 상품권 지급조건 및 신청 방법｜인터넷가입 친구 추천 혜택 안내",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "기가요 지인 소개 4만원 상품권 지급조건 및 신청 방법｜인터넷가입 친구 추천 혜택 안내 - 유스연합",
-          "publisher": "유스연합",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zRHNCZjFOQUJEVDgtWVJldmI1UFp1SXpKbVE1Qm1uT09vTDNibG8xY0d0LVNqSzRSaHd1cHJpNzdXaTZOYUQzbFZYT09SOUp2amFj?oc=5",
-          "publishedAt": "2026-12-22T02:07:05+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 26,
-        "shortformFitHeuristic": 52,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
-      ]
-    },
-    {
-      "id": "4033ff54cf0ceb",
-      "title": "너의 그라운드, 등장인물 관계도…몇부작?",
+      "id": "61f8962463ac9b",
+      "title": "[공식] 배우 부부 또 탄생하나…이태성♥류효영→김요한♥오연희, '결혼할 결심' 출연 확정",
       "category": "연예",
       "region": "KO",
       "headlines": [
         {
-          "title": "너의 그라운드, 등장인물 관계도…몇부작? - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SX18tdks5ZmtwSl85RklfNGZfUFZqNkFKVWRpcU9jRnA3OGo1MDI1bGNTV3FwbU5QOGpEaXc4aGk1dzNGd3RBcF9ZUGJkeE05empkdDExTEVsdHQyVHpVdEFPZzA?oc=5",
-          "publishedAt": "2026-12-24T23:33:01+00:00"
+          "title": "[공식] 배우 부부 또 탄생하나…이태성♥류효영→김요한♥오연희, '결혼할 결심' 출연 확정 - 텐아시아",
+          "publisher": "텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IQXJLbEZ4NEJwcmk5QW5YcWNYd2NvdS1qTi10VFYyMjN2dVEybnlVR0p5MDVidU16Yk16NjBLNU1xNWRpNS1URVZmeFlJdkhSNmtvSHFJZmdkRXM?oc=5",
+          "publishedAt": "2026-12-23T21:24:00+00:00"
         }
       ],
       "scores": {
@@ -1260,16 +1448,16 @@
       ]
     },
     {
-      "id": "62ced48b55bb4b",
-      "title": "[이혜주 칼럼] 새벽 4시의 K 어르신께",
+      "id": "f6e408bbd7e990",
+      "title": "수차례 확인에도 숨지고 3개월 방치...복지 사각지대 여전",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "[이혜주 칼럼] 새벽 4시의 K 어르신께 - 디멘시아뉴스",
-          "publisher": "디멘시아뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SeExzZVlmdU1ydGxHNURJam5STTB3cmd2dmtKTW9SSGtvX2tkX25BWlpKb1g5cWItajE3OFppV2o1RkpEaGVRZ3J3cTE1aFNSV1hOaFlHUUJ2SFotUEJjd0J4Z3kwbTg5Rm9wOFFxdWNVQQ?oc=5",
-          "publishedAt": "2026-12-24T07:03:33+00:00"
+          "title": "수차례 확인에도 숨지고 3개월 방치...복지 사각지대 여전 - KBC광주방송",
+          "publisher": "KBC광주방송",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OMTI4c3ZYUWJGeDFJbWQ5RHZBWFZCdVpGMzd6RUh5a0kyUGM3YjdLRkNiUlhUTDRoaUpGakRESUp4WHVKWmhFazJqMExLS0N5MTNWTnhRUlR0VE5NUmVkTVhR?oc=5",
+          "publishedAt": "2026-12-24T12:24:46+00:00"
         }
       ],
       "scores": {
@@ -1290,16 +1478,46 @@
       ]
     },
     {
-      "id": "4163decda1cb8a",
-      "title": "핑클이 돌아온다…'핑클컴퍼니', 1월 15일 첫방송 [공식]",
+      "id": "395c4b27890a2e",
+      "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문",
+      "category": "생활 정보",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문 - 장애인인식개선신문",
+          "publisher": "장애인인식개선신문",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9INThGSEJQSFJiUG5iVTVvOTY5NHRCZHhEeDcwblRsRFpiXzRJbkZGWFd0YWRTSG1xSEFnODB6S3VzYnfSAV9BVV95cUxNcWlOWWdlQ2hjZ3NWWUNqSkhnNl9EUFFHM3JITUVHNG1ocXJvU2ZZS2VuWm1KU0FkUGI1eEd3VDFDaFRHOF9tTVAzMi1Bazlrcy1DeVpWUWxmUjlXT0M0dw?oc=5",
+          "publishedAt": "2026-12-21T03:49:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "bf454913d37113",
+      "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정",
       "category": "K-pop",
       "region": "KO",
       "headlines": [
         {
-          "title": "핑클이 돌아온다…'핑클컴퍼니', 1월 15일 첫방송 [공식] - www.xportsnews.com",
-          "publisher": "www.xportsnews.com",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRZEZfTkNsTTJBUXNBQU1mNjhUc2x1WEVpdF94MHA2ek1GU0J4Y2pqeE5hMlhEZWxwdDVUVmJzTU1FRDMtSGpjYjY1d2RIMXN6UmQ0Qg?oc=5",
-          "publishedAt": "2026-12-23T02:13:15+00:00"
+          "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정 - 마이데일리",
+          "publisher": "마이데일리",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CSkhlRlZYZlhRaWdhb043VHlwVHJJWjhwaHBiUXBLSTg2eG56dVVrRG9OQ2ZUZ0NQTWZvRktZWWdza051MjBOTm5wN2M0TktzN1NmX2NCYzF4d3YzQVozcg?oc=5",
+          "publishedAt": "2026-12-23T00:07:43+00:00"
         }
       ],
       "scores": {
@@ -1320,47 +1538,16 @@
       ]
     },
     {
-      "id": "fe70ddb574edbc",
-      "title": "보험금, 만기 3년 지나면 추가 이자 없다… 휴면예금·보험금·카드포인트 무료 조회 방법",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "보험금, 만기 3년 지나면 추가 이자 없다… 휴면예금·보험금·카드포인트 무료 조회 방법 - https://www.diarypoint.com/",
-          "publisher": "https://www.diarypoint.com/",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlUFVpOHBybWFYT0tRSHAydUhSV3JkNVQyZlk1eURLTWM0aGs3M3A1R3FYRllKMVhtYmJFc095UzdsMzNjZzltbmFtUlhOU3JtQ215LWJkNmpvVmJ3dHpydnhEbUZwZDR1T004?oc=5",
-          "publishedAt": "2026-12-21T02:08:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 34,
-        "commercialFitHeuristic": 26,
-        "shortformFitHeuristic": 52,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "사용법·비교 등 정보 탐색 의도 단서"
-      ]
-    },
-    {
-      "id": "91db8b58594936",
-      "title": "‘지옥에서 온 판사2’ 박신혜-김건우 출연",
+      "id": "7194bf81d84ad4",
+      "title": "윤계상 추자현 부부 확정",
       "category": "연예",
       "region": "KO",
       "headlines": [
         {
-          "title": "‘지옥에서 온 판사2’ 박신혜-김건우 출연 - 톱스타뉴스",
+          "title": "윤계상 추자현 부부 확정 - 톱스타뉴스",
           "publisher": "톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YYTVyeHIxRndTaS1yZjVMUzBqNDRVdlBrM0czZlVEVGZsd0VSdlJJQXRJU2NTeUpZNkVrTGMyMWNsOVRKZkFmcEpiOFU0NWxQVFMyWkVTbWMyRklOVE81ZC1kc1p4eWRLYjlnc0xTTk5CZw?oc=5",
-          "publishedAt": "2026-12-24T01:29:19+00:00"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mX201SmhFbkVpUW5GcVlfY1AyUndwSTl5Q01pd3Z3SThZbER6QjJZcHBlZmxMVE5aUUNYWWNBaE10a2FsZmh0eUhISkd2QUFoTWNPODVIUVZwOERvOFdZNmlxRWYtY0ZUNWRUWmpYc0FJUQ?oc=5",
+          "publishedAt": "2026-12-23T02:12:59+00:00"
         }
       ],
       "scores": {
@@ -1412,16 +1599,16 @@
       ]
     },
     {
-      "id": "65dab92500b009",
-      "title": "성주읍지역사회보장협의체, 2026년 복지사업 활동 성과 공유!",
+      "id": "62ced48b55bb4b",
+      "title": "[이혜주 칼럼] 새벽 4시의 K 어르신께",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "성주읍지역사회보장협의체, 2026년 복지사업 활동 성과 공유! - 데일리대구경북뉴스",
-          "publisher": "데일리대구경북뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiWE5obEhHZzE4RnRWZElMTVgyajJrLUlvc1BILTRBM19iMzMyaG0zMjg3SHIxV2IxbWNVbmdhSGJNWFEzZ0ZmRjctX1NKU0hhUVJEbWFBWmcteWZfc1lxQ0IzVEFHQQ?oc=5",
-          "publishedAt": "2026-12-24T05:30:59+00:00"
+          "title": "[이혜주 칼럼] 새벽 4시의 K 어르신께 - 디멘시아뉴스",
+          "publisher": "디멘시아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SeExzZVlmdU1ydGxHNURJam5STTB3cmd2dmtKTW9SSGtvX2tkX25BWlpKb1g5cWItajE3OFppV2o1RkpEaGVRZ3J3cTE1aFNSV1hOaFlHUUJ2SFotUEJjd0J4Z3kwbTg5Rm9wOFFxdWNVQQ?oc=5",
+          "publishedAt": "2026-12-24T07:03:33+00:00"
         }
       ],
       "scores": {
@@ -1442,106 +1629,16 @@
       ]
     },
     {
-      "id": "bf454913d37113",
-      "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "[공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정 - 마이데일리",
-          "publisher": "마이데일리",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CSkhlRlZYZlhRaWdhb043VHlwVHJJWjhwaHBiUXBLSTg2eG56dVVrRG9OQ2ZUZ0NQTWZvRktZWWdza051MjBOTm5wN2M0TktzN1NmX2NCYzF4d3YzQVozcg?oc=5",
-          "publishedAt": "2026-12-23T00:07:43+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "a2d499b602ce4d",
-      "title": "고양시, 고유가 피해지원금 집행 우수 지자체 선정… 특별교부세 5,000만 원 확보",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "고양시, 고유가 피해지원금 집행 우수 지자체 선정… 특별교부세 5,000만 원 확보 - 중부시사신문",
-          "publisher": "중부시사신문",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBneTFoYmZZang0aFNKcm9ldWQyTVljS2tUdERhY21PUmNrdVVMSlVrTXNsNVB4djBucEdRRGdsMmE4QkxqU1ZyLXFqZzREMEhEUjhubk9NclVDMVEwdjdPdlM0Yw?oc=5",
-          "publishedAt": "2026-12-24T06:10:24+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "61f8962463ac9b",
-      "title": "[공식] 배우 부부 또 탄생하나…이태성♥류효영→김요한♥오연희, '결혼할 결심' 출연 확정",
-      "category": "연예",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "[공식] 배우 부부 또 탄생하나…이태성♥류효영→김요한♥오연희, '결혼할 결심' 출연 확정 - 텐아시아",
-          "publisher": "텐아시아",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IQXJLbEZ4NEJwcmk5QW5YcWNYd2NvdS1qTi10VFYyMjN2dVEybnlVR0p5MDVidU16Yk16NjBLNU1xNWRpNS1URVZmeFlJdkhSNmtvSHFJZmdkRXM?oc=5",
-          "publishedAt": "2026-12-23T21:24:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "4ad685ba52375d",
-      "title": "Best Tools to Clip Video Evidence Into Trial Exhibits in 2026",
+      "id": "70fd7d4dc63f15",
+      "title": "ElevenLabs launches AI app combining meeting notes and voice dictation",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Best Tools to Clip Video Evidence Into Trial Exhibits in 2026 - Rev",
-          "publisher": "Rev",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FZG5LSUk4Q2d4S09wOE5RSEUtSjBWUExoMVo3T01VOWNIYmVCWkdMaXRZdWVIa1Y4dlZvaXdsVzF1MElHa3JONTB4QkVyM2FrekpTSDFaRVpHMjhuVWRodFg5OFE5RDhjblZJS2cyRWJSZw?oc=5",
-          "publishedAt": "2026-12-23T15:58:17+00:00"
+          "title": "ElevenLabs launches AI app combining meeting notes and voice dictation - Tech Edition",
+          "publisher": "Tech Edition",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTNsRGwtME9yeVFyR0piOGMwY1JVWFpDTmotMGlORGxjSDNmZksxWnl2VmZnYVJEZUdPRVRlZ2tBMlhuUDZqb09OTEtsMFJfVkptdEp2ZzZNZ1R5ZUVoel9lOVRyRlFVZW5FTkgxMGpad3piQVRkd215VW9iaGpjTkNkUFc2MGpiTndqM3FCS1Z1UWtPb0Nsamx3?oc=5",
+          "publishedAt": "2026-12-23T13:57:00+00:00"
         }
       ],
       "scores": {
@@ -1593,106 +1690,16 @@
       ]
     },
     {
-      "id": "00c48323846eed",
-      "title": "소속사 이적 성리, 영화 개봉 언제?",
-      "category": "K-pop",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "소속사 이적 성리, 영화 개봉 언제? - bnt뉴스",
-          "publisher": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TR2M3SFUxSTFLR0VEc2xWaUNwUk1MZ1F6TXdsclAzQTg1Zjlwa1lndG1odEVjTUxhUmlZenF4Z2ViMmJzV3k4V3JpUnhuWTN6Qjg5S0VPdzcxNmZ2MXNVbXV5ZV8?oc=5",
-          "publishedAt": "2026-12-22T12:55:21+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "89e2f5882a479d",
-      "title": "기가요 인터넷가입 최대 128만원 혜택이란? 인터넷 TV·유심·추가 결합상품별 사은품 및 지급조건 안내",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "기가요 인터넷가입 최대 128만원 혜택이란? 인터넷 TV·유심·추가 결합상품별 사은품 및 지급조건 안내 - 얼리어답터뉴스",
-          "publisher": "얼리어답터뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tdnNMNWR1RHcxUjBaV2ZzazRmSmNnMXRGWnRiR0tEMFVrUXZ2VTh4U1NsbHJJam9jWHNlUTg4S2tfMWlCUVlOb1Jn?oc=5",
-          "publishedAt": "2026-12-22T12:09:17+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "7194bf81d84ad4",
-      "title": "윤계상 추자현 부부 확정",
-      "category": "연예",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "윤계상 추자현 부부 확정 - 톱스타뉴스",
-          "publisher": "톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mX201SmhFbkVpUW5GcVlfY1AyUndwSTl5Q01pd3Z3SThZbER6QjJZcHBlZmxMVE5aUUNYWWNBaE10a2FsZmh0eUhISkd2QUFoTWNPODVIUVZwOERvOFdZNmlxRWYtY0ZUNWRUWmpYc0FJUQ?oc=5",
-          "publishedAt": "2026-12-23T02:12:59+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 24,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 38,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "70fd7d4dc63f15",
-      "title": "ElevenLabs launches AI app combining meeting notes and voice dictation",
+      "id": "fb918fcc65c712",
+      "title": "6 Best AI Agents for Complex Customer Service Workflows",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "ElevenLabs launches AI app combining meeting notes and voice dictation - Tech Edition",
-          "publisher": "Tech Edition",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTNsRGwtME9yeVFyR0piOGMwY1JVWFpDTmotMGlORGxjSDNmZksxWnl2VmZnYVJEZUdPRVRlZ2tBMlhuUDZqb09OTEtsMFJfVkptdEp2ZzZNZ1R5ZUVoel9lOVRyRlFVZW5FTkgxMGpad3piQVRkd215VW9iaGpjTkNkUFc2MGpiTndqM3FCS1Z1UWtPb0Nsamx3?oc=5",
-          "publishedAt": "2026-12-23T13:57:00+00:00"
+          "title": "6 Best AI Agents for Complex Customer Service Workflows - NewsBreak: Local News & Alerts",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNODNXeEF1dlVGcHVjakw4cmRVSFAzOWd4MUxncFAwOVpSVnFfSVF1clI1VUMzS1hIVWI0eEpaYkszZ0NiYXRPN0NKSmZmY3hUZWVTY09vX2RvU0gwN3NuYU9iLTFlZ1RCQnZHV041UGNpMmVLSzc5eDlSMkNGUUUwQnlTclVTMy0xOEp4S0JkMm5vMU9HeF81NVIwcER3WFkzNkhzamlyNGJackNpMGRkZ2p0TnQ3ZDNvS2c?oc=5",
+          "publishedAt": "2026-12-23T10:32:35+00:00"
         }
       ],
       "scores": {
@@ -1744,46 +1751,16 @@
       ]
     },
     {
-      "id": "395c4b27890a2e",
-      "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문",
-      "category": "생활 정보",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "광주시, 영유아용 보행 재활 로봇 '밤비니 키즈' 도입:장애인인식개선신문 - 장애인인식개선신문",
-          "publisher": "장애인인식개선신문",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9INThGSEJQSFJiUG5iVTVvOTY5NHRCZHhEeDcwblRsRFpiXzRJbkZGWFd0YWRTSG1xSEFnODB6S3VzYnfSAV9BVV95cUxNcWlOWWdlQ2hjZ3NWWUNqSkhnNl9EUFFHM3JITUVHNG1ocXJvU2ZZS2VuWm1KU0FkUGI1eEd3VDFDaFRHOF9tTVAzMi1Bazlrcy1DeVpWUWxmUjlXT0M0dw?oc=5",
-          "publishedAt": "2026-12-21T03:49:00+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "fb918fcc65c712",
-      "title": "6 Best AI Agents for Complex Customer Service Workflows",
+      "id": "9a88dddff9c623",
+      "title": "OPPO ColorOS 17 December Update Brings New AI Features, Creative Photo Tools and Enhanced Security",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "6 Best AI Agents for Complex Customer Service Workflows - NewsBreak: Local News & Alerts",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNODNXeEF1dlVGcHVjakw4cmRVSFAzOWd4MUxncFAwOVpSVnFfSVF1clI1VUMzS1hIVWI0eEpaYkszZ0NiYXRPN0NKSmZmY3hUZWVTY09vX2RvU0gwN3NuYU9iLTFlZ1RCQnZHV041UGNpMmVLSzc5eDlSMkNGUUUwQnlTclVTMy0xOEp4S0JkMm5vMU9HeF81NVIwcER3WFkzNkhzamlyNGJackNpMGRkZ2p0TnQ3ZDNvS2c?oc=5",
-          "publishedAt": "2026-12-23T10:32:35+00:00"
+          "title": "OPPO ColorOS 17 December Update Brings New AI Features, Creative Photo Tools and Enhanced Security - nokiapoweruser.com",
+          "publisher": "nokiapoweruser.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWw4RU1oZFo2NUZKZzhzQ0lDc3pnSzhNZ0s3aWJwMFc5QVFhczU0aGVEa3Roc3hBWGYxZEt1WVBOal9fWnNhcWpWSDQzVFJRTDZWY001UE9GeTFjcE12TXk3MkN4MW5hSmpBVUhacjRsU2I0LThua2pCeVpuOUM5ZGRxUjQ0OE9J?oc=5",
+          "publishedAt": "2026-12-23T07:16:41+00:00"
         }
       ],
       "scores": {
@@ -1835,128 +1812,6 @@
       ]
     },
     {
-      "id": "9a88dddff9c623",
-      "title": "OPPO ColorOS 17 December Update Brings New AI Features, Creative Photo Tools and Enhanced Security",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "OPPO ColorOS 17 December Update Brings New AI Features, Creative Photo Tools and Enhanced Security - nokiapoweruser.com",
-          "publisher": "nokiapoweruser.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWw4RU1oZFo2NUZKZzhzQ0lDc3pnSzhNZ0s3aWJwMFc5QVFhczU0aGVEa3Roc3hBWGYxZEt1WVBOal9fWnNhcWpWSDQzVFJRTDZWY001UE9GeTFjcE12TXk3MkN4MW5hSmpBVUhacjRsU2I0LThua2pCeVpuOUM5ZGRxUjQ0OE9J?oc=5",
-          "publishedAt": "2026-12-23T07:16:41+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "09bcb90702d232",
-      "title": "[영상] 가위 든 학교보안관들…16년째 어르신 머리 깎아주는 사연은?",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "[영상] 가위 든 학교보안관들…16년째 어르신 머리 깎아주는 사연은? - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54aFk3anBtOVRjYTBNTGwwSklHc3U5eE5PdDdkTmdkbU1sQ2JoSV91R3FnekRJWG1idGRPMElMbDI0bV9fMXV6RHg4TnB4OVFFQWlUUzRLbHNNbkHSAWBBVV95cUxQTkdwM0JFWmNqMThvakFPb0dIRmwxaTlTYXRLZG04dDl3X3dfUnZqRFJNTTk4blVfcXFhdWdtMnozbmtsdFE4X1BWdGNtOVlrREFJRU43cmFoMkZrcUNBTFc?oc=5",
-          "publishedAt": "2026-12-23T22:00:04+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
-      "id": "c1fd5dab0a79b7",
-      "title": "CISA Adds 2 Exploited Flaws: ServiceNow AI and Apple iOS",
-      "category": "AI·생산성",
-      "region": "EN",
-      "headlines": [
-        {
-          "title": "CISA Adds 2 Exploited Flaws: ServiceNow AI and Apple iOS - shattered.io",
-          "publisher": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUg5MEwxNGlTVF96d2ZwNE9zSlRNNnljNGJ2VHBqb0VCUUxpVTJ4UVM3UzFDV2pTT1Z3S2JLM2lrNlItWWF1c3FsNVYtVkpjWmxadmtoT1ZSZkRvejJZWWd0Nk00QTFfZ3dXcnZxYXpzVUpEX0pDMFNOcHBieVVxZ1pwTXNJX1Uwb0cxQ3ZENU44TE1IWGhsdS0zcFhhSWozMW9Qag?oc=5",
-          "publishedAt": "2026-12-23T04:03:26+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 28,
-        "commercialFitHeuristic": 24,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족",
-        "도구·생산성 관련 키워드"
-      ]
-    },
-    {
-      "id": "5266f0572149d2",
-      "title": "미금 로타리클럽, 취약계층 어르신에 식료품 120세트 전달",
-      "category": "시니어·복지",
-      "region": "KO",
-      "headlines": [
-        {
-          "title": "미금 로타리클럽, 취약계층 어르신에 식료품 120세트 전달 - 대한경제",
-          "publisher": "대한경제",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oVDBFSnd1UlBkaWlaMU5DQkE2a2VkM1NnTnpab2pFZHFlbEJlcEw5RTdVeDdQS3EyTUh2UUc2VlNxXzYtc1hTaHllMG5jTUhGTVVYMDBaUW1IZVFRZjlmV1FkVkdYN29fbmoteklnMDRxNms?oc=5",
-          "publishedAt": "2026-12-23T08:00:22+00:00"
-        }
-      ],
-      "scores": {
-        "editorialPriority": 22,
-        "commercialFitHeuristic": 8,
-        "shortformFitHeuristic": 30,
-        "coverageHeuristic": 30,
-        "independentPublisherCount": 1,
-        "riskFlag": false,
-        "promotionFlag": false,
-        "measuredTraffic": null,
-        "estimatedRevenue": null,
-        "evidenceLevel": "headlines_only"
-      },
-      "status": "needs_sources",
-      "reasons": [
-        "서로 다른 매체 2곳 미만: 검증 근거 부족"
-      ]
-    },
-    {
       "id": "1a2cf33150ea0f",
       "title": "Here is the best photo editing software to use in 2027",
       "category": "AI·생산성",
@@ -1988,16 +1843,16 @@
       ]
     },
     {
-      "id": "1ee37ab11e991b",
-      "title": "산림복지진흥원·대전교통공사＇교통약자 산림복지 확대’ 협약",
+      "id": "29b187b9ac039d",
+      "title": "휠체어 어르신 위해 차 세웠다…\"산타 할아버지, 보고 계시죠?\"",
       "category": "시니어·복지",
       "region": "KO",
       "headlines": [
         {
-          "title": "산림복지진흥원·대전교통공사＇교통약자 산림복지 확대’ 협약 - 연합뉴스TV",
-          "publisher": "연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16U3RQeDY1WW9Xc2xfZHdHNFc4RUp5ZnQwUVVMck5FQ3J3eUJhRUpzVng2cFFKbmZkejVDQlBGbnV0ZUJfaFRmTW1tbFdteGVldFREaW9Fd0hETi1xRnBUNVZlX1VRN3M?oc=5",
-          "publishedAt": "2026-12-23T07:46:00+00:00"
+          "title": "휠체어 어르신 위해 차 세웠다…\"산타 할아버지, 보고 계시죠?\" - JTBC",
+          "publisher": "JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84bUJ0QXBJZHY3eDlzMGVxMW1acE95X1J0LUd2cFZmb2NtUTl5cnRnZ3ROMVp4cnBqSlJiVjVuVy1iSThkMXlqNGRZUnEtY2NLWHNxaQ?oc=5",
+          "publishedAt": "2026-12-23T07:01:00+00:00"
         }
       ],
       "scores": {
@@ -2381,16 +2236,16 @@
       ]
     },
     {
-      "id": "8881c3f53954f1",
-      "title": "Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy",
+      "id": "9d4ff98b66f31a",
+      "title": "AI in business: Adoption, ROI, and challenges for 2026",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy - Gulf Business",
-          "publisher": "Gulf Business",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTF1TFpFbUZoa3ktTDdnX09iOE52SFhPeEd1clNmUGpiUTgxWU1pZlQtTUpHTndnNEtwa1RyMlJfSlJKNldQZXRpWWRRV1RxVkI3WHdMbHFqSk90dE5rRmNVN25aQnIybjRoVWIxQ1B0WmVVUktJYW5yOHZJcVY3NGJKZkZjTWlXV1oyNFFPdGFwaVctYXA5Y1NOVi1RenFNUGxTU1ZCdEJ1Mm9YRXZZYTByUEpCVjQ?oc=5",
-          "publishedAt": "2026-12-24T07:11:53+00:00"
+          "title": "AI in business: Adoption, ROI, and challenges for 2026 - Hostinger",
+          "publisher": "Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvaC00ekxmWTd0c1ZSU1JuV2p5OElHUlNkWV9KalhsN0p4SHo2dTVBYm5GWFN2cU9VZUxJMnJUalBXenR1aWpmUmFLQ1lFd1Y4N3AyZUZsTlRqb3ZDdFlvbGltTW4?oc=5",
+          "publishedAt": "2026-12-24T08:00:00+00:00"
         }
       ],
       "scores": {
@@ -2441,16 +2296,16 @@
       ]
     },
     {
-      "id": "eef89664d07f71",
-      "title": "vivo V80 FE Goes on Sale with Exciting Launch Offers, Featuring ZEISS Cinematic Portraits",
+      "id": "8881c3f53954f1",
+      "title": "Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "vivo V80 FE Goes on Sale with Exciting Launch Offers, Featuring ZEISS Cinematic Portraits - vivo Newsroom India",
-          "publisher": "vivo Newsroom India",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcjRqSFlubk43dFd2aGh4OWJQWUJOdmEyUG1ZQ1lkeTZIWnlMejRJaXF1RGdCSXZBNGtTUFJiaEpKMElpRXVPWEhzUG96OTUyeHJBNS13d216N3haY2Rxb2pabXZkQXRMQndQWUFnbWZYX3ZxQ3BNdFpXTGdObnBHUkE0ZmRkRjljeWJMbzd5bjI0SHVGZkh1eEZmTFVDVHZBUFBhVnBZVFBBSG9UdXBtLTgzb3QyVnUzTS1ieENWWEs2WmRaNGNYemxVamROWnRZX2ZLVVFxUDlMejJhUUtPaTEzM2h0MlVPMVZJTVNB?oc=5",
-          "publishedAt": "2026-12-24T06:33:17+00:00"
+          "title": "Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy - Gulf Business",
+          "publisher": "Gulf Business",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTF1TFpFbUZoa3ktTDdnX09iOE52SFhPeEd1clNmUGpiUTgxWU1pZlQtTUpHTndnNEtwa1RyMlJfSlJKNldQZXRpWWRRV1RxVkI3WHdMbHFqSk90dE5rRmNVN25aQnIybjRoVWIxQ1B0WmVVUktJYW5yOHZJcVY3NGJKZkZjTWlXV1oyNFFPdGFwaVctYXA5Y1NOVi1RenFNUGxTU1ZCdEJ1Mm9YRXZZYTByUEpCVjQ?oc=5",
+          "publishedAt": "2026-12-24T07:11:53+00:00"
         }
       ],
       "scores": {
@@ -2501,16 +2356,16 @@
       ]
     },
     {
-      "id": "b08dc51b7ebb35",
-      "title": "Schools Quit Google? Barrow Moved 12,000 Accounts",
+      "id": "eef89664d07f71",
+      "title": "vivo V80 FE Goes on Sale with Exciting Launch Offers, Featuring ZEISS Cinematic Portraits",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Schools Quit Google? Barrow Moved 12,000 Accounts - shattered.io",
-          "publisher": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzNtZVVDcHZXWnRIM21xUEd1YjFwR3NDUk1JNzNBRzdYb2pHd1JiV1gtaVFzSWJrX2lZZFlDZGtSazZHWVhYWnU2SVNzSFBmTDdBVmx3RUMwWGF4eFFyRV9ZWUFMZ2IzekdOeWU1MTQ4dkt4RV9NYWVBSDVRUkR2NWV2Y1E1Y090d0gzSFUyRTlwcllQbXc?oc=5",
-          "publishedAt": "2026-12-24T06:18:30+00:00"
+          "title": "vivo V80 FE Goes on Sale with Exciting Launch Offers, Featuring ZEISS Cinematic Portraits - vivo Newsroom India",
+          "publisher": "vivo Newsroom India",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcjRqSFlubk43dFd2aGh4OWJQWUJOdmEyUG1ZQ1lkeTZIWnlMejRJaXF1RGdCSXZBNGtTUFJiaEpKMElpRXVPWEhzUG96OTUyeHJBNS13d216N3haY2Rxb2pabXZkQXRMQndQWUFnbWZYX3ZxQ3BNdFpXTGdObnBHUkE0ZmRkRjljeWJMbzd5bjI0SHVGZkh1eEZmTFVDVHZBUFBhVnBZVFBBSG9UdXBtLTgzb3QyVnUzTS1ieENWWEs2WmRaNGNYemxVamROWnRZX2ZLVVFxUDlMejJhUUtPaTEzM2h0MlVPMVZJTVNB?oc=5",
+          "publishedAt": "2026-12-24T06:33:17+00:00"
         }
       ],
       "scores": {
@@ -2561,16 +2416,16 @@
       ]
     },
     {
-      "id": "c9abdd5405d83b",
-      "title": "AWS Quick takes on Office—and gives the AI its own cursor",
+      "id": "b08dc51b7ebb35",
+      "title": "Schools Quit Google? Barrow Moved 12,000 Accounts",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "AWS Quick takes on Office—and gives the AI its own cursor - Digg",
-          "publisher": "Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9mNFdwSzhhMFBMUURxZjg4cXJRR2ZCUmRta1VWbTlhYnZYMlM2bmdTNTk3ZFhibWxhSGRPeERVQ3VKN0dX?oc=5",
-          "publishedAt": "2026-12-23T20:50:55+00:00"
+          "title": "Schools Quit Google? Barrow Moved 12,000 Accounts - shattered.io",
+          "publisher": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzNtZVVDcHZXWnRIM21xUEd1YjFwR3NDUk1JNzNBRzdYb2pHd1JiV1gtaVFzSWJrX2lZZFlDZGtSazZHWVhYWnU2SVNzSFBmTDdBVmx3RUMwWGF4eFFyRV9ZWUFMZ2IzekdOeWU1MTQ4dkt4RV9NYWVBSDVRUkR2NWV2Y1E1Y090d0gzSFUyRTlwcllQbXc?oc=5",
+          "publishedAt": "2026-12-24T06:18:30+00:00"
         }
       ],
       "scores": {
@@ -2621,16 +2476,16 @@
       ]
     },
     {
-      "id": "2d22051772d8a6",
-      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+      "id": "c9abdd5405d83b",
+      "title": "AWS Quick takes on Office—and gives the AI its own cursor",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research - SiliconANGLE",
-          "publisher": "SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVBaSGY1aDRyNmJ0WURad3pQd1ZtdXJKNzJEWWJDUFZuZVlMSVhzVEdmQVFYRE1rTGYtLW1fNjk3cTFiZjJ1TURxY2w1MDdQOXU1T3hNMThvVklvQmxTZXJXNTVacXFOVzREOFliakFDZVpkYTBzcHVjN0lUNWt2WUh4MFd4QzlBOUtZaS1jY2k5MVNBMlJ5eFRTWGg4Z1ZmZlNHSmppaWstbk5CYjdrVWtpSEI3c0l5Vmoxd09MM003dw?oc=5",
-          "publishedAt": "2026-12-23T16:00:00+00:00"
+          "title": "AWS Quick takes on Office—and gives the AI its own cursor - Digg",
+          "publisher": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9mNFdwSzhhMFBMUURxZjg4cXJRR2ZCUmRta1VWbTlhYnZYMlM2bmdTNTk3ZFhibWxhSGRPeERVQ3VKN0dX?oc=5",
+          "publishedAt": "2026-12-23T20:50:55+00:00"
         }
       ],
       "scores": {
@@ -2681,16 +2536,16 @@
       ]
     },
     {
-      "id": "482a99c32186f0",
-      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "id": "2d22051772d8a6",
+      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography - Nature",
-          "publisher": "Nature",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLXcxVGg5Q1ZBeTVWOEhLblZlZ25BVlA1Z05oZi1fVUJJSU5RbU5PdW1YeVd0eGJfWS1EcS1COE9naC1kUWVXM0wyN2xOdGdkVmxOMkEwNmNUcm02Wmg4?oc=5",
-          "publishedAt": "2026-12-23T09:39:35+00:00"
+          "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research - SiliconANGLE",
+          "publisher": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVBaSGY1aDRyNmJ0WURad3pQd1ZtdXJKNzJEWWJDUFZuZVlMSVhzVEdmQVFYRE1rTGYtLW1fNjk3cTFiZjJ1TURxY2w1MDdQOXU1T3hNMThvVklvQmxTZXJXNTVacXFOVzREOFliakFDZVpkYTBzcHVjN0lUNWt2WUh4MFd4QzlBOUtZaS1jY2k5MVNBMlJ5eFRTWGg4Z1ZmZlNHSmppaWstbk5CYjdrVWtpSEI3c0l5Vmoxd09MM003dw?oc=5",
+          "publishedAt": "2026-12-23T16:00:00+00:00"
         }
       ],
       "scores": {
@@ -2741,16 +2596,16 @@
       ]
     },
     {
-      "id": "67cd6da7c07d65",
-      "title": "10 questions devs must answer to deliver AI agent ROI in 2027: Part 1",
+      "id": "482a99c32186f0",
+      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 - TechTarget",
-          "publisher": "TechTarget",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcjVSUFJxV3NKTTQ4TlZsSlJrcWxJUDZWNXV2eWtYWWduV1U2b3RTSHR6c3l3azV4VUtNcTNmTmtFMGdIZGxnbGo3ZEtmR1ZoS3prc0dJQzZQSGVraFhKb2lTZFdIQi03eElUVEFvVUhfTnVQV3dJSUxXZHg0anUySERIbWg5Z01ZbzlPNzdCR2NzeDZUdGlYczAyb3pzSno0ZGxrMFJQcEUwMi1f?oc=5",
-          "publishedAt": "2026-12-22T23:42:58+00:00"
+          "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography - Nature",
+          "publisher": "Nature",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLXcxVGg5Q1ZBeTVWOEhLblZlZ25BVlA1Z05oZi1fVUJJSU5RbU5PdW1YeVd0eGJfWS1EcS1COE9naC1kUWVXM0wyN2xOdGdkVmxOMkEwNmNUcm02Wmg4?oc=5",
+          "publishedAt": "2026-12-23T09:39:35+00:00"
         }
       ],
       "scores": {
@@ -2801,16 +2656,76 @@
       ]
     },
     {
-      "id": "53774e0e4b0e0f",
-      "title": "In an AI-centric work world, what’s next for Microsoft Office?",
+      "id": "b14478e02b4ec1",
+      "title": "AI statistics for 2026: Adoption, usage, jobs, and spending",
       "category": "AI·생산성",
       "region": "EN",
       "headlines": [
         {
-          "title": "In an AI-centric work world, what’s next for Microsoft Office? - GeekWire",
-          "publisher": "GeekWire",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1ZjQXdBX3RHLTh0a0JyajhZWlZMb3JNZms1RVk4a0lEdmVUX0YxVFdIR2I3dGZ4cU9Wc3Z2SFB0VGpNSDVKcDkzLWZwN3BBS2JyQXdqMWgtUWtxSFh2OHdGb29kcmRBT094Um5GQllEb01WNzd5YXViSGJyUk1iYml2d1AyV2JvN2p1SzJyRVlXZWtq?oc=5",
-          "publishedAt": "2026-12-22T16:10:03+00:00"
+          "title": "AI statistics for 2026: Adoption, usage, jobs, and spending - Hostinger",
+          "publisher": "Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vUHBNS0tzVExlcjVtQ2VBaFNoenlNUjBwcnJhNHNjSXVSWDRHVm94UzJva0hNS01UeGZSbU44OV9kNHJpdlpUdmw5dHBEQ0xCRXlPUEt3OWhVaHhpcjBEcU84aw?oc=5",
+          "publishedAt": "2026-12-23T08:00:00+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 24,
+        "commercialFitHeuristic": 12,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "26ec1451b4f610",
+      "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마",
+      "category": "시니어·복지",
+      "region": "KO",
+      "headlines": [
+        {
+          "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마 - 연합뉴스",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52bzYzV1JkWHh5MDVvM0ItalZNcVdlWG9uZ0hESzlkcElMT25PRzV0NW9yMEhlb1FIa1V3U2dKdFFFQllhX0FZcTJfOF9UTUUtcm9DVHNJdmNWQVk?oc=5",
+          "publishedAt": "2026-12-19T20:43:11+00:00"
+        }
+      ],
+      "scores": {
+        "editorialPriority": 22,
+        "commercialFitHeuristic": 8,
+        "shortformFitHeuristic": 30,
+        "coverageHeuristic": 30,
+        "independentPublisherCount": 1,
+        "riskFlag": false,
+        "promotionFlag": false,
+        "measuredTraffic": null,
+        "estimatedRevenue": null,
+        "evidenceLevel": "headlines_only"
+      },
+      "status": "needs_sources",
+      "reasons": [
+        "서로 다른 매체 2곳 미만: 검증 근거 부족"
+      ]
+    },
+    {
+      "id": "67cd6da7c07d65",
+      "title": "10 questions devs must answer to deliver AI agent ROI in 2027: Part 1",
+      "category": "AI·생산성",
+      "region": "EN",
+      "headlines": [
+        {
+          "title": "10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 - TechTarget",
+          "publisher": "TechTarget",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcjVSUFJxV3NKTTQ4TlZsSlJrcWxJUDZWNXV2eWtYWWduV1U2b3RTSHR6c3l3azV4VUtNcTNmTmtFMGdIZGxnbGo3ZEtmR1ZoS3prc0dJQzZQSGVraFhKb2lTZFdIQi03eElUVEFvVUhfTnVQV3dJSUxXZHg0anUySERIbWg5Z01ZbzlPNzdCR2NzeDZUdGlYczAyb3pzSno0ZGxrMFJQcEUwMi1f?oc=5",
+          "publishedAt": "2026-12-22T23:42:58+00:00"
         }
       ],
       "scores": {
