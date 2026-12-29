@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:29:00.879718+00:00",
+  "fetchedAt": "2026-12-29T18:28:24.285189+00:00",
   "source": "Google News RSS search",
   "sourceType": "headline_discovery_only",
   "collectionVersion": 3,
@@ -9,18 +9,42 @@
     "K-pop/KO": 5,
     "IT·AI/KO": 1,
     "시니어·복지/KO": 28,
-    "생활 정보/KO": 13,
+    "생활 정보/KO": 10,
     "K-pop/EN": 9,
-    "K-드라마/EN": 3,
-    "AI·생산성/EN": 27
+    "K-드라마/EN": 2,
+    "AI·생산성/EN": 25
   },
   "retainedFromPrevious": 0,
   "items": [
     {
-      "title": "CrowdMob Relaunches as Independent SaaS Reviews, AI News Site To Help Users Make Informed Decisions - PNN Digital",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMG51a0xPMmUyVkZYWGxibUlYTFN4WTUyTVBUR0t1aDZoaGtWekZyTC1IYmp6VmtWSzRwcTI0YkdBQUdNUDN0YnczaWFjaV90cWVUWXNtSHk1Q3BIQjdma0trc1ZtUHFHS1lsMHFOME9CMTllcWdRSW5Fa1BLeGxDRlR4QkpvYXpSdjZpMFlmWmZNdWk1RVgzWjQ3QVVkalFIeFc0QWJxM3Z0dTk3Q2sxbXR1QlZyanYzdkd4V1JsUFB3NUFib2x4cWlIY3F4UQ?oc=5",
-      "publisher": "PNN Digital",
-      "publishedAt": "2026-12-29T11:51:37+00:00",
+      "title": "[2026 방송 결산] '김부장'부터 '재혼황후'까지 흥행 공식 바뀐 안방극장 - 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iU0U4Q2c4aXA4ZmVSRjdyZUlkYUR4SnFZalZfUlZpZG1za3JQWTc2SlIwT0RnZnkyMXdubWE0VDhNZ1pBekpjMVJWSmYtdzBOZE1aUU4yeE9kZw?oc=5",
+      "publisher": "아주경제",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "category": "연예",
+      "region": "KO"
+    },
+    {
+      "title": "AI Teams With Direct Chat Lead Letta’s Inference Test - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUUzaFpJNkYtVHZ1Mm9BOGRmazduVlZuQ0E4ZTZkekxfenM4eUc5ZkRoUVNrS21aSGlUWV9qbXNpNXFWZWd6YzRuN3N2VUc4cjVMbmRlQ0ZILTFwMlVyZkk4ODFLS1R6eGxMaXVneGx3bTJwNzdCWkU3U25yc3BkYjdmZFZzemdsNFdNU0NvOFM?oc=5",
+      "publisher": "The Defiant",
+      "publishedAt": "2026-12-29T14:16:41+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "Salesforce (CRM) Closes $3.6 Billion Fin Deal As Software Pricing Gets Rewritten - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3ZHTXlxWHBpZnBuQ3A5SE5Db0FWTU5zNmNWaDlQWFJER01zZ1Q3dkU3WTJHUkpiMkhOUjJPdkt6LVB5Wkc1SHFPWnhCUTJvT29SbWhjNExYeGppWXdyNm1oV2t2bXdaaERKVEZaVmE4MkFVSDVicm0zV3AyTThJdzUteHJoQ28yODVmV0pxLUEzNlE?oc=5",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-29T14:06:28+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "CrowdMob Relaunches as an Independent SaaS Reviews and AI News Platform - Ahmedabad Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzN1T3ozLW5iVENXa3dfUUNKMFFiUDdJRHppVFAzc1FyZHFJSGhBY3c4YjA4emd0WHJGSEF4cUp5YXdXXzlPWG5hWW9oQkhCT3FkdzNxcDBPUWt1anVYYlNsYnAya21WRlVqQTVEZzVvcUQ0OExzc3hLNkU0MU9DcWJBRFlvRE9UR3JnYnNHRE5IY01sZWdvcWdBUW9ZNDVJQlZoLUxjM1RnTEhJcFBORnpSNU1uR0gx?oc=5",
+      "publisher": "Ahmedabad Mirror",
+      "publishedAt": "2026-12-29T12:32:56+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -31,14 +55,6 @@
       "publishedAt": "2026-12-29T10:33:00+00:00",
       "category": "생활 정보",
       "region": "KO"
-    },
-    {
-      "title": "LG ELECTRONICS TO UNVEIL LG GRAM PRO LINEUP LED BY WORLD'S LIGHTEST 17-INCH AEROMINUM LAPTOP AT CES 2027 - ACROFAN USA",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52UFpnNVowS21HVHNURE5adUZkLXFDMjJ3dkNkQ1lsZ0ZiQi1jR1pZYUFkNGgyT00zZ1psTWR5UDhZa3RnWVJMQzA4QWRlajYxUVc4X2ktTmhYYjRW?oc=5",
-      "publisher": "ACROFAN USA",
-      "publishedAt": "2026-12-29T09:52:04+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
     },
     {
       "title": "2027년 부모님을 위해 자녀가 챙겨야 할 노인복지 지원제도 10선 - 강릉뉴스",
@@ -97,12 +113,20 @@
       "region": "KO"
     },
     {
-      "title": "Vivo Pad 6 Launch Confirmed: What to Expect from Vivo's Two New Android Tablets - Analytics Insight",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGluYk02QjdUT1BDXzRTdGtEdmZOSFRVX3BaVEJhSkRqbF9RR1NPMHZwM3BaZlRocHBMVExCdElZUXRwT2R0RkROVjRUTEVYbmRmQkhvVVQ0UWhOd0UzMlNaVnd3TkZFQzVrcHlQRU5HZDhCX0FrV04yc0lEYUVWcU1sRDhoN3lsU0ljcVk2cFBnbmZkQVFIYk5XLTBBN0g2eHdtT3FXOEhaM1M2U1U5Qm9IcHZLd9IBwwFBVV95cUxQSzk1SzhndE5UU2RpbDFnZEllanhnVTZHYzVaS0NFQXBXYjBsbm1jSExQTjdmdkF2dzdHSXdoLWJLWUJpWll5ajFVYnpUdGFLN3UyVHJ4akRjRjkyV0Z6VkxVYkJCQUlwaTlWWVVHNEtnTm1sQ0t5LTgtekhXUTJVaDVqalkxalE0aWg3YmxPUjR1RGJlZTJLYkh6TWRfa0FwNG9uamRmSUdFbzB5bkQ3SWhERDkwaTVqNU4tMFZoRnFqV1U?oc=5",
-      "publisher": "Analytics Insight",
-      "publishedAt": "2026-12-29T07:27:33+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
+      "title": "동대문구, 새해 어르신복지 무엇이 달라지나 - 동대문 이슈",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1id0drSS0tcnNpeF9PeGxmaHpMODgtaUFmalJTQUtkcTNFSldVUkdNcG5YdERQZVdDRHB0SjlFU1JUdlE2eTJzNGM0TmJDblFId0ZWc3FNNE00MnpldGV6NnhR?oc=5",
+      "publisher": "동대문 이슈",
+      "publishedAt": "2026-12-29T07:51:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "김해시, 전문 관리·현장 돌봄 결합 ‘어르신 통합 건강돌봄’ 첫 시행 - 경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PZV9VaTQ3eWt3NDRmeTZkaktuY0tEY2R4dWszNlZZYWFNWmdtSWU4WmJpTEwxUmc4bmx6UmVQaU43WE9iaWVjRHB4NWlBbHgtaXNvcnJWVWV2SGhNRE5mdnMxNHp6N2pkanc?oc=5",
+      "publisher": "경남도민일보",
+      "publishedAt": "2026-12-29T07:32:18+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
     },
     {
       "title": "한국사회복지협의회, 2026년도 정기 이사회 및 총회 개최 - 복지타임즈",
@@ -121,20 +145,12 @@
       "region": "KO"
     },
     {
-      "title": "보훈공단, 국가유공자 ‘존엄한 노후’ 위한 복지 협력 강화 - 서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10OFlfd25nWGY2bloyUWxra0l1MHduV1RrcGh3eW1EU1gzNlNLUDI5dnRCa3I3anNTLVhwQUVzN1Y0azBvNlUyN2JtQWs4cWVVTUhhS1EtXzRTVzlnWFBGOFJnQzg?oc=5",
-      "publisher": "서울경제TV",
-      "publishedAt": "2026-12-29T05:53:35+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "안동시, 경북 사회보장분야 평가 ‘최우수’ 선정 - 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05a2dRdHZVSWdFWXhHejJwbFdsYzNlTFNWd3J1MTlYYkNyVVk0ZFNjek15b3VOb2t3TlAxUEJ0NEkyQlpMMi1MQ1Z5N0xVbWZkbHVUQmI5Z2FGbjd5XzBSdGUzT013QQ?oc=5",
-      "publisher": "데일리대구경북뉴스",
-      "publishedAt": "2026-12-29T05:40:30+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
+      "title": "LG Electronics to Unveil LG gram Pro Lineup Led by World’s Lightest 17-Inch Aerominum Laptop at CES 2027 - LG",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcUNjYkpiV2JvSjR0VDZscEZZMklfRWFtNENYM1NWMFVGLVRPNWw3ajhzeGpmVnRVZ1FOMld2Z3dKVHJxOUJ2RVgtSlpOOV8xYXJQMFAxNHdUNVZqdFdfZ1JpVS1rTmRlU2syWU1BWm51QjhoVGo1ZEFNZVlJMkVJT1VIZDlfTFhUbW42SEoyTnpiS2YtX19rSFZkWEMwQnNwWlNYRzFMVjZDYWplWTlpLWVpaXJnenV0aHpjaWpITUFMaDhGWUNiaVJnVE1ZaVktV2ttVERBMFNOZkVwWWY5VkFGTmRFdw?oc=5",
+      "publisher": "LG",
+      "publishedAt": "2026-12-29T06:09:04+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
     },
     {
       "title": "고령자·사망자·주택소유자 데이터 한 곳에…통계등록부 구축 - 연합뉴스",
@@ -153,6 +169,14 @@
       "region": "KO"
     },
     {
+      "title": "복지로 온라인 신청 30일 오후 7시부터 중단…내달 4일 재개 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uSHA3NmZ5Ymhab1VKc0tZeW1QZWFUYkFkTHE2VG10RTBPTVVYQjFOUWlwaEhuVVpQNlpRQnpHeDhKd3BGUVJXUFhxcDhydw?oc=5",
+      "publisher": "전자신문",
+      "publishedAt": "2026-12-29T04:41:36+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "일하는 기쁨으로 채우는 어르신들의 건강한 노후 - 헤드라인제주",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NSjF5VmF3ejdSLWQ5U1U2MWtTdTNYTG1FU1U3VUJZRVlGOW10N3NtVFFhZURWaC1fSkVHWUYxZHgzemFHcVpVUDk4VjVWRFdhNUxDcDU2ci1UYl9VZGhhN3IzUWpOT3VVMDZYcjB2TWZ2U0E?oc=5",
       "publisher": "헤드라인제주",
@@ -165,6 +189,14 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSRHQ2SVdMTTJLU3ZSQzZ3OWwyWkdOYlZ1RFhmb2VGbkFldXFUcFFnckgxdHA0Y3pIMzRzU0FnckZKUjBTWm81TDFiV2E3NnlfNVpXbU1uSmlWckXSAWBBVV95cUxOUE51UFpNT2NqVkFhanZNRHZuOG5VQkJTR1h3QWxQNzExaFppajg4djF3Wl9YTHpRZmFKbUc2WFoxSnU3RXh5a3JuRFUxd0NkN0FjTFNXOXUwbDBPeTNiMi0?oc=5",
       "publisher": "연합뉴스",
       "publishedAt": "2026-12-29T03:00:08+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "복지급여 신청 서두르세요…30일 저녁부터 온라인 신청 중단 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQzFBWGpQeF9ZdjFGT1BWQjlCUU4wRlllMmtyQWNXeDZDR1REVnBHQVAzbWhGNjRVV0ZnTW5VM3pNNW1xSnJYNUk0TUFZN1VJTVNWamVEVEVpaE5KZkg5MVJrYXJnUVE5aUljYy1Sd3ZNRkdNb1JkWmh1Q081T1RDRA?oc=5",
+      "publisher": "이데일리",
+      "publishedAt": "2026-12-29T03:00:07+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -225,10 +257,10 @@
       "region": "EN"
     },
     {
-      "title": "MacPaw AI Coding Reaches 98%, Founder Says - remio",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ENXl2ZDV0eXUwX0I2U1lWcE9YQk1yb0tkUnYtS011ZmQtVWF5dnY4cnVLVnIxa2FFcDEtWXBuV05ldUx3ZlZod2tyMFFYYVdFQm9EbWI0SnpKWmxIUFpxUkhzbVctY2NaSUdxUmFUQUl6ZnE4U0ZsTnln?oc=5",
-      "publisher": "remio",
-      "publishedAt": "2026-12-28T16:34:11+00:00",
+      "title": "CloudOffix Launches AI-Native Fleet Management to Optimize Fleet Operations, Reduce Costs and Improve Profitability - Tallahassee Democrat",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMFpSMWVQYlVvY0JMSjY2aGZfSV9iSS1KMmtjY0NwM3R6aVBRWGhLMDF2aWNtRGlEQVRyT0hXT1pQUGxFYkplNFVLSzJ3X2k3czVhdHRjUXozNGZFYWFUX0R3aHZKbEl4NUQ5NWd3UlFFbHBrN0NTVl9fRTBQUmZXTFVKZ3hBeWJTUXRidDdkYjNtSm1uN01EOTBONDY1ZmptYmN6UzFRa1hLNlRRbXVHS2RkQ2NPc1JQTHRLRlJ3VjU4T19uZFhEZkIycHJhcTluYXdUVS1VVTV6OW1tS0FjdGlBSGJudEdqZG1DNWRxbXRQQUVUNFVQOXRnTW5VV28?oc=5",
+      "publisher": "Tallahassee Democrat",
+      "publishedAt": "2026-12-28T16:59:02+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -281,22 +313,6 @@
       "region": "EN"
     },
     {
-      "title": "Meizu teases pocket-sized AI device - YugaTech",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNHBPaDhPV2N1SWlMdWo2ZEhlU21SbmVaRXZnVXh4bjVsYmRIUjl5MDVkdWRtM2UyRExLRXNZU05tbmZ0N29OeHJKOG5WZmZjd0ZtSXpKZ01UN0VncTBMTnkyMnFjNzNUREhsd1FKQmMwaUE2?oc=5",
-      "publisher": "YugaTech",
-      "publishedAt": "2026-12-28T13:49:22+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "Fortytwo’s First AI Model, Laser Blue, Outperforms Frontier Models in ML Research - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEVRMGV6czFSR2J0VV9fc2NrUWkxZEEweHUxeFR3cF9pX01GUFRLb2pmTGFlWC1jWkhLRndVeVNTdjZkS0FLS3hldnIweGVUZTltZEhlTmM1ZzkxdGRQQ3ZrZU00WVhXWXU5Z0FVTTludlpBSU5sVzBxU280SkdWcy1LdmFmVDNOWVNkQ2hHbUVXMk5heURXUnE1aUR0UzMxcHR4VUZPR1MtNnEwX19fSTlqVFJOY1J5SldPbksza2ZKLTlaOWx6aHR3?oc=5",
-      "publisher": "USA Today",
-      "publishedAt": "2026-12-28T13:49:02+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "드라마 해리포터 공개 일정…OTT 시리즈 순서 - bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJWVppQWE0VnFGU1hKbGZfeXFGcnE5ODlqcHZzS3kyR09oN0J2alZzM3dabXhxbFVlc3R2QlRabnBhbTFid2pyUWJGZUpENklIc2E3QUw3c19kX09sdHNBYmkxdDA?oc=5",
       "publisher": "bnt뉴스",
@@ -313,28 +329,20 @@
       "region": "KO"
     },
     {
-      "title": "상하이 국제 서비스 포털 사이트, '린강 인재 서비스 허브 방문' 오프라인 행사 개최 - 上海市人民政府",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZE9OUjZuYTVueFNsVjZDRXNRcnJxTG1XbWhBY3I5TVVFS0NWdW9PM08zaXNmdHIxMk5lZE4wMEk3RWYxSF9kUmcxZ1hlOGExR0xXRlM4N0h0aTRtZGVoRkNFR1kydHhxWWMwWkI5UFRKNDhDVHRSSEFGb0pYbVVJZ056UUNhcjF2VHdBODFKU0dvX1MxeUN3QUw2MA?oc=5",
-      "publisher": "上海市人民政府",
-      "publishedAt": "2026-12-28T09:40:33+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "산하기관 > 강남시니어플라자 > 소통마당 > 복지관 소식 - 강남구청",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVi15eGVic3lnTlAtX2pISWNKbkFoTGlsXzR3Rnh6aWNoQTllYlV2SmdxRFctUFJtc2FBZ2hLb3dqM09CTHJBYlFZZ2ptMEZQT2N3Zl81Smp2cmxXZ1pPeGVJazJOY0p6ZEZLUDJTRTd3djUzeUtUTm8xb1BxQms2a3dCblRyZw?oc=5",
-      "publisher": "강남구청",
-      "publishedAt": "2026-12-28T08:48:45+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "제주, 아동수당 지원 연령 상향...어린이집 무상보육 대상 확대 - 헤드라인제주",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zWWctN2NsY19vOEdQcWg2ZDFjdWFkZDkyTHBfVGpJSGtONDNWVUFhRUZGSUstbUM1N1YtbEcxbDZrLWhHOUN6RFJiR3pSejBqN2NIUG1BczlRSG9EN0ZKelJTd3VCZWMzeTdGZzhNMGJvS2s?oc=5",
       "publisher": "헤드라인제주",
       "publishedAt": "2026-12-28T08:25:44+00:00",
       "category": "시니어·복지",
       "region": "KO"
+    },
+    {
+      "title": "Google Introduces Ask Play: AI-Powered App Discovery With Context-Aware Search & Smart Highlights - nokiapoweruser.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmFQamV3NGJLeU5yZGF1NG5uSVNDVVNFaXlMV2JKNS1sUnV3TzJHVUpMVUlkN1RwNWpyTjFTckt4bGlMR0wxeUFkZlo0eVVWT1J1em5relg4dV9SQW9OcnZYc0xSakhielMxcUNnUTU4U2pabnBzeVhfSzlhTmVqOHVzX0wtcnJyXzNZ?oc=5",
+      "publisher": "nokiapoweruser.com",
+      "publishedAt": "2026-12-28T08:16:08+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
     },
     {
       "title": "BTS comeback concert to stream live on Netflix worldwide - Manila Standard",
@@ -361,10 +369,10 @@
       "region": "KO"
     },
     {
-      "title": "오산시, 2026년 복지행정 13개 분야 수상 - 경기일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83akl1NVhuY0psMDJsbFpsRjJ1TVNVaV83dFgwaUpfN0oweWpYOWRCaDB6b1cteXdvdkVrNF9aMGo0T2dPRlpDQUtzbm5ROFUxY0RGM0IxLTFWTEk?oc=5",
-      "publisher": "경기일보",
-      "publishedAt": "2026-12-28T07:30:08+00:00",
+      "title": "청도군 각북면 지역사회보장협의체, 떡국 전달 - 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LMVJJWmhzZl9JQWl0RnFZNUlLNzJoNDVrNmhBMVA2S0IxV1U2NWFnR1pXTVozU1ZVRWZwX3BFU1p3VDE2dXpzNVNjcTNBS2JPNkxfQVQxWndzN21fTkdrSDNqQWhxZw?oc=5",
+      "publisher": "데일리대구경북뉴스",
+      "publishedAt": "2026-12-28T07:20:57+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -390,14 +398,6 @@
       "publisher": "조선일보",
       "publishedAt": "2026-12-28T06:59:00+00:00",
       "category": "K-pop",
-      "region": "KO"
-    },
-    {
-      "title": "궁동종합사회복지관, 성.장.사와 함께 어르신 위한 '크리스마스 사랑의 밥상' 진행 - 복지타임즈",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10NjBDRnVqUXh5ZXNqR0VuTV9ZR0NiSkJOSWhtWWFHTXNpYUlnc3JkdkZiemNuVGlibHBsc1F0c1l5TjhSQXVrUkJTVlNZanpEWm5ZTXotOGxncXlobjFoZXVlMlJDN0Y3QVh3Zg?oc=5",
-      "publisher": "복지타임즈",
-      "publishedAt": "2026-12-28T06:28:03+00:00",
-      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -609,42 +609,10 @@
       "region": "EN"
     },
     {
-      "title": "Vivo Unveils OriginOS 7: India Rollout Dates, AI Upgrades, & Supported Phones - nokiapoweruser.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamRHZVpzclBBWTZ4UGhPdW4zMUk2Smk2NUdVSktrUzA5SVVfeE1Odk03aGdGYWFDRnVsbnN6Z21kVEtua1BWdkxGVlZkUUVCeHdTV0Fnb29SNHcya3k4N29FbVNuZFpqR3kwYkhTeVhKZHQtTTV6U2E3cmxRbTVDaWFxWDBTWG5zWlY4M29R?oc=5",
-      "publisher": "nokiapoweruser.com",
-      "publishedAt": "2026-12-26T18:00:28+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "K-dramas to look forward to in 2027: ‘Portraits of Delusion’ to ‘Human x Gumiho’ - Lifestyle Asia Hong Kong",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODNLYVRLV1F4Mmw5ZzllXzVYSE1jLVlLSjBYa19yNjNEV3pwazY1UUdwSlV2M1lNVWVsUzBBOGdKQ1ZkSEEzbXpXQU1GN2JFOGJKei11M1pGTnEta2ZmT3BWMEN6aEFxR0o0czBQUWQ5SzJVRzFrTWg1UDJYdnN5cEhWRXo5dkJRVW1Ya9IBkgFBVV95cUxPY1IyOEhEMF9VN3V0X1FQdEl4Y05tNE5OM251OU5lQ2FWeWtZdlViWXVBOF9TYWNrOFQtXzlFLW1PN1pUZFpLRHpwRDlZV0hsbXhxV2toTVBuclFwaDlTM3Y1WVZZby1uSFBkZ0RGeVBEMkNkWHF2aEpMVEJfbUd0aWJqdFJDT1JrUVFSck9YNlY2QQ?oc=5",
-      "publisher": "Lifestyle Asia Hong Kong",
-      "publishedAt": "2026-12-26T15:18:35+00:00",
-      "category": "K-드라마",
-      "region": "EN"
-    },
-    {
-      "title": "2026 연말 시상식 일정 ｜ 지상파 3사 방송시간 동시간대 편성 실시간 시청 - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tUmpEaXVaSi1FeHduNmFmZ004NjlMb1JMOEEwcTNLbTNEU2ZGb25Pbmk3a1VlQ21PVjg4?oc=5",
-      "publisher": "Howl.link",
-      "publishedAt": "2026-12-26T14:41:00+00:00",
-      "category": "연예",
-      "region": "KO"
-    },
-    {
       "title": "Five Clinical AI Tools for Medical Providers, Compared - CEOWORLD magazine",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa3JUYl9DQmVCdUJWaEloNmlEWnRscEVxZDhsRXdCMHZ1N2tka2ZhVHB2dXFabjkzVkdJZzFMak1vVXZXRU1uQmlPZ1daZ1BVcnJOd2ZNa0FaTHNpbjZZSkFrZHFyQm5kNXF5cWw3bXFpaEw4TGhhSzcwZkNoZnJneEt1NHo4MGpnTjkyMWxxaw?oc=5",
       "publisher": "CEOWORLD magazine",
       "publishedAt": "2026-12-26T07:47:01+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUWY4c1gwNVRWdF9sWG8xWU9wUEI2U0pVS1NwSEpLOWNiUW16QUtiVDZkdGZiV1BOdHZpSEw0ZExJTWprbmlTNVNKanpNR0FhdUN0X05teTI5d3BzcjByU0h2NDJIVU1UU1lGVlRQTXRVcWdaamZ3NDNDSHQ4SXJFNWJsOE5VZ0xIZjMyV016ekFVRUQ5dU05X0NjQ3BaMlNVcDRYd1N5U2hjdlFfemlWOUo4RF9fWHJoNWJIVjIxX3A1Mm5zMzdfazIwU0VJV1VIa2pRSzBENHhBYms2ejZqM1QtRVNPRnlMUEVjSlpR?oc=5",
-      "publisher": "The Globe and Mail",
-      "publishedAt": "2026-12-25T16:38:08+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -657,20 +625,28 @@
       "region": "EN"
     },
     {
+      "title": "Comparative Analysis of AI-Assisted Programming Tools: From Editor Interaction to Workflow Ecosystem - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TdUhreHFXdEE4WThBMjNrYzVzTElrVGVOSFlBV0RrS0VCMDNucHlTajFyc256RG1ET0JwckRkZS1kZmZCaEh2N1ZndVNtQWZjUFdKbEpOaw?oc=5",
+      "publisher": "Baidu AI Cloud",
+      "publishedAt": "2026-12-25T09:54:59+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "성탄절 화재로 숨진 초등생 삼남매…장애·기초생활수급 가정이었다 - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENXZFbGRWTkVOX3EwVTJtTFRLU0VqdnRUM2xJUzQtTHROOHkwaWp0R3puaVlEUWtKVUwwQWx2dUdHQktyekItZndmUVBqV3dESWhwUkhreFRpZUk?oc=5",
+      "publisher": "경기일보",
+      "publishedAt": "2026-12-25T09:41:44+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "MiniMax says M4 completed an accelerator design as it teams with four software firms - Superpower Daily",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVFHQUg0UlhMeHFuSmJWR0VmX1hTZDhzazBacDluTGZtSHVHMUZEQnF2OTN0cDNUcXRabklMNG84VDVsYnFrTmM5XzAyekZXQjlkNjdtT3gyUUd6anlsTnU3dzJFVXVuRDJDY2Z2NVVDd0NuUG9DVElQckN0N3Jkc0RnY2toZ2VvV2VxOE9JTXNteDh5UjRHbEItRkY4RVRqX0VLc21pZ1ZvZURqOFRiY0dic1dEZXgtYlE?oc=5",
       "publisher": "Superpower Daily",
       "publishedAt": "2026-12-25T04:25:00+00:00",
       "category": "AI·생산성",
       "region": "EN"
-    },
-    {
-      "title": "군산시, 장기요양기관 부당청구 예방·운영 역량 강화 - 한국방송뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KQVRkX1g2UjNIamRRdVJycGxoUy1iSXhDU25pRW1EU3hmVjVZREFTLXg5OXI0c1BrODQ5Umc1VVdLMWNlemxrVVR6clE2Sm5yVHlNTXJmeDJUZmIySEE?oc=5",
-      "publisher": "한국방송뉴스",
-      "publishedAt": "2026-12-24T18:59:04+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
     },
     {
       "title": "Top 12 AI Governance Tools Compared - AIMultiple",
@@ -681,12 +657,12 @@
       "region": "EN"
     },
     {
-      "title": "10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 - TechTarget",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0hQUW1OaWdvbzNia3E1eGdjclU4VE5wbV9PQWxUVzhLZVJQdXRsMFlGbXByOVVCZ24yVGJGb2lZVWxsMFExakFfeEYwVUp1WkpHRWJ4b0hvcE4yRDROdUtSTXNZUFM1VGRiaG53WWNNSzZhRWZCMWhLT0gzcWFzSEpObnRKTXM5NXpjSjE3em1UN2wtYjJtMkdYRjM3VUlZV1RIU3Ricmh6a3du?oc=5",
-      "publisher": "TechTarget",
-      "publishedAt": "2026-12-23T20:11:40+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
+      "title": "서귀포시, 노인일자리 지원사업 확대 - 제주도민일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpcnpiTkhCLUdGWFRMWk9XSldoOEFoVkFkeEpyR2ZNc2RoanBNYVdJNXR5ZkZYQzJ2OFI4SGxRSUxGZHlPLVBKdVdvU0d5cjMxSmRXS25EV2hLMDNyaTB2RTU0REVOSFRwT1N5b1l0aw?oc=5",
+      "publisher": "제주도민일보",
+      "publishedAt": "2026-12-24T06:30:07+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
     },
     {
       "title": "6 Best AI Agents for Complex Customer Service Workflows - TechRepublic",
@@ -713,28 +689,12 @@
       "region": "KO"
     },
     {
-      "title": "기장군, 전 군민 대상 '민생활력지원금' 1인당 30만 원 지급 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RWXJkTFhLaWp3cF9GN19JOVJobThuVi1wdXRMYl9iSVl5TksyaDY5ZVV2eEpXaTRvNVJYS0k5NEpOZjhzVGo3NDQ5bG4yUkpaZG14Y3Nld2gwRE0?oc=5",
-      "publisher": "연합뉴스",
-      "publishedAt": "2026-12-23T05:24:42+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
       "title": "CISA Adds 2 Exploited Flaws: ServiceNow AI and Apple iOS - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUg5MEwxNGlTVF96d2ZwNE9zSlRNNnljNGJ2VHBqb0VCUUxpVTJ4UVM3UzFDV2pTT1Z3S2JLM2lrNlItWWF1c3FsNVYtVkpjWmxadmtoT1ZSZkRvejJZWWd0Nk00QTFfZ3dXcnZxYXpzVUpEX0pDMFNOcHBieVVxZ1pwTXNJX1Uwb0cxQ3ZENU44TE1IWGhsdS0zcFhhSWozMW9Qag?oc=5",
       "publisher": "shattered.io",
       "publishedAt": "2026-12-23T04:03:26+00:00",
       "category": "AI·생산성",
       "region": "EN"
-    },
-    {
-      "title": "인천 남동구, 1인 기초생활수급가구 조사해 위험가구 178곳 발굴 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5YnIxRlg0YVQ0bGx0OENCZlB3dFVNRFNBMS1Eb3paUTVtLUd3Q0V4bnlzZmtwVmdqQUFwcHdaTHN0OHl2NkstM1lvbmpGeVdUV0hLbmRCRVdYbHJ0VnpIcGhxel8?oc=5",
-      "publisher": "매일일보",
-      "publishedAt": "2026-12-23T03:03:46+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
     },
     {
       "title": "근속 2년이상 월 3만원…울주군, 장기요양종사자 돌봄수당 확대 - 연합뉴스",
@@ -753,26 +713,18 @@
       "region": "KO"
     },
     {
-      "title": "Claude Code vs Cursor vs Copilot: The 2026 Developer Comparison - SitePoint",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkM2bzhMUmFsd0l3VGF2ck5kQ1RwRVR3ODBoUTcxQ2JJQkFMVVlXa1JZM3FlSkpiOXdxTGZ3UEdERm0zLUdfQUZuYTYxSFdKSkpQbWRCVTU2bGFDWDdjeENCbkJ1d0FVc0hCUGM2NXZxcHNETWpFMUlPLWZZNTF2S2JzaFJsdUxJNXgxOEkybEFWVXc?oc=5",
-      "publisher": "SitePoint",
-      "publishedAt": "2026-12-22T21:16:55+00:00",
+      "title": "10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcjVSUFJxV3NKTTQ4TlZsSlJrcWxJUDZWNXV2eWtYWWduV1U2b3RTSHR6c3l3azV4VUtNcTNmTmtFMGdIZGxnbGo3ZEtmR1ZoS3prc0dJQzZQSGVraFhKb2lTZFdIQi03eElUVEFvVUhfTnVQV3dJSUxXZHg0anUySERIbWg5Z01ZbzlPNzdCR2NzeDZUdGlYczAyb3pzSno0ZGxrMFJQcEUwMi1f?oc=5",
+      "publisher": "TechTarget",
+      "publishedAt": "2026-12-22T23:42:58+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
     {
-      "title": "네이버 버드 이용가격 설치 사용방법 바로가기 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0NHZMV29GV3RDMWFvWEJvTXJpMnFzT3N3NlJKalgzUXZpOVNvT0hEbnJOMUU4QTNDSVBocThYR3lmVUdQajlSSmhCSnN3aDRsNVpR?oc=5",
-      "publisher": "브런치",
-      "publishedAt": "2026-12-22T16:00:21+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "Salesforce vs. Adobe: Which AI Software Stock Has the Edge? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWNEbFlpbHlNb09mdVhWZmNOU0pTaXJ5S0p2YURVY3VrM1VBVVNtdV9RRUZfWWJ5MlB1ZmlaV3N0MUM4VjBCelA2MnpaaENpRVYyclZHQXZOR1RBd2ZpUVNVcFlZa21WZGZreVRLUVRNaVFtLURQVk0tdkpoMk5kWDdwOWVheUJpYkFjTUVkVUdld3ZSOVRleHN3TWF1QUFGd0xsSXpWcS1VVktEUWFVQWNB?oc=5",
-      "publisher": "TradingView",
-      "publishedAt": "2026-12-22T12:47:00+00:00",
+      "title": "Claude Code vs Cursor vs Copilot: The 2026 Developer Comparison - SitePoint",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkM2bzhMUmFsd0l3VGF2ck5kQ1RwRVR3ODBoUTcxQ2JJQkFMVVlXa1JZM3FlSkpiOXdxTGZ3UEdERm0zLUdfQUZuYTYxSFdKSkpQbWRCVTU2bGFDWDdjeENCbkJ1d0FVc0hCUGM2NXZxcHNETWpFMUlPLWZZNTF2S2JzaFJsdUxJNXgxOEkybEFWVXc?oc=5",
+      "publisher": "SitePoint",
+      "publishedAt": "2026-12-22T21:16:55+00:00",
       "category": "AI·생산성",
       "region": "EN"
     }
