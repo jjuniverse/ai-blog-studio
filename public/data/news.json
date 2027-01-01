@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T18:26:34.356408+00:00",
+  "fetchedAt": "2027-01-01T00:45:15.511914+00:00",
   "source": "Google News RSS search",
   "sourceType": "headline_discovery_only",
   "collectionVersion": 3,
@@ -7,29 +7,69 @@
   "categoryCounts": {
     "연예/KO": 8,
     "K-pop/KO": 6,
-    "IT·AI/KO": 3,
+    "IT·AI/KO": 2,
     "시니어·복지/KO": 28,
     "생활 정보/KO": 16,
-    "K-pop/EN": 9,
+    "K-pop/EN": 8,
     "K-드라마/EN": 3,
-    "AI·생산성/EN": 26
+    "AI·생산성/EN": 25
   },
   "retainedFromPrevious": 0,
   "items": [
+    {
+      "title": "첫째 낳으면 천만 원…새해 달라지는 복지제도 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sc0hsOHdiWXMwVDFVcFFqbkxiNi1GdzJlUEZDS29rdTNpeFdpQjFVakx6WF9SeVJUa254UzB5RURwUk1tdnlNUllhbHpQRTEzYWFlazN3UzN6Z0E?oc=5",
+      "publisher": "KBS 뉴스",
+      "publishedAt": "2026-12-31T21:54:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "첫째 출산하면 '1천만 원'‥기초연금 차등 지급 - MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtR0N1cy03UWJOSkVfTFdPczd0enJpSGpFMy1YS1dCOFhST3hVMG5FLUg5bC15N0czNHNpQ1dzLU1kUUd6V19XWFVWZ2NLQ2tWbTUwci1xRnlvMWZFemc0S003UGVmUmNnMUYyTXczTFVpZnE2NE5TbjMtNNIBe0FVX3lxTFB6dVA2MW9RTk0xdng5N29fakpnb1dBUXNNX3p2enA5dlM1Sl9jVVYwMDJKcXhrLU5pZWJaNXhfRFBldVZHT2JjVjdOUVlWQ0dZM3RCdm9FYVhBODktc0VfZFBXUEstYXEtNmNSQjVlS2YxRTc2alFYMkMtbw?oc=5",
+      "publisher": "MBC 뉴스",
+      "publishedAt": "2026-12-31T21:50:03+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "Before Delegating Work To AI In 2027, Decide How People Will Learn - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUFhTWW1oN1Eza014bFo5UEhSbGJGMjdfZUxKdGs1a0RVOGlzM3RkZ2QzaDh0R1lidXRxZzUtZVJ6ajZpOEVIaXdCWjNobjNPUUluQXpMRTlRaUxrbUNydngxV3IwZXk0ZmFrcUppN2V1WEdfSy1PSDFfcE42MVlEVDJRdkJfbmIzVlRvdEZ6YnR5NVdZMHllMFloUTlfV1BWS2dnSGJfN1FNRG1iTW9FVld1U25OLWFtMnlPZQ?oc=5",
+      "publisher": "Forbes",
+      "publishedAt": "2026-12-31T20:08:55+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "5 New K-Dramas Coming in January 2027 You Can't Miss - Dojeon Media",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORU9yN3hoaG5NUi1CUzZXdDFrTlNtQThxQ0VNT3JhQ2dqc0VydkdQWFFaNlpYN2lqN1JIR0o4ZGZpLTdsWmVVQXl3c0tKOHhuenlaNUJRRld2WmhCaWUxQ09wcXBlVHJQQTNrX3hjV1h4UHFleXBhdlNoYVB4Sy1PVUplYmVpMmFUVmZUb2ItRHZsYm5sVzUwU2EwR1hZd096UGtnTi00M2VpYktfdHZDYmxBeEpPR3FOdnc?oc=5",
+      "publisher": "Dojeon Media",
+      "publishedAt": "2026-12-31T20:02:02+00:00",
+      "category": "K-드라마",
+      "region": "EN"
+    },
+    {
+      "title": "Minnesota AI Denial Law Requires Clinician Review - remio",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlVOZVNqT3Bja012Mkx6dUV6Sl9Tb3lKblU0RTdYQmZWeXhvT1NvX2NRVHFUZGdEZmI3cUU3OTR1MUJtRWtxTkVkR1dERmYyQnBmdGs3TEQ4OW1sMHdydE55VWhvMzJucVJNX1dmOVFGQ1drcHdONWlROEM3dUZObFZUTlJQUQ?oc=5",
+      "publisher": "remio",
+      "publishedAt": "2026-12-31T18:27:52+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVEyQnhNN2hURjh2VGJ6Z1ZTaDBwaUNYMF9OanJvcEtYbFdZbjlFclJ0NU5ZYTFaYUdyX3hGcnZ0NFpEWDJMeXBnenh3R2hfZktaWmVvQ29vOGZGQUxudEhaenRFZkJwMHFyTnNBZHRqaVl6U1E1OTRjOEE5cTVGSl9aN3FsdG1kdjlQT25nY2ZMc2ZERWM5UXgxRmNUYXNQQWxUbElkOG8xd3IydnZkeDBfUzFjUnNVaVFDbGdLbmhjYVM4MmZHQXVB?oc=5",
+      "publisher": "The Motley Fool",
+      "publishedAt": "2026-12-31T18:15:46+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
     {
       "title": "2027년 중소기업 AI 투자 성과 높이는 7단계 실행 전략 - 지티티코리아",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pemtPdGJEaVIxTXo2d2lWbTVCMHVOeHlscXJMbG1xX21lSHpBRFRHVzl4ck5xUWgtMmRuYkJlWEdqRkg2TU05bEIyQUc0d1dvcXRFTzJicjN4OUZSbWVzcXRqclczWkJtbHc?oc=5",
       "publisher": "지티티코리아",
       "publishedAt": "2026-12-31T15:30:00+00:00",
       "category": "IT·AI",
-      "region": "KO"
-    },
-    {
-      "title": "새해 달라지는 것들... 첫째 낳으면 1000만원, 기초연금 월 38만원 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVFZNGQtcEk2R2kxOGUta1JISFVpTUc1VW9MdXVzLUp2aDlyV19nTGhIclpJaHdfbEFmcWpTd1h3cWpETUVoWHNUa1BCajBheFFkXzluYmtmdDR1Mk55RjdoQ3FwSzNFRWlxNUVzRWZnYkZ4bmZ1cEtoM0I0eTNObjc1VHZtLVFBTlVfSXlR?oc=5",
-      "publisher": "조선일보",
-      "publishedAt": "2026-12-31T13:49:00+00:00",
-      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -41,19 +81,19 @@
       "region": "EN"
     },
     {
-      "title": "5 New K-Dramas Coming in January 2027 You Can't Miss - Dojeon Media",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORU9yN3hoaG5NUi1CUzZXdDFrTlNtQThxQ0VNT3JhQ2dqc0VydkdQWFFaNlpYN2lqN1JIR0o4ZGZpLTdsWmVVQXl3c0tKOHhuenlaNUJRRld2WmhCaWUxQ09wcXBlVHJQQTNrX3hjV1h4UHFleXBhdlNoYVB4Sy1PVUplYmVpMmFUVmZUb2ItRHZsYm5sVzUwU2EwR1hZd096UGtnTi00M2VpYktfdHZDYmxBeEpPR3FOdnc?oc=5",
-      "publisher": "Dojeon Media",
-      "publishedAt": "2026-12-31T12:26:25+00:00",
-      "category": "K-드라마",
-      "region": "EN"
-    },
-    {
       "title": "2027년 기초연금 얼마나 오르나…나는 매달 얼마 받을 수 있을까 - 강릉뉴스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pR09rVVh1bmcyTzdLbUZDRDVERVdlRkRybFFUNUVtclZNd1ZpUE51MjFWTkRRX2hvWVVadzRSckxtNEwySjJsdmRoUEtVTms0bFFMSEFQMnVzSVVMeVRsTi1HSWZpTUtjSVNkcEZ1aw?oc=5",
       "publisher": "강릉뉴스",
       "publishedAt": "2026-12-31T11:30:33+00:00",
       "category": "생활 정보",
+      "region": "KO"
+    },
+    {
+      "title": "[새해 달라지는 것 - 주거·교통]‘청년월세’ 지원 대상, 중위소득 100% 이하로 늘려 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BMU0zR2VGYjRZdG85di15czVabWhjRWE3Y3AtbGVObVNDSUhDbTZRRHZLa19WcTB4dzZFMGc0NFBwUWJycVBqWE9wMGtoRE1CWFpWRTFnR1p2UdIBX0FVX3lxTFBxdE5GZnhfWnJIUkp6eHk2MUpuangzbTRyd3lRemJfaGtnSEE4cG5tM0pMdl9IMHlaSUd1VW5FZTVvZ3k3U1d3cWdPaDN6WktsSTFRbzBqVjBZTkdraFVr?oc=5",
+      "publisher": "경향신문",
+      "publishedAt": "2026-12-31T11:23:00+00:00",
+      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -97,36 +137,12 @@
       "region": "KO"
     },
     {
-      "title": "The Growing Challenge of Finding the Right AI Tools in 2027: How Brandhexa Simplifies AI Tool Discovery and Comparison - Issuewire.com",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc2NjRGNjOWVQMVlrNDRTY3BFeW5JY0c1QTNnSGNLcUxZX2YyWnNmRmtSS3dLcmx2ek1KeFo2bERvbUt4Y01heV8yYU9xcnl1ZzNPNDMtQS1hVExLeWlOVGJldHVxTVBQQWdWYjBCYzZhZ1JsWDZBeVRUeUlaOEsxeDh5amE2SXhNcndJTDR6STJjMWx1Z2tkRm55Q0daOFRHbE8xYW43b0d6X215eVByVGpKMUhZdFlmelJEa25qNURQaDRGcTE3SW9BUmRXUDhmRENOUW16SFhKWTZQMThZMTh2R2RZWFl0c0YyQWdBTGlGQQ?oc=5",
-      "publisher": "Issuewire.com",
-      "publishedAt": "2026-12-31T08:35:15+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "NCT's Jaehyun announces second solo album; 'JAEHYUN' set for January 25 comeback - Business Upturn",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDFHTjNPc0F3cUd5Q05sV0oyNUNUbzJTdDdXTFhTOS1FRjhzYWRzd2d3ZHZXZXV5SXR4N1hURFNOd0Q5M1FWYVVpY2M4UmdZZGxtamxQR1JjdXJIdDhGTEY5LTdVLUVTT2hUeXF6Z2Z1VVYwRUZhN254bTJTQnA5UWFmNHBZMU9IVE5pMGdISlhzTXl3cWNjejVpS3BMNHJNZmZ5RW5oekVVRVN2MjVqemRmWEljODdQQ0I5SmN2STByTXdDUVY5TmZGbno0dkEyS2Iw?oc=5",
       "publisher": "Business Upturn",
       "publishedAt": "2026-12-31T07:13:41+00:00",
       "category": "K-pop",
       "region": "EN"
-    },
-    {
-      "title": "산하기관 > 강남복지재단 > 재단소식 > 공지사항 - 강남구청",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83bG43UTU2dHBiVXBScGVhLUdSaFpJMFVMd0dvUWFIQlFtcFVUQzQ2STE0eDJHYkEwRDFQeWp2Z2lYWXUxblRSRXNWUXZJVGtickw0M3lRTzk1YUJUVUN6d3duaHBqVWtWOVVWdm1KQWVwMVZBUGU0VUlsRng?oc=5",
-      "publisher": "강남구청",
-      "publishedAt": "2026-12-31T07:01:49+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "복지카드→장애인등록증으로…울주군, 장애인 복지 개편 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBseE9KOFYzQmFSYmtkOENESm9ybnYwa2hXVzJOYWNHbzNNV0NFaDBIMVgxRTlnTGVuUkx3TUpxRlQ4R0FqS19WcG9EQWQ3RXRfdm14cHkzZVJUbkHSAWBBVV95cUxNeW53QV9Ma0s1bUxfLWVyZG9CZnk0dmJ2bVhHbGpkRlhyLThhenRueGpmYWxJZDRpSWFaZS15S1JyOXJ5YUdWak5MX2gxaFM3LXg5WmR4WWRPeFZtdlZwSG0?oc=5",
-      "publisher": "연합뉴스",
-      "publishedAt": "2026-12-31T06:56:58+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
     },
     {
       "title": "이효리 포함 Fin.K.L, 2027년 1월 21일 서울에서 컴백 공연 개최 - VOCO News",
@@ -157,6 +173,14 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84cTZQdmJSdTBSejNpY1RaNUw3Z3JyT1VoOHJKXzRORzBEVUZvS283Ti11SlBYQVlXMlNQTmttYndDdEFTSTNscGw0VThocjBvRnJ0ckFidjFZcHZvUm1mQURNRGpyaXpheWIwXzh5RQ?oc=5",
       "publisher": "강릉뉴스",
       "publishedAt": "2026-12-31T04:55:21+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "울산 울주군, 내년부터 ‘장애인연금 지급 대상 확대 및 복지제도’ 개편 - 울산종합일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EUjdLbkxtSVZyTC1tSW1zV2NCNm9oM0xNRWRzSXFEY0ljWGpBR0NjLU43R0kyclppSlpFWVVhaUdISy15RFZ4SjdaSGl1NkFTcXljVkF0S3pyM19sdnVFM29pQVpSeWJTZ2VZWjZ3ZE4?oc=5",
+      "publisher": "울산종합일보",
+      "publishedAt": "2026-12-31T04:00:35+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -257,14 +281,6 @@
       "region": "KO"
     },
     {
-      "title": "‘파킨슨병’ 독거노인의 비극…‘신청해야 복지 혜택’? - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sQ3lINlZ5RFZld2JERUVPeVZKT1laRFBMbXY5dHQ3V2JXVWVmV04yNUwwM0VqN1BLTkZBLWRpMnhUTTNjVTRWTnJLX3ZwejBsekx0UlhYdnJPMG9YeVlIeDFKbU5OeWl4RjVrcHVR?oc=5",
-      "publisher": "KBS 뉴스",
-      "publishedAt": "2026-12-30T12:29:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
       "title": "'유퀴즈' 오늘(30일) 결방⋯아이유·노희경 작가 출연 내년으로 - 이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tVFk3cmJpSWExbWJXNlNfdlVyVlVRRUd1UThIY1lKVUwxcFBfZW9OVzBhaWgxSTJiN2U0Z2lfc0d6VEJ6NDI5Yi1rdjRlWUw4TnNRXw?oc=5",
       "publisher": "이투데이",
@@ -337,6 +353,14 @@
       "region": "KO"
     },
     {
+      "title": "동물복지기본법 국회 법안소위 통과..동물단체는 “진전 아닌 퇴보” - 데일리벳",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaV2pWVDNaeXFkUmd3b0JfQ3FTREdLZmo2V2E2YjZJQ0x2cHo4a0RDYURXUlJDYlhnR0s1b2p4YnBDZW1MVFAya3JvanotMjVWQ3YtOHlXMmo?oc=5",
+      "publisher": "데일리벳",
+      "publishedAt": "2026-12-30T06:41:06+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
       "title": "울주병원 개원·응급의료 기반 확충…울주보건소, 복지장관 표창 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYzVEYU83M1V3Z2s3WEZmZTdTV1B4SVNYbEEzSmRSemNGMVpJckExbVUxTXJwUkVZNUJIdDNzekxMYVZxMURhRktDQk1yY3ZlbVlBSHJlTHNXWTDSAWBBVV95cUxNaGlzOVNmQXdkcmxfUEtzeGhBUzJsa3pkME44bEx3bHJ0elE3Wkk2Um9aR2wzX1plaWFfNzJqRG0xVXBZMFZvVjhPdm55UWxCRG5hdzFHY182OUtHS3kyTDg?oc=5",
       "publisher": "연합뉴스",
@@ -374,6 +398,14 @@
       "publisher": "Facebook",
       "publishedAt": "2026-12-30T05:23:42+00:00",
       "category": "K-pop",
+      "region": "EN"
+    },
+    {
+      "title": "MeetYu Co-Founder Ahyed Bozkurt on AI Workflow Automation: How Teams Gain Time With MeetYu Intelligent Workplace - EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSlFnUEZ2V2syc3JaWXBKdk54OFllVVFIOUJJek10TVdQSlBtLVp5MGhJcklmZlk4d3ZmMFJuc2dPczdQYXpPdEVDWldRRk1vcXU1N3kzU2NXRFAzdDhrM1IxWGVaSzVPdnZqblBoRjRoMXJwaU1Ld0czd0ViNXliY0Y5Y3p4VGQtR0JjRnR0UDRMVDZVTW5Fd3pDVGVnY0c0YjVDZEF6b2FVdjVia29oMUFzdG1MQm1HMXh3RTc0c3ltSWVzdHY2N096UEs2cHM3ZllBbUFNQmdiTHlPYlBrNkxna1JVdmNa?oc=5",
+      "publisher": "EIN News",
+      "publishedAt": "2026-12-30T05:23:00+00:00",
+      "category": "AI·생산성",
       "region": "EN"
     },
     {
@@ -489,6 +521,14 @@
       "region": "EN"
     },
     {
+      "title": "LG ELECTRONICS TO UNVEIL LG GRAM PRO LINEUP LED BY WORLD'S LIGHTEST 17-INCH AEROMINUM LAPTOP AT CES 2027 - ACROFAN USA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52UFpnNVowS21HVHNURE5adUZkLXFDMjJ3dkNkQ1lsZ0ZiQi1jR1pZYUFkNGgyT00zZ1psTWR5UDhZa3RnWVJMQzA4QWRlajYxUVc4X2ktTmhYYjRW?oc=5",
+      "publisher": "ACROFAN USA",
+      "publishedAt": "2026-12-29T15:52:04+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
       "title": "[2026 방송 결산] '김부장'부터 '재혼황후'까지 흥행 공식 바뀐 안방극장 - 아주경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iU0U4Q2c4aXA4ZmVSRjdyZUlkYUR4SnFZalZfUlZpZG1za3JQWTc2SlIwT0RnZnkyMXdubWE0VDhNZ1pBekpjMVJWSmYtdzBOZE1aUU4yeE9kZw?oc=5",
       "publisher": "아주경제",
@@ -585,14 +625,6 @@
       "region": "EN"
     },
     {
-      "title": "LG Electronics to Unveil LG gram Pro Lineup Led by World’s Lightest 17-Inch Aerominum Laptop at CES 2027 - LG",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcUNjYkpiV2JvSjR0VDZscEZZMklfRWFtNENYM1NWMFVGLVRPNWw3ajhzeGpmVnRVZ1FOMld2Z3dKVHJxOUJ2RVgtSlpOOV8xYXJQMFAxNHdUNVZqdFdfZ1JpVS1rTmRlU2syWU1BWm51QjhoVGo1ZEFNZVlJMkVJT1VIZDlfTFhUbW42SEoyTnpiS2YtX19rSFZkWEMwQnNwWlNYRzFMVjZDYWplWTlpLWVpaXJnenV0aHpjaWpITUFMaDhGWUNiaVJnVE1ZaVktV2ttVERBMFNOZkVwWWY5VkFGTmRFdw?oc=5",
-      "publisher": "LG",
-      "publishedAt": "2026-12-29T06:09:04+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "김우빈 ‘기프트’ 8회 8.1% 자체 최고…TV-OTT 화제성 3위 기록 - https://www.diarypoint.com/",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RcC1aNUpMZDlJcFZqQnB5aTljYkQzLTBmZ0wzVDhSejhBRVJjRnRBTm5xZkJ6SUZ5MVZOYnNPOWFaUW1ldDdoTk5CSlh1RVNZRENDYVdtR2ExazdBQ29aQUllcVkteE56VUxv?oc=5",
       "publisher": "https://www.diarypoint.com/",
@@ -633,38 +665,6 @@
       "region": "KO"
     },
     {
-      "title": "Oracle Stock Leads 3 US AI Software Picks Riding the Next Spending Wave - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaV85NE1KUTQtS3p4SW1GTTlmSkhRMm8yc0YyckVocUxkNHA4bG9FYk8xcVhpQzFsVGVrU0NkZE9QLXhXZmR3UFg0M2VnaXB5TndwU3pWczNtQWRkRWloTGdhLVVFSWQyUlRjUUlYcC13MmNTNUlZaVRhdVJpUzRTUldGTVlsSjdKbnItcGNUUE5yNGJCbzVBeGdrS1hSOFJQZVdlTzhLVjZILXlkY2htWmZ5QWhmU3pVMm9fNUhJT2jSAcYBQVVfeXFMTkF4THVUN0Ixb0dtZEV5NmtmclhjaFpVTG94em5PTWRXZ0ZCWmJhWDZqeUtpRW9JLWVEeDZVYld5TzVVcnJtNnYwM2hiRExMYkVEenVaQ1hXTHZkMXF2LVA1ODR3MWpYTkhRb213ZHRVbUR4Rzc0WTFXcnc5NDBpLTN3alpkdzYtZ3puWG9jWmk3WElkRWt2cnVvWG1aRXpJdTBKcnFla2lleVJhQndnZXNja2kzZjVFRGliR3hBcHY4V05ocmlB?oc=5",
-      "publisher": "Simply Wall St",
-      "publishedAt": "2026-12-28T21:11:08+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "10 Best AI Document Analysis Tools (2026) - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TMW1UcGM2XzE2bFJoS1Y3bGZrc0xBd0xYeER5S0tkNFNyRU5DQm9fVnhabDdzamtwaUp0STMxa3hqajV3Q1UzTW5DQ3o2VFBIU1RqZkE1aVZBTFJDR1RtX2xKcw?oc=5",
-      "publisher": "Unite.AI",
-      "publishedAt": "2026-12-28T20:30:03+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "K-Pop's 2026 Holiday Music Roundup: CHUU, ONF and WITH US Artists Bring Different Sounds to Winter - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZkhlN1V4YjMzTExzcnZlSl8wYkZwM0FuV2E1NzY1SGJDd0tPdTVBaHpwS3NmVnY1SUxxX2tUQ2ZuZjQwWEFGZVFEVEFXYkkwNXZOaHNlcjdUREZBVVdLVWY0VTZJc0lzTnFHbDRjWk5kZW5jeS1MSFRFaWc3dmE4aDh3U0NwNS1KclBrNG5xNHBpY1RVZjhpMXQ5ZDBweXdSNTJOeFZXNkdoV2dwdmpzYkN0RFNDd2pSWlZsMVA0UmJCaTJjZXZVV0xJODdWOFhfTXhFRWdfZHFOS2ZzZnBlcWFlUHJtRXF5?oc=5",
-      "publisher": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-28T19:13:34+00:00",
-      "category": "K-pop",
-      "region": "EN"
-    },
-    {
-      "title": "직원 70% AI 활용 역량 부족...기업 AI 투자 성과 높이는 5대 역량 평가 - 지티티코리아",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWWUtpV18yRzhQZExZVC05a2wxcjFRZjctTWUycVkyM21mVTg1dXZnTWgxQ1BFZ3JoVGtTVHQwN0hqZ2U1Qm9GdFJsOERUVnNpUmlGOVRCdEs3VFNPdHNlVzRrOGVsbTR6RGc?oc=5",
-      "publisher": "지티티코리아",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "category": "IT·AI",
-      "region": "KO"
-    },
-    {
       "title": "Best Criminal Defense Discovery Review Software for Small Firms and Solos (2026) - Rev",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DQ3pFTXZwY1FuUzU0dmFoVnVhUHRsWGVBMWlIblZnNXZ2MklsSWh3dVRoSm5ZWlcxd0t6dzVJczdPdEZxOGZYMWNPTUVzdFE3N2RCVGEtczJTbzBpZzlyYWFWNjFKS2gwWm5vWjFxbFc4OUpWblE?oc=5",
       "publisher": "Rev",
@@ -677,14 +677,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGZmVJd2FVeGVOVW5WZTVWR2xPa2NOR2RIclk3VjZrRGdrQjJBRnN0dHhqdi1iN1pady1Ndi1JRXRjY3NvT21aTTg4SkVMYkFiYS1la1ZNR3I?oc=5",
       "publisher": "Emergent",
       "publishedAt": "2026-12-28T14:20:30+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
-      "title": "Fortytwo’s First AI Model, Laser Blue, Outperforms Frontier Models in ML Research - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEVRMGV6czFSR2J0VV9fc2NrUWkxZEEweHUxeFR3cF9pX01GUFRLb2pmTGFlWC1jWkhLRndVeVNTdjZkS0FLS3hldnIweGVUZTltZEhlTmM1ZzkxdGRQQ3ZrZU00WVhXWXU5Z0FVTTludlpBSU5sVzBxU280SkdWcy1LdmFmVDNOWVNkQ2hHbUVXMk5heURXUnE1aUR0UzMxcHR4VUZPR1MtNnEwX19fSTlqVFJOY1J5SldPbksza2ZKLTlaOWx6aHR3?oc=5",
-      "publisher": "USA Today",
-      "publishedAt": "2026-12-28T13:49:02+00:00",
       "category": "AI·생산성",
       "region": "EN"
     },
@@ -703,14 +695,6 @@
       "publishedAt": "2026-12-28T08:00:00+00:00",
       "category": "AI·생산성",
       "region": "EN"
-    },
-    {
-      "title": "아동수당 월 30만원·무상보육 3세부터…내년 달라지는 제주 양육정책 - 미디어제주",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TSWNPeG9mRElvcmxZNkRweW5YNUFEVHhYNmhTTk5qeG1wUU9iS3M3cTR1TmZCSUlLSlZXNmRSZW10eFlCSnJJb3Z0QVJDQTdxcXRsVkFlZU56RVpWazc4TkY4RjhTM1ZKb0RYaNIBcEFVX3lxTFBmY3ZIbkZkMGhfdlp3NDJTMmxpMlVtNWNEeE04Y1VuU05LZXVTUzVlNkZaTXVDdmpqSWhvRVJjb2p5Wk9VX183STlnOWU4T2tkTnpKMjN6ZElxNGZDSTRLbGpSWE5QQ3llVXROdXVZN0k?oc=5",
-      "publisher": "미디어제주",
-      "publishedAt": "2026-12-28T07:57:57+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
     },
     {
       "title": "제주 아동수당 지원 연령 10세 미만으로 상향 - 한라일보",
@@ -775,14 +759,6 @@
       "publishedAt": "2026-12-27T01:40:52+00:00",
       "category": "생활 정보",
       "region": "KO"
-    },
-    {
-      "title": "Google's \"Antigravity\": From Document Creation to Website Building, AI Agents Are Reshaping Workflows - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jYXhFS2dXSnRGbUd5R1phYnpMVzlxRGtBeTZoQ19YRHJHQ0tVU0FOVGZDSlhSc0VnczMyQm1oODBZX3h3SjBxc2g1Qk9lUXpGVEZVdHRMeVg1bzNQRUVXLTljMXZPX0dZS0VwbUVQS1JSQTU4VUE?oc=5",
-      "publisher": "BigGo Finance",
-      "publishedAt": "2026-12-26T21:35:00+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
     },
     {
       "title": "Claude Cowork Guide 2026: Merging Into Claude, Pricing - Fello AI",
