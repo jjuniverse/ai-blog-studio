@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T12:27:06.535816+00:00",
+  "fetchedAt": "2027-01-02T18:25:29.961652+00:00",
   "source": "Google News RSS search",
   "sourceType": "headline_discovery_only",
   "collectionVersion": 3,
@@ -9,13 +9,53 @@
     "K-pop/KO": 3,
     "IT·AI/KO": 3,
     "시니어·복지/KO": 28,
-    "생활 정보/KO": 12,
-    "K-pop/EN": 8,
-    "K-드라마/EN": 3,
-    "AI·생산성/EN": 19
+    "생활 정보/KO": 10,
+    "K-pop/EN": 10,
+    "K-드라마/EN": 2,
+    "AI·생산성/EN": 21
   },
   "retainedFromPrevious": 0,
   "items": [
+    {
+      "title": "IU Announces Sixth Full-Length Album ‘Unknown Person’ Ahead of January 2027 Comeback - OtakuKart",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUNmbVBkQzFoTDF6eXBOSDN4dGxNVXE3MnBHVkUyanBYOVB0WVNkMy04Ml9zMFVnMUEzT1lTTDRENjJKZnhUSlFVWXNacXdmdGI1VkloSlFKaXVMRDh1bnBtVmpWRmItWFFvSzlQSV9VMWJ2aFVqenl2SFRndmpCMnNFVi1DTkpNVHdscDNuSVZPZ2RUQ0JIcjB6QndmYjEzOUwzSHF1Slg?oc=5",
+      "publisher": "OtakuKart",
+      "publishedAt": "2027-01-02T17:26:32+00:00",
+      "category": "K-pop",
+      "region": "EN"
+    },
+    {
+      "title": "The CD Comeback And Why Musicians Should Be Paying Attention - That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWpvNGw4TzhrdkdUMjZsZ3RISmctV2VmcnByd1dBb25CdktodFlRVElEYWREeHRpLTAtU3RnQldtTjZQMGtFcGZCckVPRTctNWI2cms5bmpzaEF3VDJ5WVdQUXRoMDBsUzhZRkJyY2ZHWnJ4eDRLczRETGdjMTNHU0FXUGluUTFmeWNuaFlHMjBsVVZBN05kMzFnVEVuYTFwdk04Qw?oc=5",
+      "publisher": "That Eric Alper",
+      "publishedAt": "2027-01-02T15:41:56+00:00",
+      "category": "K-pop",
+      "region": "EN"
+    },
+    {
+      "title": "MS Visual Studio 2026 Loads Large Solutions Faster—Get It For $19.97 - Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDlZVUlpMWFubi1lUXJRWGdoZkhBaXNzR0hSb3duODB1dWlaZk1pRnByUmQwT05ERlhqMVhZSGN3Z0t2ajJacmtsOFZjeU1xWnBuN2lqcjJ5R0VJVjJpTko0b3IwbmJqVzV3RTRNY0paRURlazFPVjFRQ1pNT25MMExoRi1wVkx0SHhmejdsLTV1NjcwWjhSYnFTNUVEaDRKZXhrUW9Ddm0xT1V6eF9DTlNvY2J6UQ?oc=5",
+      "publisher": "Entrepreneur",
+      "publishedAt": "2027-01-02T14:00:00+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "AWS Challenges Microsoft and Google with Agentic AI Productivity Suite - Vocal",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNE9MUWZ4NW1iUnVCUndDWkZTN3pwZUktamJXSmxqVUkxSlhPT0VjUjRxdUtFakxwdENJZDkxbV91V0RsdTgtcHVVMEpYUThZYW1vTWZxcHhXYW41cW1vZlZsZW5Zd0lrZGNjMUREUjhvbjlTUThZS0ZVc1RzN3YtZW9xbEFiODVwLW10akdrSEY5bFpVNE1JNA?oc=5",
+      "publisher": "Vocal",
+      "publishedAt": "2027-01-02T12:21:12+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
+      "title": "아는 형님, AI 전문가·크리에이터 출연…새해 첫 방송 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yVTNWZEVSSUUwZFZ0RGRzSHNpVGZxS0VpZlFGSlVTaTZsd0E5THJLcUhzMVpOQmZlOVFoMlVrTjUzb0M5anhQSWIzQQ?oc=5",
+      "publisher": "재경일보",
+      "publishedAt": "2027-01-02T11:52:12+00:00",
+      "category": "연예",
+      "region": "KO"
+    },
     {
       "title": "1월 신작 넷플릭스 영화·드라마 추천 - bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SRmsxU3dmMVU1S2x3enp0ZkpBZU40Z1hzVzlqVnVYWDBWR0NsYkhIcm45bVlNeTBWaTNacFhadG9LaExNem10b3dCZVk1MWNBVGNiX1JaZnBHQXo3X1ZoUjR3VUs?oc=5",
@@ -38,14 +78,6 @@
       "publisher": "https://www.diarypoint.com/",
       "publishedAt": "2027-01-02T02:28:00+00:00",
       "category": "연예",
-      "region": "KO"
-    },
-    {
-      "title": "임영웅, 새해부터 반가운 소식…올봄 전국투어 준비 중 - TV리포트",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tWHltai1CWWtSUXlkMm1GSEdRQnFBaXRVMkJaZUxfV3oxMXhCNHpzcEc1eDVfUUYzQmhkS1BWd3JXdEhBZkxxUmtLLXJ3eFA3V1FhYkxn?oc=5",
-      "publisher": "TV리포트",
-      "publishedAt": "2027-01-02T02:19:31+00:00",
-      "category": "K-pop",
       "region": "KO"
     },
     {
@@ -81,6 +113,14 @@
       "region": "EN"
     },
     {
+      "title": "Best AI product photo tools for accurate listings and repeatable lifestyle images - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91OU1TaVpuOHQxMzc0WGp3QXZ5NlNmakl2Y1RrNk1pMXdReFVSdkpMaXJvaGFKYnhMNEpweG45WlVwazBzczFJUDZPNllwaWJ6dnBad05FMWlqdmJMVW5qVkVIZXpuemljNmF2REd1RFA?oc=5",
+      "publisher": "Superpower Daily",
+      "publishedAt": "2027-01-01T17:19:29+00:00",
+      "category": "AI·생산성",
+      "region": "EN"
+    },
+    {
       "title": "울주군, 오는 7월부터 장애인연금 지급 대상 확대 - KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jakNkT3JWYnJNa0dMcFU2QUQ1QmxIUFlIdXE3QTlkN20zOE1PZFRqTGdoS1ItdHNmc1FtV1JFWGI1UG5yMG96MWtrYmwzblBMN1NEb0wwNV8xNVk?oc=5",
       "publisher": "KBS 뉴스",
@@ -95,6 +135,14 @@
       "publishedAt": "2027-01-01T13:30:06+00:00",
       "category": "K-pop",
       "region": "EN"
+    },
+    {
+      "title": "첫째 낳으면 1천만 원…새해 달라지는 복지제도 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43SnNrWUtld1VGUTNIbmFFWGNBODl3Z3QxZVloT2stMTNFYVVsYURzSENuSFkzenROVXRnakhqMWpTTktaV29JaG8tUXN2TUFLcHhITFlFaEFqMGs?oc=5",
+      "publisher": "KBS 뉴스",
+      "publishedAt": "2027-01-01T12:41:00+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
     },
     {
       "title": "아동 수당 개편·청년 335적금..강원, 새해 달라지는 점은? - G1방송",
@@ -151,6 +199,14 @@
       "publishedAt": "2027-01-01T05:11:27+00:00",
       "category": "AI·생산성",
       "region": "EN"
+    },
+    {
+      "title": "민지·하니 없이 2인조 컴백 뉴진스..해린·혜인, 자필 편지로 심경 고백 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UZkhpeHk3Q1AtQklGVFpYZmN2UXFOU0Fsdnh0QkpOZElpNks3WkxZcldMRW8wdVRBejZnOXgyTkxhZkFRUTQ3eVpjS05JNnBlSFJ0Z25aQ2VxMmRfdlUwZ2h4R0J5Y29vODRWV0YyNmF4YTDSAXhBVV95cUxQa3NlVHFvUmlKQWQ2SGJYZ0lPb1VQeWNvWjdxUFBLUFNmVG0yUmh5VEVwY3R0V3p6bEdnOEdSTFlDdy1QRDQzdEVuRDVOZEQ5T1gzdjRrZ0ZLYkJEM3czWV81LU93TWJTd3o0UzdfUjhzcGc2bEFRbE0?oc=5",
+      "publisher": "머니투데이",
+      "publishedAt": "2026-12-31T22:00:00+00:00",
+      "category": "K-pop",
+      "region": "KO"
     },
     {
       "title": "2027년 달라지는 중장년·시니어 혜택, 나이별로 확인하세요 - 이투데이",
@@ -246,6 +302,14 @@
       "publisher": "강릉뉴스",
       "publishedAt": "2026-12-31T11:30:33+00:00",
       "category": "생활 정보",
+      "region": "KO"
+    },
+    {
+      "title": "[새해 달라지는 것 - 주거·교통]‘청년월세’ 지원 대상, 중위소득 100% 이하로 늘려 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BMU0zR2VGYjRZdG85di15czVabWhjRWE3Y3AtbGVObVNDSUhDbTZRRHZLa19WcTB4dzZFMGc0NFBwUWJycVBqWE9wMGtoRE1CWFpWRTFnR1p2UdIBX0FVX3lxTFBxdE5GZnhfWnJIUkp6eHk2MUpuangzbTRyd3lRemJfaGtnSEE4cG5tM0pMdl9IMHlaSUd1VW5FZTVvZ3k3U1d3cWdPaDN6WktsSTFRbzBqVjBZTkdraFVr?oc=5",
+      "publisher": "경향신문",
+      "publishedAt": "2026-12-31T11:23:00+00:00",
+      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -345,6 +409,14 @@
       "region": "KO"
     },
     {
+      "title": "‘유퀴즈’ 오늘(30일) 결방…아이유 출연분 방영 일정 공개 - MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uNkhBVXhQU0lmV0VEcmduVnMwRFNSM0R2RENmRHhESjFxeGVLaGRxLVRpbnR3M0p3bVJaSjlYNWVnSFVPWmE0U1gzY3JlRVNVU251R0NTNHJOVjJjT08xNldiYw?oc=5",
+      "publisher": "MHN스포츠",
+      "publishedAt": "2026-12-31T02:06:44+00:00",
+      "category": "연예",
+      "region": "KO"
+    },
+    {
       "title": "에너지바우처 오늘 신청 마감…복지로가 중단됐는데 어디서 신청하나 - 강릉뉴스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10WlBwdjVkTU41VDEwNmFhRU1lN1lET1pRbzRWaW50UHJzVFQ1UXZhVFIyYWpnYmRKZmVTSEhWamViWHAzc0d6dnE2NWxCNjludlpSX2VGUVY3YWgtX2VEQi1wUkhhbWtPM1BiUWVybw?oc=5",
       "publisher": "강릉뉴스",
@@ -401,36 +473,12 @@
       "region": "EN"
     },
     {
-      "title": "10 Best K-Dramas Of 2026 - ScreenRant",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tVHcxMjdsY0Jjd0YxWjdsVy1kN1BQWWhZSVJKRk4zbGZkQzlHVTN6eWc0RUxfOEt5bXRHN0prc3htT1JKTG9mUVlKOGlMOGtWdFNGbXVhSzdKQmFNdTN6VXFqZG4?oc=5",
-      "publisher": "ScreenRant",
-      "publishedAt": "2026-12-30T16:30:23+00:00",
-      "category": "K-드라마",
-      "region": "EN"
-    },
-    {
-      "title": "‘유퀴즈’ 오늘(30일) 결방…아이유 출연분 방영 일정 공개 - MHN스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uNkhBVXhQU0lmV0VEcmduVnMwRFNSM0R2RENmRHhESjFxeGVLaGRxLVRpbnR3M0p3bVJaSjlYNWVnSFVPWmE0U1gzY3JlRVNVU251R0NTNHJOVjJjT08xNldiYw?oc=5",
-      "publisher": "MHN스포츠",
-      "publishedAt": "2026-12-30T15:32:30+00:00",
-      "category": "연예",
-      "region": "KO"
-    },
-    {
       "title": "Which AI Subscriptions Should You Renew? A Rydoo Executive Weighs In - TechRepublic",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEd4REtJenZVNkd0XzRuOVhPaHotWGMxREg0S25vdE1PSlpSbkgzWWsyRnNsNFBfdkl6VlRydVZueHJBWW53YW9Sa1dMNm5JZTVCemI5enhnWnEtb0pyUFpDcGFrbXBVVlc1RlR3LVRPWkI4RGtKcjhmdjFNSUl4Vk9hZGRYQQ?oc=5",
       "publisher": "TechRepublic",
       "publishedAt": "2026-12-30T14:13:16+00:00",
       "category": "AI·생산성",
       "region": "EN"
-    },
-    {
-      "title": "'유퀴즈' 오늘 결방 특별판 편성 - 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ockdYamEyLW9YY0o5ajhSUG01QmFtb2tudFhUeTNOeldqZk9rdzRjVVczRnpJTnRraVVsclpuQllQdHJ1WjdDSzlJUldQLXFORy1QbEg5YklPZWd0dXcxUXlUc1dEdnVPYTc0YV9kMC1iUQ?oc=5",
-      "publisher": "톱스타뉴스",
-      "publishedAt": "2026-12-30T12:42:47+00:00",
-      "category": "연예",
-      "region": "KO"
     },
     {
       "title": "동물복지축산직불제 내년 첫 시행…인증 양돈농가 늘어날까 - 돼지와사람",
@@ -454,14 +502,6 @@
       "publisher": "애틀랜타 K 뉴스",
       "publishedAt": "2026-12-30T06:56:16+00:00",
       "category": "생활 정보",
-      "region": "KO"
-    },
-    {
-      "title": "동물복지기본법 국회 법안소위 통과..동물단체는 “진전 아닌 퇴보” - 데일리벳",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaV2pWVDNaeXFkUmd3b0JfQ3FTREdLZmo2V2E2YjZJQ0x2cHo4a0RDYURXUlJDYlhnR0s1b2p4YnBDZW1MVFAya3JvanotMjVWQ3YtOHlXMmo?oc=5",
-      "publisher": "데일리벳",
-      "publishedAt": "2026-12-30T06:41:06+00:00",
-      "category": "시니어·복지",
       "region": "KO"
     },
     {
@@ -529,14 +569,6 @@
       "region": "KO"
     },
     {
-      "title": "거동이 불편한 부모님, 2027년 집에서 어떤 돌봄을 받을 수 있나 - 강릉뉴스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iS2hVR21KQzhYUl9adFJOLUlNbEdZT2JNVXRLb0ZJckJZSmZWRXA4MUp0bE1FdTVMQTJXRG9oQ0M2cDJ1ZTdmWHF4ZUE1TTRJQ0tJR3U4ZEJ3MHhiMC03T0t4WGhyNkRlNGF2a2QtWQ?oc=5",
-      "publisher": "강릉뉴스",
-      "publishedAt": "2026-12-29T09:06:35+00:00",
-      "category": "생활 정보",
-      "region": "KO"
-    },
-    {
       "title": "AI Deep Research: Codex vs Claude vs Grok vs Exa - AIMultiple",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zLUJPbXloWlFfQ2c5S0tVck9QWE55ZHBwU2U5U1NMelNZUFVFRnRVakxNak5FcEc2UmZrZTFxT1VqZzgzZmVsWm9YN3lka1d1?oc=5",
       "publisher": "AIMultiple",
@@ -557,14 +589,6 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mY25EY0tHTnFsTU12S3E3alJCRGlMMDBfNDFmNzFqX1BFVjdFSlk5dEVBS0lxNnhEVXpNVGJwSEFLMzlkcnBJU2FnaU43QmpZYTN5aGtlSnVkR0hEU0E2NXRMSmJwUmQwcG8xNXFqSXRyZ2N0N0c0X0530gF_QVVfeXFMTnBZNlotQ2RwZGpIZVJydVVaYmhtOURFVnNXaG8xMFp0WU1Ja3Q4UUVBRHphQjBOWWtvejh6bzhPZEcxaVpTV3BDd3otMjExRzloczdRcDVZUWZMeTFzVHRJV0ZaNl9tLUZIMmdWdG5rdHYxUmhqeFhpSkdMb0VwRQ?oc=5",
       "publisher": "뉴데일리 충청세종",
       "publishedAt": "2026-12-29T01:32:48+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "내년 아동수당 지원대상 확대‥지원금도 인상 - 제주MBC",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MelE2UlU5NEZnNjEwTVFRWW1GZ1laejdJdlJGdExyTFNGZ2NyVW94R0ZVTG1UR3paNnlUX1IybkhhWDNrTUFVZVlsdW5zYTg?oc=5",
-      "publisher": "제주MBC",
-      "publishedAt": "2026-12-28T22:30:00+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -593,18 +617,18 @@
       "region": "EN"
     },
     {
-      "title": "Fortytwo’s First AI Model, Laser Blue, Outperforms Frontier Models in ML Research - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEVRMGV6czFSR2J0VV9fc2NrUWkxZEEweHUxeFR3cF9pX01GUFRLb2pmTGFlWC1jWkhLRndVeVNTdjZkS0FLS3hldnIweGVUZTltZEhlTmM1ZzkxdGRQQ3ZrZU00WVhXWXU5Z0FVTTludlpBSU5sVzBxU280SkdWcy1LdmFmVDNOWVNkQ2hHbUVXMk5heURXUnE1aUR0UzMxcHR4VUZPR1MtNnEwX19fSTlqVFJOY1J5SldPbksza2ZKLTlaOWx6aHR3?oc=5",
-      "publisher": "USA Today",
-      "publishedAt": "2026-12-28T13:49:02+00:00",
-      "category": "AI·생산성",
-      "region": "EN"
-    },
-    {
       "title": "제주, 아동수당 지원 연령 상향...어린이집 무상보육 대상 확대 - 헤드라인제주",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zWWctN2NsY19vOEdQcWg2ZDFjdWFkZDkyTHBfVGpJSGtONDNWVUFhRUZGSUstbUM1N1YtbEcxbDZrLWhHOUN6RFJiR3pSejBqN2NIUG1BczlRSG9EN0ZKelJTd3VCZWMzeTdGZzhNMGJvS2s?oc=5",
       "publisher": "헤드라인제주",
       "publishedAt": "2026-12-28T08:25:44+00:00",
+      "category": "시니어·복지",
+      "region": "KO"
+    },
+    {
+      "title": "[초고령사회]노인 일자리 수십만 개 늘었다는데… 왜 대한민국 고령층은 여전히 가난한가? - 미디어써치",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzek43anR3MzQ2U2F6Ukt4SDUyNkZBWDkybkdsejd2clp6bnRnY2NjV2UxUnNrLTZGUkI3S0NZdzMzWkthWDAweHFNR1NGQjZKX2FKbFpUYWxhNzh6ZHg5NmJVeVpmb3Bnb3VfRUMyNXo?oc=5",
+      "publisher": "미디어써치",
+      "publishedAt": "2026-12-28T08:00:00+00:00",
       "category": "시니어·복지",
       "region": "KO"
     },
@@ -615,22 +639,6 @@
       "publishedAt": "2026-12-28T08:00:00+00:00",
       "category": "AI·생산성",
       "region": "EN"
-    },
-    {
-      "title": "대구시, 내년 기초연금 1조4448억원 편성 - 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nRzlfOUM3U3F0VG9ncDBXNDFQQW5HUHZad0ZkMFNpdHNOYzlNN1dIa25tcHRTVk9KOERDNFl1TWdEVHlSOE9kQzBicGR2M1g2U2thQ2ptaks1Zw?oc=5",
-      "publisher": "경북매일",
-      "publishedAt": "2026-12-28T05:39:00+00:00",
-      "category": "시니어·복지",
-      "region": "KO"
-    },
-    {
-      "title": "취업 준비에 AI까지 무료로! '청년 AI 성장권' 신청하세요 - 서울특별시",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11dUVWM0pWbkxld1FsamRoXzVod3NQZnd2aDltSGZ3RGJWdWVjeExFbm5RZGVodElEcWtuU0dGRWdTM2dhUThUc2RUSEZwbElkLUdENnZNR2k?oc=5",
-      "publisher": "서울특별시",
-      "publishedAt": "2026-12-28T05:32:37+00:00",
-      "category": "생활 정보",
-      "region": "KO"
     },
     {
       "title": "노인일자리, 숫자 너머의 '의미'를 물어야 할 때 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
